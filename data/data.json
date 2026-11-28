@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:12:23.268229+00:00",
+  "updatedAt": "2026-11-28T22:16:23.231387+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -266,36 +266,42 @@
       "lon": 46.2481942
     },
     {
-      "id": "71cf794b0e00f4f5",
+      "id": "9c7b901b80ceab4c",
       "action": "ADD",
-      "name": "Казань",
-      "icao": "UWKD",
-      "kind": "airport",
+      "name": "Канаш",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 150.0,
       "messageTimestamp": "2026-11-28T22:11:33+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/5876",
-      "text": "❔🔴🛩️ Казань, UWKD",
-      "inKta": true,
-      "uncertain": true,
-      "lat": 55.6074098,
-      "lon": 49.2855138
-    },
-    {
-      "id": "a1cb749428aa35ed",
-      "action": "ADD",
-      "name": "Чебоксары",
-      "icao": "UWKS",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-11-28T22:11:33+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5876",
-      "text": "❔🔴🛩️ Чебоксары, UWKS",
-      "inKta": true,
-      "uncertain": true,
-      "lat": 56.0880752,
-      "lon": 47.3382761
+      "text": "🔴 Канаш (🛩️ Казань, UWKD; 🛩️ Чебоксары, UWKS; 🛩️ Йошкар-Ола, UWKJ) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Казань",
+          "icao": "UWKD",
+          "kind": "airport",
+          "lat": 55.6074098,
+          "lon": 49.2855138
+        },
+        {
+          "name": "Чебоксары",
+          "icao": "UWKS",
+          "kind": "airport",
+          "lat": 56.0880752,
+          "lon": 47.3382761
+        },
+        {
+          "name": "Йошкар-Ола",
+          "icao": "UWKJ",
+          "kind": "airport",
+          "lat": 56.7061048,
+          "lon": 47.8973703
+        }
+      ],
+      "inKta": false,
+      "lat": 55.5078398,
+      "lon": 47.4965751
     }
   ],
   "forecasts": [
