@@ -817,11 +817,15 @@
         fillColor: fill, fillOpacity: uncertainRestriction ? .28 : .12
       });
     } else {
+      // Uncertain airport restrictions are represented by the airport icon;
+      // do not draw an extra grey dot underneath it.
       shape = L.circleMarker(coords, {
-        radius: 12, color: uncertain ? "#9299a3" : "#233449", weight: 1,
-        opacity: uncertain ? .8 : .01,
-        fillColor: uncertain ? "#9299a3" : "#f8fafc",
-        fillOpacity: uncertain ? .9 : .01
+        radius: uncertainRestriction ? 1 : 12,
+        color: uncertainRestriction ? "#9299a3" : "#233449",
+        weight: uncertainRestriction ? 0 : 1,
+        opacity: uncertainRestriction ? 0 : (uncertain ? .8 : .01),
+        fillColor: uncertainRestriction ? "#9299a3" : (uncertain ? "#9299a3" : "#f8fafc"),
+        fillOpacity: uncertainRestriction ? 0 : (uncertain ? .9 : .01)
       });
     }
     shape.bindPopup(popupHtml(item)).addTo(layer);
