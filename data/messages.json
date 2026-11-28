@@ -41066,5 +41066,43 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5876,
+    "timestamp": "2026-11-28T22:11:33+00:00",
+    "text": "❔🔴🛩️ Казань, UWKD\n❔🔴🛩️ Чебоксары, UWKS",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5876",
+    "events": [
+      {
+        "id": "71cf794b0e00f4f5",
+        "action": "ADD",
+        "name": "Казань",
+        "icao": "UWKD",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-11-28T22:11:33+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5876",
+        "text": "❔🔴🛩️ Казань, UWKD",
+        "inKta": true,
+        "uncertain": true
+      },
+      {
+        "id": "a1cb749428aa35ed",
+        "action": "ADD",
+        "name": "Чебоксары",
+        "icao": "UWKS",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-11-28T22:11:33+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5876",
+        "text": "❔🔴🛩️ Чебоксары, UWKS",
+        "inKta": true,
+        "uncertain": true
+      }
+    ]
   }
 ]
