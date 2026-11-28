@@ -41010,39 +41010,50 @@
     "chatId": -1003822338715,
     "messageId": 5875,
     "timestamp": "2026-11-28T21:42:36+00:00",
-    "text": "🔴🛩️ Ульяновск - Баратаевка, UWLL\n❔🔴🛩️ Саранск, UWPC\n\n🔴 а/д Ахтубинск / 20 км",
+    "text": "🔴 Биринск (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 км \n🔴 Базарный Сызган / 50 км \n\n🔴 а/д Ахтубинск / 20 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/5875",
     "events": [
       {
-        "id": "9f09d97ca3cb0cd8",
+        "id": "fb1707373d1ad6a9",
         "action": "ADD",
-        "name": "Баратаевка",
-        "icao": "UWLL",
-        "kind": "airport",
+        "name": "Биринск",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 150.0,
         "messageTimestamp": "2026-11-28T21:42:36+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/5875",
-        "text": "🔴🛩️ Ульяновск - Баратаевка, UWLL",
-        "inKta": true
+        "text": "🔴 Биринск (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 км ",
+        "affectedAirports": [
+          {
+            "name": "Баратаевка",
+            "icao": "UWLL",
+            "kind": "airport"
+          },
+          {
+            "name": "Курумоч",
+            "icao": "UWWW",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       },
       {
-        "id": "d2185f92aa6d109b",
+        "id": "c988b33495b2a1d8",
         "action": "ADD",
-        "name": "Саранск",
-        "icao": "UWPC",
-        "kind": "airport",
+        "name": "Базарный Сызган",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 50.0,
         "messageTimestamp": "2026-11-28T21:42:36+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/5875",
-        "text": "❔🔴🛩️ Саранск, UWPC",
-        "inKta": true,
-        "uncertain": true
+        "text": "🔴 Базарный Сызган / 50 км ",
+        "inKta": false
       },
       {
-        "id": "e41d3658779c1d7a",
+        "id": "e016f8fa8fee4097",
         "action": "ADD",
         "name": "Ахтубинск",
         "icao": null,
