@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T11:37:07.610624+00:00",
+  "updatedAt": "2026-11-28T19:08:23.863849+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -136,6 +136,71 @@
       "inKta": false,
       "lat": 51.625071,
       "lon": 49.81575
+    },
+    {
+      "id": "1edd7b03498a6d9b",
+      "action": "ADD",
+      "name": "Грабцево",
+      "icao": "UUBC",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-11-28T17:07:03+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5863",
+      "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
+      "inKta": true,
+      "lat": 54.5488708,
+      "lon": 36.3697725
+    },
+    {
+      "id": "09b0f6c939735fa2",
+      "action": "ADD",
+      "name": "Гагарин",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-11-28T17:07:03+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5863",
+      "text": "🔴 Гагарин / 70 км",
+      "inKta": false,
+      "lat": 55.553306,
+      "lon": 34.9968416
+    },
+    {
+      "id": "0a14692b6de3da9a",
+      "action": "ADD",
+      "name": "Внуково",
+      "icao": "UUWW",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-11-28T18:44:13+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5864",
+      "text": "🟡🛩️ Москва - Внуково, UUWW / 100 км (азимуты 150-330)",
+      "sector": {
+        "radiusKm": 100.0,
+        "startAzimuth": 150,
+        "endAzimuth": 330
+      },
+      "inKta": true,
+      "lat": 55.5995278,
+      "lon": 37.2735752
+    },
+    {
+      "id": "f95be77c883c63e0",
+      "action": "ADD",
+      "name": "Гумрак",
+      "icao": "URWW",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-11-28T18:54:49+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5865",
+      "text": "🔴🛩️ Волгоград - Гумрак, URWW / 50 км",
+      "inKta": true,
+      "lat": 48.7833547,
+      "lon": 44.3472901
     }
   ],
   "forecasts": [
