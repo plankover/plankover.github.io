@@ -625,10 +625,15 @@
     // The regional restriction controls the airport status when it lists
     // the airport; an explicit red/yellow airport marker overrides that status.
     const statusEntries = airportStatusEntries(group);
+    const hasUncertain = statusEntries.some(entry =>
+      entry.item.uncertain === true || entry.item.radiusUncertain === true
+    );
     const hasFull = statusEntries.some(entry => !airportEntryIsPartial(entry));
-    const statusLabel = hasFull
-      ? '<span style="color:#ff858d">🔴 Полное ограничение</span>'
-      : '<span style="color:#ffd277">🟡 Частичное ограничение</span>';
+    const statusLabel = hasUncertain
+      ? '<span style="color:#c1c6ce">❔ Предположительное ограничение</span>'
+      : hasFull
+        ? '<span style="color:#ff858d">🔴 Полное ограничение</span>'
+        : '<span style="color:#ffd277">🟡 Частичное ограничение</span>';
 
     let html = `<div class="popup-title">✈ ${airportName}</div>`;
     html += `<div style="padding:7px 9px;border:1px solid #344357;border-radius:8px;background:#101722;margin:7px 0 10px">${statusLabel}</div>`;
@@ -637,9 +642,11 @@
     for (const entry of group.entries) {
       const item = entry.item;
       const restrictionName = esc(getName(item));
-      const restrictionStatus = isPartial(item)
-        ? '<span style="color:#ffd277">🟡 Частичное</span>'
-        : '<span style="color:#ff858d">🔴 Полное</span>';
+      const restrictionStatus = item.uncertain === true || item.radiusUncertain === true
+        ? '<span style="color:#c1c6ce">❔ Предположительное</span>'
+        : isPartial(item)
+          ? '<span style="color:#ffd277">🟡 Частичное</span>'
+          : '<span style="color:#ff858d">🔴 Полное</span>';
       const relation = entry.role === "kta"
         ? "Собственное ограничение аэропорта"
         : "Аэропорт затронут ограничением зоны";
