@@ -592,9 +592,14 @@
   }
 
   function airportStatusEntries(group) {
-    // If an airport is listed in a regional restriction, that restriction sets
-    // its default status regardless of a separate airport circle. A per-airport
-    // red/yellow icon in the list is the explicit exception.
+    // A restriction published directly for the airport takes precedence over
+    // an airport mention inside a regional restriction. Otherwise a regional
+    // message can incorrectly hide a newer, explicit airport status.
+    const ownEntries = group.entries.filter(entry => entry.role === "kta");
+    if (ownEntries.length) return ownEntries;
+
+    // If the airport is only listed in a regional restriction, use its explicit
+    // per-airport marker when present; otherwise inherit the regional status.
     const affectedEntries = group.entries.filter(entry => entry.role === "affected");
     if (affectedEntries.length) {
       const explicitEntries = affectedEntries.filter(entry =>
@@ -603,10 +608,7 @@
       return explicitEntries.length ? explicitEntries : affectedEntries;
     }
 
-    // Standalone airport restrictions are used when no regional restriction
-    // explicitly includes this airport.
-    const ownEntries = group.entries.filter(entry => entry.role === "kta");
-    return ownEntries.length ? ownEntries : group.entries;
+    return group.entries;
   }
 
   function airportEntryIsPartial(entry) {
