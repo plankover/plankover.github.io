@@ -40654,5 +40654,148 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5868,
+    "timestamp": "2026-11-28T19:43:22+00:00",
+    "text": "⚠️ Причерноморье, Краснодарский край - возможны ограничения в ближайшие минуты",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6275948470821987795"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5868",
+    "events": [
+      {
+        "id": "160b7b20d9c7bf9b",
+        "action": "FORECAST",
+        "label": "Оперативный",
+        "messageTimestamp": "2026-11-28T19:43:22+00:00",
+        "text": "⚠️ Причерноморье, Краснодарский край - возможны ограничения в ближайшие минуты",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5868"
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5869,
+    "timestamp": "2026-11-28T19:44:23+00:00",
+    "text": "🕒 Актуальные ограничения на 22:40\n\n🔴🛩️ Калуга - Грабцево, UUBC / 70 км\n🔴🛩️ Волгоград - Гумрак, URWW / 50 км\n🔴 Новоселовка (🛩️ Пенза, UWPP; 🛩️ Саратов - Гагарин, UWSG) / 150 км\n🟡🛩️ Москва - Внуково, UUWW / 100 км (азимуты 150-330)\n\n🔴 а/д Клоково, Тула / 70 км\n🔴 Гагарин / 70 км",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6278477897321685413"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5869",
+    "events": [
+      {
+        "id": "e744c108eb3fe19c",
+        "action": "ADD",
+        "name": "Грабцево",
+        "icao": "UUBC",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-11-28T19:44:23+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5869",
+        "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "cbd4b81cd3c1283c",
+        "action": "ADD",
+        "name": "Гумрак",
+        "icao": "URWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-11-28T19:44:23+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5869",
+        "text": "🔴🛩️ Волгоград - Гумрак, URWW / 50 км",
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "4695c95507da8083",
+        "action": "ADD",
+        "name": "Новоселовка",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-11-28T19:44:23+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5869",
+        "text": "🔴 Новоселовка (🛩️ Пенза, UWPP; 🛩️ Саратов - Гагарин, UWSG) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Пенза",
+            "icao": "UWPP",
+            "kind": "airport"
+          },
+          {
+            "name": "Гагарин",
+            "icao": "UWSG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "df64bbfedcd32e70",
+        "action": "ADD",
+        "name": "Внуково",
+        "icao": "UUWW",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-11-28T19:44:23+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5869",
+        "text": "🟡🛩️ Москва - Внуково, UUWW / 100 км (азимуты 150-330)",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 150,
+          "endAzimuth": 330
+        },
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "6786f029ff657de4",
+        "action": "ADD",
+        "name": "Клоково, Тула",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-11-28T19:44:23+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5869",
+        "text": "🔴 а/д Клоково, Тула / 70 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "30193b8da15e5e7e",
+        "action": "ADD",
+        "name": "Гагарин",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-11-28T19:44:23+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5869",
+        "text": "🔴 Гагарин / 70 км",
+        "inKta": false,
+        "snapshot": true
+      }
+    ]
   }
 ]
