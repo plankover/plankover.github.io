@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:54:20.469492+00:00",
+  "updatedAt": "2026-11-28T21:04:23.913502+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -128,19 +128,74 @@
       "lon": 34.9968416
     },
     {
-      "id": "b8bc5079d9ccc19a",
+      "id": "85cb61b87b30fd07",
+      "action": "ADD",
+      "name": "Шереметьево",
+      "icao": "UUEE",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": null,
+      "messageTimestamp": "2026-11-28T20:08:43+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5870",
+      "text": "🟡🛩️ Москва - Шереметьево, UUEE",
+      "inKta": true,
+      "lat": 55.9760876,
+      "lon": 37.4238008
+    },
+    {
+      "id": "51ccec837b27bf4d",
       "action": "ADD",
       "name": "Шереметьево",
       "icao": "UUEE",
       "kind": "airport",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 20.0,
       "messageTimestamp": "2026-11-28T20:52:36+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/5872",
-      "text": "🔴🛩️ Москва - Шереметьево, UUEE",
+      "text": "🔴🛩️ Москва - Шереметьево, UUEE / 20 км",
       "inKta": true,
       "lat": 55.9760876,
       "lon": 37.4238008
+    },
+    {
+      "id": "460c29f50bd3f091",
+      "action": "ADD",
+      "name": "Конаково",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-11-28T20:52:36+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5872",
+      "text": "🔴 Конаково / 50 км",
+      "inKta": false,
+      "lat": 56.7126,
+      "lon": 36.779
+    },
+    {
+      "id": "e7a6d87e61b5dbdf",
+      "action": "ADD",
+      "name": "Энгельс-2",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-11-28T20:52:36+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5872",
+      "text": "🔴 а/д Энгельс-2 (🛩️ Саратов - Гагарин, UWSG) / 100 км",
+      "affectedAirports": [
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        }
+      ],
+      "inKta": false,
+      "notamText": "СИГНАЛ КОВЕР (ЭНГЕЛЬС). АЭРОПОРТ САРАТОВ(ГАГАРИН) ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС, ТРУБА ПО САМАРСКОМУ РЕГ Ц ЗАКРЫТА",
+      "lat": 51.4809114,
+      "lon": 46.2072401
     }
   ],
   "forecasts": [
