@@ -40663,19 +40663,17 @@
     "entities": [
       {
         "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "6275948470821987795"
+        "length": 78,
+        "type": "strikethrough"
       }
     ],
     "sourceUrl": "https://t.me/PlanKoverTDay/5868",
     "events": [
       {
-        "id": "160b7b20d9c7bf9b",
-        "action": "FORECAST",
-        "label": "Оперативный",
+        "id": "ecdcf1e325510c48",
+        "action": "UNKNOWN",
         "messageTimestamp": "2026-11-28T19:43:22+00:00",
-        "text": "⚠️ Причерноморье, Краснодарский край - возможны ограничения в ближайшие минуты",
+        "text": "",
         "sourceUrl": "https://t.me/PlanKoverTDay/5868"
       }
     ]
