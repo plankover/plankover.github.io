@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T19:45:43.370916+00:00",
+  "updatedAt": "2026-11-28T20:10:36.566055+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -118,14 +118,29 @@
       "snapshot": true,
       "lat": 55.553306,
       "lon": 34.9968416
+    },
+    {
+      "id": "70a1310f37dfafc6",
+      "action": "ADD",
+      "name": "Шереметьево",
+      "icao": "UUEE",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": null,
+      "messageTimestamp": "2026-11-28T20:08:43+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5870",
+      "text": "🟡🛩️ Москва - Шереметьево, UUEE",
+      "inKta": true,
+      "lat": 55.9760876,
+      "lon": 37.4238008
     }
   ],
   "forecasts": [
     {
-      "label": "Оперативный",
-      "timestamp": "2026-11-28T19:43:22+00:00",
-      "text": "⚠️ Причерноморье, Краснодарский край - возможны ограничения в ближайшие минуты",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5868"
+      "label": "Прогноз",
+      "timestamp": "2026-11-27T19:42:23+00:00",
+      "text": "📌 Прогноз\n\nВ ближайшие минуты ожидаются ограничения воздушного пространства в ряде регионов, закрытие аэропортов Саратов, Пенза, Тамбов.\n\nНочью новые ограничения в ЦФО (включая Москву) и ПФО.",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5846"
     }
   ]
 }
