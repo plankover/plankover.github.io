@@ -40916,5 +40916,53 @@
         "notamText": "СИГНАЛ КОВЕР (ЭНГЕЛЬС). АЭРОПОРТ САРАТОВ(ГАГАРИН) ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС, ТРУБА ПО САМАРСКОМУ РЕГ Ц ЗАКРЫТА"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5873,
+    "timestamp": "2026-11-28T21:14:21+00:00",
+    "text": "🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG ; 🛩️ Пенза, UWPP) / 150 км\n\n🔴 а/д Капустин Яр / 40 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5873",
+    "events": [
+      {
+        "id": "bbafa03e04e0dc50",
+        "action": "ADD",
+        "name": "Леляевка",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-11-28T21:14:21+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5873",
+        "text": "🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG ; 🛩️ Пенза, UWPP) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Гагарин",
+            "icao": "UWSG",
+            "kind": "airport"
+          },
+          {
+            "name": "Пенза",
+            "icao": "UWPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "52950c84166a95d0",
+        "action": "ADD",
+        "name": "Капустин Яр",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 40.0,
+        "messageTimestamp": "2026-11-28T21:14:21+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5873",
+        "text": "🔴 а/д Капустин Яр / 40 км",
+        "inKta": false
+      }
+    ]
   }
 ]
