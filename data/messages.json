@@ -40800,12 +40800,12 @@
     "chatId": -1003822338715,
     "messageId": 5870,
     "timestamp": "2026-11-28T20:08:43+00:00",
-    "text": "🟡🛩️ Москва - Шереметьево, UUEE",
+    "text": "🟡🛩️ Москва - Шереметьево, UUEE\n\n⬇️ ⬇️ ⬇️",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/5870",
     "events": [
       {
-        "id": "70a1310f37dfafc6",
+        "id": "85cb61b87b30fd07",
         "action": "ADD",
         "name": "Шереметьево",
         "icao": "UUEE",
@@ -40815,6 +40815,41 @@
         "messageTimestamp": "2026-11-28T20:08:43+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/5870",
         "text": "🟡🛩️ Москва - Шереметьево, UUEE",
+        "inKta": true
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5871,
+    "timestamp": "2026-11-28T20:36:25+00:00",
+    "text": "🔄🟡🛩️ Москва - Внуково, UUWW (🟡🛩️ Шереметьево, UUEE) / 100 км (азимуты 150-000)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5871",
+    "events": [
+      {
+        "id": "412a17ac49c04a43",
+        "action": "ADD",
+        "name": "Внуково",
+        "icao": "UUWW",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-11-28T20:36:25+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5871",
+        "text": "🔄🟡🛩️ Москва - Внуково, UUWW (🟡🛩️ Шереметьево, UUEE) / 100 км (азимуты 150-000)",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 150,
+          "endAzimuth": 0
+        },
+        "affectedAirports": [
+          {
+            "name": "🟡🛩️ Шереметьево",
+            "icao": "UUEE",
+            "kind": "airport"
+          }
+        ],
         "inKta": true
       }
     ]
