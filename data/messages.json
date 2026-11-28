@@ -41176,5 +41176,45 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5878,
+    "timestamp": "2026-11-28T23:47:40+00:00",
+    "text": "🔴 Новошешминск (🛩️ Казань, UWKD; 🛩️ Нижнекамск - Бегишево, UWKE; 🛩️ Бугульма, UWKB) / 150 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5878",
+    "events": [
+      {
+        "id": "3b4b7d2ae60ca92b",
+        "action": "ADD",
+        "name": "Новошешминск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-11-28T23:47:40+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5878",
+        "text": "🔴 Новошешминск (🛩️ Казань, UWKD; 🛩️ Нижнекамск - Бегишево, UWKE; 🛩️ Бугульма, UWKB) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Казань",
+            "icao": "UWKD",
+            "kind": "airport"
+          },
+          {
+            "name": "Бегишево",
+            "icao": "UWKE",
+            "kind": "airport"
+          },
+          {
+            "name": "Бугульма",
+            "icao": "UWKB",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]
