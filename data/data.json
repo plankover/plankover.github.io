@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T19:08:23.863849+00:00",
+  "updatedAt": "2026-11-28T19:30:49.570640+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -33,15 +33,15 @@
       "lon": 34.3776834
     },
     {
-      "id": "225dd0dbee41db99",
+      "id": "fa072639202a7671",
       "action": "ADD",
       "name": "Клоково, Тула",
       "icao": null,
       "kind": "airport",
       "type": "full",
       "radiusKm": 70.0,
-      "messageTimestamp": "2026-11-27T17:50:14+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5843",
+      "messageTimestamp": "2026-11-28T18:44:13+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5864",
       "text": "🔴 а/д Клоково, Тула / 70 км",
       "inKta": false,
       "lat": 54.2418249,
@@ -168,7 +168,7 @@
       "lon": 34.9968416
     },
     {
-      "id": "0a14692b6de3da9a",
+      "id": "175c90783e1e60d5",
       "action": "ADD",
       "name": "Внуково",
       "icao": "UUWW",
@@ -201,6 +201,37 @@
       "inKta": true,
       "lat": 48.7833547,
       "lon": 44.3472901
+    },
+    {
+      "id": "26626d50fd4d0538",
+      "action": "ADD",
+      "name": "Новоселовка",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-11-28T19:10:45+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5867",
+      "text": "🔴 Новоселовка (🛩️ Пенза, UWPP; 🛩️ Саратов - Гагарин, UWSG) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Пенза",
+          "icao": "UWPP",
+          "kind": "airport",
+          "lat": 53.110734,
+          "lon": 45.023455
+        },
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        }
+      ],
+      "inKta": false,
+      "lat": 51.9489,
+      "lon": 44.2678
     }
   ],
   "forecasts": [

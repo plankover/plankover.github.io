@@ -40542,12 +40542,12 @@
     "chatId": -1003822338715,
     "messageId": 5864,
     "timestamp": "2026-11-28T18:44:13+00:00",
-    "text": "🟡🛩️ Москва - Внуково, UUWW / 100 км (азимуты 150-330)",
+    "text": "🟡🛩️ Москва - Внуково, UUWW / 100 км (азимуты 150-330)\n\n🔴 а/д Клоково, Тула / 70 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/5864",
     "events": [
       {
-        "id": "0a14692b6de3da9a",
+        "id": "175c90783e1e60d5",
         "action": "ADD",
         "name": "Внуково",
         "icao": "UUWW",
@@ -40563,6 +40563,19 @@
           "endAzimuth": 330
         },
         "inKta": true
+      },
+      {
+        "id": "fa072639202a7671",
+        "action": "ADD",
+        "name": "Клоково, Тула",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-11-28T18:44:13+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5864",
+        "text": "🔴 а/д Клоково, Тула / 70 км",
+        "inKta": false
       }
     ]
   },
@@ -40604,6 +40617,41 @@
         "text": "Вероятно, в течение ночи будут примерно такие же ограничения, как и сегодня ночью - утром.",
         "unresolved": true,
         "sourceUrl": "https://t.me/PlanKoverTDay/5866"
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5867,
+    "timestamp": "2026-11-28T19:10:45+00:00",
+    "text": "🔴 Новоселовка (🛩️ Пенза, UWPP; 🛩️ Саратов - Гагарин, UWSG) / 150 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5867",
+    "events": [
+      {
+        "id": "26626d50fd4d0538",
+        "action": "ADD",
+        "name": "Новоселовка",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-11-28T19:10:45+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5867",
+        "text": "🔴 Новоселовка (🛩️ Пенза, UWPP; 🛩️ Саратов - Гагарин, UWSG) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Пенза",
+            "icao": "UWPP",
+            "kind": "airport"
+          },
+          {
+            "name": "Гагарин",
+            "icao": "UWSG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       }
     ]
   }
