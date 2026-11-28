@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:16:23.231387+00:00",
+  "updatedAt": "2026-11-28T23:06:24.429159+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -302,6 +302,78 @@
       "inKta": false,
       "lat": 55.5078398,
       "lon": 47.4965751
+    },
+    {
+      "id": "b2f1fd9408ec71f2",
+      "action": "ADD",
+      "name": "Казань",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-11-28T23:04:52+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5877",
+      "text": "🔴 Казань (🛩️ Казань, UWKD) / 100 км",
+      "affectedAirports": [
+        {
+          "name": "Казань",
+          "icao": "UWKD",
+          "kind": "airport",
+          "lat": 55.6074098,
+          "lon": 49.2855138
+        }
+      ],
+      "inKta": false,
+      "lat": 55.7946485,
+      "lon": 49.1115022
+    },
+    {
+      "id": "ce14381dba45dc4c",
+      "action": "ADD",
+      "name": "Елабуга",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-11-28T23:04:52+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5877",
+      "text": "🔴 Елабуга (🛩️ Нижнекамск - Бегишево, UWKE) / 50 км",
+      "affectedAirports": [
+        {
+          "name": "Бегишево",
+          "icao": "UWKE",
+          "kind": "airport",
+          "lat": 55.5655378,
+          "lon": 52.0988028
+        }
+      ],
+      "inKta": false,
+      "lat": 55.7577131,
+      "lon": 52.0539938
+    },
+    {
+      "id": "37ef9b6ba9eecdcb",
+      "action": "ADD",
+      "name": "Альметьевск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-11-28T23:04:52+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5877",
+      "text": "🔴 Альметьевск (🛩️ Бугульма, UWKB) / 70 км",
+      "affectedAirports": [
+        {
+          "name": "Бугульма",
+          "icao": "UWKB",
+          "kind": "airport",
+          "lat": 54.6375722,
+          "lon": 52.7976418
+        }
+      ],
+      "inKta": false,
+      "lat": 54.9005008,
+      "lon": 52.2963777
     }
   ],
   "forecasts": [
