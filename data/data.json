@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:42:25.702531+00:00",
+  "updatedAt": "2026-11-28T21:44:24.803950+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -203,6 +203,52 @@
       "inKta": true,
       "lat": 55.5995278,
       "lon": 37.2735752
+    },
+    {
+      "id": "9f09d97ca3cb0cd8",
+      "action": "ADD",
+      "name": "Баратаевка",
+      "icao": "UWLL",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-11-28T21:42:36+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5875",
+      "text": "🔴🛩️ Ульяновск - Баратаевка, UWLL",
+      "inKta": true,
+      "lat": 54.2690213,
+      "lon": 48.2248287
+    },
+    {
+      "id": "d2185f92aa6d109b",
+      "action": "ADD",
+      "name": "Саранск",
+      "icao": "UWPC",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-11-28T21:42:36+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5875",
+      "text": "❔🔴🛩️ Саранск, UWPC",
+      "inKta": true,
+      "uncertain": true,
+      "lat": 54.1274695,
+      "lon": 45.2152086
+    },
+    {
+      "id": "e41d3658779c1d7a",
+      "action": "ADD",
+      "name": "Ахтубинск",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 20.0,
+      "messageTimestamp": "2026-11-28T21:42:36+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5875",
+      "text": "🔴 а/д Ахтубинск / 20 км",
+      "inKta": false,
+      "lat": 48.3085786,
+      "lon": 46.2481942
     }
   ],
   "forecasts": [
