@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-11-29T03:14:22.164139+00:00",
+  "updatedAt": "2026-11-29T03:58:20.608990+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "e744c108eb3fe19c",
-      "action": "ADD",
-      "name": "Грабцево",
-      "icao": "UUBC",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-11-28T19:44:23+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5869",
-      "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
-      "inKta": true,
-      "snapshot": true,
-      "lat": 54.5488708,
-      "lon": 36.3697725
-    },
     {
       "id": "6786f029ff657de4",
       "action": "ADD",
@@ -79,35 +63,6 @@
       "inKta": false,
       "lat": 48.663894,
       "lon": 45.7293891
-    },
-    {
-      "id": "aa7c436c10c1f42b",
-      "action": "ADD",
-      "name": "Внуково",
-      "icao": "UUWW",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-11-28T23:57:47+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5879",
-      "text": "🔄🟡🛩️ Москва - Внуково, UUWW (🟡🛩️ Шереметьево, UUEE) / 100 км (азимуты 150-000)",
-      "sector": {
-        "radiusKm": 100.0,
-        "startAzimuth": 150,
-        "endAzimuth": 0
-      },
-      "affectedAirports": [
-        {
-          "name": "🟡🛩️ Шереметьево",
-          "icao": "UUEE",
-          "kind": "airport",
-          "lat": 55.9760876,
-          "lon": 37.4238008
-        }
-      ],
-      "inKta": true,
-      "lat": 55.5995278,
-      "lon": 37.2735752
     },
     {
       "id": "c988b33495b2a1d8",
@@ -301,21 +256,6 @@
       "inKta": true,
       "lat": 54.6375722,
       "lon": 52.7976418
-    },
-    {
-      "id": "79d0f70ef40b3dcc",
-      "action": "ADD",
-      "name": "Шереметьево",
-      "icao": "UUEE",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": null,
-      "messageTimestamp": "2026-11-29T03:13:00+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5888",
-      "text": "🟡🛩️ Москва - Шереметьево, UUEE",
-      "inKta": true,
-      "lat": 55.9760876,
-      "lon": 37.4238008
     },
     {
       "id": "af56b930e10436eb",
