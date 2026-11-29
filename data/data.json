@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T02:54:21.814138+00:00",
+  "updatedAt": "2026-11-29T03:14:22.164139+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -303,16 +303,16 @@
       "lon": 52.7976418
     },
     {
-      "id": "43d5da2d3f434e7f",
+      "id": "79d0f70ef40b3dcc",
       "action": "ADD",
       "name": "Шереметьево",
       "icao": "UUEE",
       "kind": "airport",
-      "type": "full",
+      "type": "partial",
       "radiusKm": null,
-      "messageTimestamp": "2026-11-29T02:08:14+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5883",
-      "text": "🔴🛩️ Москва - Шереметьево, UUEE",
+      "messageTimestamp": "2026-11-29T03:13:00+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5888",
+      "text": "🟡🛩️ Москва - Шереметьево, UUEE",
       "inKta": true,
       "lat": 55.9760876,
       "lon": 37.4238008
