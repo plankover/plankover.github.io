@@ -41251,5 +41251,41 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5880,
+    "timestamp": "2026-11-29T01:55:22+00:00",
+    "text": "🟢🛩️ Пенза, UWPP\n🟢🛩️ Саратов - Гагарин, UWSS",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5880",
+    "events": [
+      {
+        "id": "ecb79189ed4bae72",
+        "action": "REMOVE",
+        "name": "Пенза",
+        "icao": "UWPP",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-11-29T01:55:22+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5880",
+        "text": "🟢🛩️ Пенза, UWPP",
+        "inKta": true
+      },
+      {
+        "id": "04cef3d198102062",
+        "action": "REMOVE",
+        "name": "Гагарин",
+        "icao": "UWSS",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-11-29T01:55:22+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5880",
+        "text": "🟢🛩️ Саратов - Гагарин, UWSS",
+        "inKta": true
+      }
+    ]
   }
 ]
