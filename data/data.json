@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T02:38:27.123215+00:00",
+  "updatedAt": "2026-11-29T02:54:21.814138+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -108,37 +108,6 @@
       "inKta": true,
       "lat": 55.5995278,
       "lon": 37.2735752
-    },
-    {
-      "id": "fb1707373d1ad6a9",
-      "action": "ADD",
-      "name": "Биринск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-11-28T21:42:36+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5875",
-      "text": "🔴 Биринск (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 км ",
-      "affectedAirports": [
-        {
-          "name": "Баратаевка",
-          "icao": "UWLL",
-          "kind": "airport",
-          "lat": 54.2690213,
-          "lon": 48.2248287
-        },
-        {
-          "name": "Курумоч",
-          "icao": "UWWW",
-          "kind": "airport",
-          "lat": 53.5057511,
-          "lon": 50.1569939
-        }
-      ],
-      "inKta": false,
-      "lat": 53.5798818,
-      "lon": 48.6498061
     },
     {
       "id": "c988b33495b2a1d8",
@@ -334,21 +303,6 @@
       "lon": 52.7976418
     },
     {
-      "id": "4970813388ed8984",
-      "action": "ADD",
-      "name": "Курумоч",
-      "icao": "UWWW",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-11-29T01:59:43+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5881",
-      "text": "🔴🛩️ Самара - Курумоч, UWWW",
-      "inKta": true,
-      "lat": 53.5057511,
-      "lon": 50.1569939
-    },
-    {
       "id": "43d5da2d3f434e7f",
       "action": "ADD",
       "name": "Шереметьево",
@@ -392,21 +346,6 @@
       "inKta": true,
       "lat": 55.5655378,
       "lon": 52.0988028
-    },
-    {
-      "id": "0c7fecae78d31cdb",
-      "action": "ADD",
-      "name": "Баратаевка",
-      "icao": "UWLW",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-11-29T02:38:26+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5886",
-      "text": "🔴🛩️ Ульяновск - Баратаевка, UWLW",
-      "inKta": true,
-      "lat": 54.2690213,
-      "lon": 48.2248287
     }
   ],
   "forecasts": [
