@@ -41323,5 +41323,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5882,
+    "timestamp": "2026-11-29T02:02:34+00:00",
+    "text": "🟡🛩️ Москва - Шереметьево, UUEE",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5882",
+    "events": [
+      {
+        "id": "f0810bc329407bd5",
+        "action": "ADD",
+        "name": "Шереметьево",
+        "icao": "UUEE",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": null,
+        "messageTimestamp": "2026-11-29T02:02:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5882",
+        "text": "🟡🛩️ Москва - Шереметьево, UUEE",
+        "inKta": true
+      }
+    ]
   }
 ]
