@@ -41369,5 +41369,41 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5884,
+    "timestamp": "2026-11-29T02:13:24+00:00",
+    "text": "🔴🛩️ Казань, UWKD\n🔴🛩️ Нижнекамск - Бегишево, UWKE",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5884",
+    "events": [
+      {
+        "id": "af56b930e10436eb",
+        "action": "ADD",
+        "name": "Казань",
+        "icao": "UWKD",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-11-29T02:13:24+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5884",
+        "text": "🔴🛩️ Казань, UWKD",
+        "inKta": true
+      },
+      {
+        "id": "a871430306a0d317",
+        "action": "ADD",
+        "name": "Бегишево",
+        "icao": "UWKE",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-11-29T02:13:24+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5884",
+        "text": "🔴🛩️ Нижнекамск - Бегишево, UWKE",
+        "inKta": true
+      }
+    ]
   }
 ]
