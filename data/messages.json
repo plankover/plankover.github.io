@@ -41405,5 +41405,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5885,
+    "timestamp": "2026-11-29T02:18:28+00:00",
+    "text": "🟢🛩️ Волгоград, URWW",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5885",
+    "events": [
+      {
+        "id": "612e7eb3699bfb45",
+        "action": "REMOVE",
+        "name": "Волгоград",
+        "icao": "URWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-11-29T02:18:28+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5885",
+        "text": "🟢🛩️ Волгоград, URWW",
+        "inKta": true
+      }
+    ]
   }
 ]
