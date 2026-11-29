@@ -41287,5 +41287,41 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5881,
+    "timestamp": "2026-11-29T01:59:43+00:00",
+    "text": "🔴🛩️ Бугульма, UWKB\n🔴🛩️ Самара - Курумоч, UWWW",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5881",
+    "events": [
+      {
+        "id": "5b414d83154514c0",
+        "action": "ADD",
+        "name": "Бугульма",
+        "icao": "UWKB",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-11-29T01:59:43+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5881",
+        "text": "🔴🛩️ Бугульма, UWKB",
+        "inKta": true
+      },
+      {
+        "id": "4970813388ed8984",
+        "action": "ADD",
+        "name": "Курумоч",
+        "icao": "UWWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-11-29T01:59:43+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5881",
+        "text": "🔴🛩️ Самара - Курумоч, UWWW",
+        "inKta": true
+      }
+    ]
   }
 ]

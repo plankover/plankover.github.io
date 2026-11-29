@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:56:20.962300+00:00",
+  "updatedAt": "2026-11-29T02:01:00.690291+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -333,6 +333,36 @@
       "inKta": false,
       "lat": 55.0616447,
       "lon": 51.224884
+    },
+    {
+      "id": "5b414d83154514c0",
+      "action": "ADD",
+      "name": "Бугульма",
+      "icao": "UWKB",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-11-29T01:59:43+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5881",
+      "text": "🔴🛩️ Бугульма, UWKB",
+      "inKta": true,
+      "lat": 54.6375722,
+      "lon": 52.7976418
+    },
+    {
+      "id": "4970813388ed8984",
+      "action": "ADD",
+      "name": "Курумоч",
+      "icao": "UWWW",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-11-29T01:59:43+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5881",
+      "text": "🔴🛩️ Самара - Курумоч, UWWW",
+      "inKta": true,
+      "lat": 53.5057511,
+      "lon": 50.1569939
     }
   ],
   "forecasts": [
