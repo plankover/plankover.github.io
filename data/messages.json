@@ -41925,5 +41925,28 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5904,
+    "timestamp": "2026-11-30T22:40:43+00:00",
+    "text": "🔴🛩️ Псков, ULOO",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5904",
+    "events": [
+      {
+        "id": "521d6b2691c82512",
+        "action": "ADD",
+        "name": "Псков",
+        "icao": "ULOO",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-11-30T22:40:43+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5904",
+        "text": "🔴🛩️ Псков, ULOO",
+        "inKta": true
+      }
+    ]
   }
 ]

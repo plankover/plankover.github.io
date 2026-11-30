@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T21:50:38.758459+00:00",
+  "updatedAt": "2026-11-30T22:42:21.802404+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -46,6 +46,21 @@
       "inKta": false,
       "lat": 57.9791414,
       "lon": 33.2537994
+    },
+    {
+      "id": "521d6b2691c82512",
+      "action": "ADD",
+      "name": "Псков",
+      "icao": "ULOO",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-11-30T22:40:43+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5904",
+      "text": "🔴🛩️ Псков, ULOO",
+      "inKta": true,
+      "lat": 57.7594629,
+      "lon": 29.5587337
     }
   ],
   "forecasts": [
