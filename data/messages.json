@@ -41884,22 +41884,45 @@
     "chatId": -1003822338715,
     "messageId": 5902,
     "timestamp": "2026-11-30T21:24:04+00:00",
-    "text": "🔴🛩️ Калуга - Грабцево, UUBC",
+    "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/5902",
     "events": [
       {
-        "id": "8554044eadbab1d8",
+        "id": "567d718e840ae3b7",
         "action": "ADD",
         "name": "Грабцево",
         "icao": "UUBC",
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 70.0,
         "messageTimestamp": "2026-11-30T21:24:04+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/5902",
-        "text": "🔴🛩️ Калуга - Грабцево, UUBC",
+        "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
         "inKta": true
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5903,
+    "timestamp": "2026-11-30T21:50:15+00:00",
+    "text": "🔴 Валдай / 100 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5903",
+    "events": [
+      {
+        "id": "200372716d3c9ff7",
+        "action": "ADD",
+        "name": "Валдай",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-11-30T21:50:15+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5903",
+        "text": "🔴 Валдай / 100 км",
+        "inKta": false
       }
     ]
   }
