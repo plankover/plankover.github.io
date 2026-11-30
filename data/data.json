@@ -1,45 +1,6 @@
 {
-  "updatedAt": "2026-11-30T18:08:21.359316+00:00",
+  "updatedAt": "2026-11-30T18:52:31.501357+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [
-    {
-      "id": "c6e3ff5077e59eb6",
-      "action": "ADD",
-      "name": "Новоселовка",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-11-30T17:56:06+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5897",
-      "text": "🔴 Новоселовка (🛩️ Пенза, UWPP; 🛩️ Саратов - Гагарин, UWSG) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Пенза",
-          "icao": "UWPP",
-          "kind": "airport",
-          "lat": 53.110734,
-          "lon": 45.023455
-        },
-        {
-          "name": "Гагарин",
-          "icao": "UWSG",
-          "kind": "airport",
-          "lat": 51.7139093,
-          "lon": 46.1672319
-        }
-      ],
-      "inKta": false,
-      "lat": 51.9489,
-      "lon": 44.2678
-    }
-  ],
-  "forecasts": [
-    {
-      "label": "Оперативный",
-      "timestamp": "2026-11-30T17:54:24+00:00",
-      "text": "⚠️ В ближайшее время возможен ряд ограничений в ПФО",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5896"
-    }
-  ]
+  "restrictions": [],
+  "forecasts": []
 }
