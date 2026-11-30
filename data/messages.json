@@ -41839,5 +41839,45 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/5899"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5900,
+    "timestamp": "2026-11-30T20:58:30+00:00",
+    "text": "🔴 а/д Северный, Смоленск / 50 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5900",
+    "events": [
+      {
+        "id": "5473bfc40e09c149",
+        "action": "ADD",
+        "name": "Северный, Смоленск",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-11-30T20:58:30+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5900",
+        "text": "🔴 а/д Северный, Смоленск / 50 км",
+        "inKta": false
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5901,
+    "timestamp": "2026-11-30T21:00:28+00:00",
+    "text": "опа, зима уже",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5901",
+    "events": [
+      {
+        "id": "3fc10c7f73ba8d1d",
+        "action": "UNKNOWN",
+        "messageTimestamp": "2026-11-30T21:00:28+00:00",
+        "text": "опа, зима уже",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5901"
+      }
+    ]
   }
 ]
