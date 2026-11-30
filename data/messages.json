@@ -41691,5 +41691,66 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5896,
+    "timestamp": "2026-11-30T17:54:24+00:00",
+    "text": "⚠️ В ближайшее время возможен ряд ограничений в ПФО",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6275948470821987795"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5896",
+    "events": [
+      {
+        "id": "b553e245bac339d1",
+        "action": "FORECAST",
+        "label": "Оперативный",
+        "messageTimestamp": "2026-11-30T17:54:24+00:00",
+        "text": "⚠️ В ближайшее время возможен ряд ограничений в ПФО",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5896"
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5897,
+    "timestamp": "2026-11-30T17:56:06+00:00",
+    "text": "🔴🛩️ Пенза, UWPP\n🔴🛩️ Саратов - Гагарин, UWSG",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5897",
+    "events": [
+      {
+        "id": "784c3927cc0099ab",
+        "action": "ADD",
+        "name": "Пенза",
+        "icao": "UWPP",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-11-30T17:56:06+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5897",
+        "text": "🔴🛩️ Пенза, UWPP",
+        "inKta": true
+      },
+      {
+        "id": "e232fc347054bea1",
+        "action": "ADD",
+        "name": "Гагарин",
+        "icao": "UWSG",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-11-30T17:56:06+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5897",
+        "text": "🔴🛩️ Саратов - Гагарин, UWSG",
+        "inKta": true
+      }
+    ]
   }
 ]
