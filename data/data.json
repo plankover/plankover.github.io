@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:02:32.961230+00:00",
+  "updatedAt": "2026-12-01T22:04:25.610358+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -113,19 +113,53 @@
       "lon": 37.9094307
     },
     {
-      "id": "911cbc076e2a1d14",
+      "id": "e0c21de4c9a4c1ea",
       "action": "ADD",
-      "name": "Гагарин",
-      "icao": "UWSG",
-      "kind": "airport",
+      "name": "Медведица",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 150.0,
       "messageTimestamp": "2026-12-01T21:57:50+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/5936",
-      "text": "🔴🛩️ Саратов - Гагарин, UWSG",
-      "inKta": true,
-      "lat": 51.7139093,
-      "lon": 46.1672319
+      "text": "🔴 Медведица (🛩️ Саратов - Гагарин, UWSG) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        }
+      ],
+      "inKta": false,
+      "lat": 51.079559,
+      "lon": 44.8182885
+    },
+    {
+      "id": "0ed89b175052989c",
+      "action": "ADD",
+      "name": "Плёс",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-01T21:57:50+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5936",
+      "text": "🔴 Плёс (🛩️ Саратов - Гагарин, UWSG) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        }
+      ],
+      "inKta": false,
+      "notamText": "СИГНАЛ КОВЕР МЕДВЕДИЦА. АЭРОПОРТ САРАТОВ(ГАГАРИН) ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС, ЗАКРЫТА ТРУБА\nСИГНАЛ КОВЕР ПЛЕС. АЭРОПОРТ САРАТОВ(ГАГАРИН) ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС",
+      "lat": 51.292837,
+      "lon": 47.777662
     },
     {
       "id": "cc01498cc2db68b9",

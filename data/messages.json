@@ -42883,22 +42883,61 @@
     "chatId": -1003822338715,
     "messageId": 5936,
     "timestamp": "2026-12-01T21:57:50+00:00",
-    "text": "🔴🛩️ Саратов - Гагарин, UWSG",
-    "entities": [],
+    "text": "🔴 Медведица (🛩️ Саратов - Гагарин, UWSG) / 150 км\nСИГНАЛ КОВЕР МЕДВЕДИЦА. АЭРОПОРТ САРАТОВ(ГАГАРИН) ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС, ЗАКРЫТА ТРУБА \n\n🔴 Плёс (🛩️ Саратов - Гагарин, UWSG) / 150 км\nСИГНАЛ КОВЕР ПЛЕС. АЭРОПОРТ САРАТОВ(ГАГАРИН) ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС",
+    "entities": [
+      {
+        "offset": 52,
+        "length": 91,
+        "type": "blockquote"
+      },
+      {
+        "offset": 192,
+        "length": 70,
+        "type": "blockquote"
+      }
+    ],
     "sourceUrl": "https://t.me/PlanKoverTDay/5936",
     "events": [
       {
-        "id": "911cbc076e2a1d14",
+        "id": "e0c21de4c9a4c1ea",
         "action": "ADD",
-        "name": "Гагарин",
-        "icao": "UWSG",
-        "kind": "airport",
+        "name": "Медведица",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 150.0,
         "messageTimestamp": "2026-12-01T21:57:50+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/5936",
-        "text": "🔴🛩️ Саратов - Гагарин, UWSG",
-        "inKta": true
+        "text": "🔴 Медведица (🛩️ Саратов - Гагарин, UWSG) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Гагарин",
+            "icao": "UWSG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "0ed89b175052989c",
+        "action": "ADD",
+        "name": "Плёс",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-01T21:57:50+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5936",
+        "text": "🔴 Плёс (🛩️ Саратов - Гагарин, UWSG) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Гагарин",
+            "icao": "UWSG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "notamText": "СИГНАЛ КОВЕР МЕДВЕДИЦА. АЭРОПОРТ САРАТОВ(ГАГАРИН) ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС, ЗАКРЫТА ТРУБА\nСИГНАЛ КОВЕР ПЛЕС. АЭРОПОРТ САРАТОВ(ГАГАРИН) ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС"
       }
     ]
   },
