@@ -42411,5 +42411,35 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/5920"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5921,
+    "timestamp": "2026-12-01T13:19:55+00:00",
+    "text": "🔴 Плёс (🛩️ Саратов - Гагарин, UWSG)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5921",
+    "events": [
+      {
+        "id": "07f8928694b4b215",
+        "action": "ADD",
+        "name": "Плёс",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-01T13:19:55+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5921",
+        "text": "🔴 Плёс (🛩️ Саратов - Гагарин, UWSG)",
+        "affectedAirports": [
+          {
+            "name": "Гагарин",
+            "icao": "UWSG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]
