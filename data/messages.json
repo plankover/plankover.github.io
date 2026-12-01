@@ -42584,12 +42584,12 @@
     "chatId": -1003822338715,
     "messageId": 5926,
     "timestamp": "2026-12-01T15:27:07+00:00",
-    "text": "🟢🛩️ Геленджик, URKG",
+    "text": "🟢🛩️ Геленджик, URKG\n🟢 Новороссийск",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/5926",
     "events": [
       {
-        "id": "05717c10b76e3279",
+        "id": "bd1927922fafafda",
         "action": "REMOVE",
         "name": "Геленджик",
         "icao": "URKG",
@@ -42600,6 +42600,19 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/5926",
         "text": "🟢🛩️ Геленджик, URKG",
         "inKta": true
+      },
+      {
+        "id": "8dc1ec6e11b04bea",
+        "action": "REMOVE",
+        "name": "Новороссийск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-01T15:27:07+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5926",
+        "text": "🟢 Новороссийск",
+        "inKta": false
       }
     ]
   }
