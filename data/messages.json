@@ -42503,5 +42503,41 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5923,
+    "timestamp": "2026-12-01T13:54:20+00:00",
+    "text": "🟢🛩️ Волгоград - Гумрак, URWW\n🟢 а/д Капустин Яр",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5923",
+    "events": [
+      {
+        "id": "23c51e5732302c1d",
+        "action": "REMOVE",
+        "name": "Гумрак",
+        "icao": "URWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-01T13:54:20+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5923",
+        "text": "🟢🛩️ Волгоград - Гумрак, URWW",
+        "inKta": true
+      },
+      {
+        "id": "d55e9e142f53f2a3",
+        "action": "REMOVE",
+        "name": "Капустин Яр",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-01T13:54:20+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5923",
+        "text": "🟢 а/д Капустин Яр",
+        "inKta": false
+      }
+    ]
   }
 ]
