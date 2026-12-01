@@ -41971,5 +41971,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5906,
+    "timestamp": "2026-12-01T00:43:02+00:00",
+    "text": "🔴🛩️ Санкт-Петербург - Пулково, ULLI",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5906",
+    "events": [
+      {
+        "id": "e17147068dd8b2de",
+        "action": "ADD",
+        "name": "Пулково",
+        "icao": "ULLI",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-01T00:43:02+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5906",
+        "text": "🔴🛩️ Санкт-Петербург - Пулково, ULLI",
+        "inKta": true
+      }
+    ]
   }
 ]
