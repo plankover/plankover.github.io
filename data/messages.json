@@ -42722,5 +42722,41 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5930,
+    "timestamp": "2026-12-01T18:47:33+00:00",
+    "text": "🔴 Конаково / 50 км\n🔴 Сергиев Посад / 30 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5930",
+    "events": [
+      {
+        "id": "e60451b4bfaadb7b",
+        "action": "ADD",
+        "name": "Конаково",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-01T18:47:33+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5930",
+        "text": "🔴 Конаково / 50 км",
+        "inKta": false
+      },
+      {
+        "id": "0ebd9e2d2398194c",
+        "action": "ADD",
+        "name": "Сергиев Посад",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-01T18:47:33+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5930",
+        "text": "🔴 Сергиев Посад / 30 км",
+        "inKta": false
+      }
+    ]
   }
 ]
