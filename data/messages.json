@@ -42168,22 +42168,42 @@
     "chatId": -1003822338715,
     "messageId": 5913,
     "timestamp": "2026-12-01T12:44:21+00:00",
-    "text": "🔴🛩️ Геленджик, URKG",
+    "text": "🔴🛩️ Геленджик, URKG / 30 км\n🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/5913",
     "events": [
       {
-        "id": "f24fbb526431e859",
+        "id": "eb0460ac0f5a7e3e",
         "action": "ADD",
         "name": "Геленджик",
         "icao": "URKG",
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 30.0,
         "messageTimestamp": "2026-12-01T12:44:21+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/5913",
-        "text": "🔴🛩️ Геленджик, URKG",
+        "text": "🔴🛩️ Геленджик, URKG / 30 км",
         "inKta": true
+      },
+      {
+        "id": "4f31f9d22acf1441",
+        "action": "ADD",
+        "name": "Новороссийск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-01T12:44:21+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5913",
+        "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
+        "affectedAirports": [
+          {
+            "name": "Геленджик",
+            "icao": "URKG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       }
     ]
   },
