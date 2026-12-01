@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T12:24:22.912730+00:00",
+  "updatedAt": "2026-12-01T12:44:22.332799+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -31,6 +31,36 @@
       "inKta": false,
       "lat": 57.9791414,
       "lon": 33.2537994
+    },
+    {
+      "id": "f1871f5496c65341",
+      "action": "ADD",
+      "name": "Сочи",
+      "icao": "URSS",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-01T12:44:05+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5912",
+      "text": "🔴🛩️ Сочи, URSS",
+      "inKta": true,
+      "lat": 43.4439715,
+      "lon": 39.9400928
+    },
+    {
+      "id": "f24fbb526431e859",
+      "action": "ADD",
+      "name": "Геленджик",
+      "icao": "URKG",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-01T12:44:21+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5913",
+      "text": "🔴🛩️ Геленджик, URKG",
+      "inKta": true,
+      "lat": 44.58209,
+      "lon": 38.01248
     }
   ],
   "forecasts": [
