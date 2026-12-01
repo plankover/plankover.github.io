@@ -42567,35 +42567,16 @@
     "chatId": -1003822338715,
     "messageId": 5925,
     "timestamp": "2026-12-01T14:00:11+00:00",
-    "text": "🟢🛩️ Пенза, UWPP\n🟢🛩️ Саратов - Гагарин, UWSG",
+    "text": "✅ Ранее объявленные, за исключением:\n\n🔴🛩️ Геленджик, URKG / 30 км\n🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/5925",
     "events": [
       {
-        "id": "fe56b85f357bafda",
-        "action": "REMOVE",
-        "name": "Пенза",
-        "icao": "UWPP",
-        "kind": "airport",
-        "type": "full",
-        "radiusKm": null,
+        "id": "26cd2d98eb4faa87",
+        "action": "CLEAR",
         "messageTimestamp": "2026-12-01T14:00:11+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/5925",
-        "text": "🟢🛩️ Пенза, UWPP",
-        "inKta": true
-      },
-      {
-        "id": "621719686b2721f5",
-        "action": "REMOVE",
-        "name": "Гагарин",
-        "icao": "UWSG",
-        "kind": "airport",
-        "type": "full",
-        "radiusKm": null,
-        "messageTimestamp": "2026-12-01T14:00:11+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/5925",
-        "text": "🟢🛩️ Саратов - Гагарин, UWSG",
-        "inKta": true
+        "text": "✅ Ранее объявленные, за исключением:\n\n🔴🛩️ Геленджик, URKG / 30 км\n🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5925"
       }
     ]
   }

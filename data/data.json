@@ -1,53 +1,6 @@
 {
-  "updatedAt": "2026-12-01T14:01:09.503399+00:00",
+  "updatedAt": "2026-12-01T14:02:23.343886+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [
-    {
-      "id": "eb0460ac0f5a7e3e",
-      "action": "ADD",
-      "name": "Геленджик",
-      "icao": "URKG",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 30.0,
-      "messageTimestamp": "2026-12-01T12:44:21+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5913",
-      "text": "🔴🛩️ Геленджик, URKG / 30 км",
-      "inKta": true,
-      "lat": 44.58209,
-      "lon": 38.01248
-    },
-    {
-      "id": "4f31f9d22acf1441",
-      "action": "ADD",
-      "name": "Новороссийск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 30.0,
-      "messageTimestamp": "2026-12-01T12:44:21+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5913",
-      "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
-      "affectedAirports": [
-        {
-          "name": "Геленджик",
-          "icao": "URKG",
-          "kind": "airport",
-          "lat": 44.58209,
-          "lon": 38.01248
-        }
-      ],
-      "inKta": false,
-      "lat": 44.7239578,
-      "lon": 37.7690711
-    }
-  ],
-  "forecasts": [
-    {
-      "label": "Оперативный",
-      "timestamp": "2026-12-01T13:07:37+00:00",
-      "text": "⚠️ Также возможны ограничения: Нижегородская, Ульяновская, Самарская области; Республики Мордовия, Татарстан, Чувашия",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5920"
-    }
-  ]
+  "restrictions": [],
+  "forecasts": []
 }
