@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:01:03.245819+00:00",
+  "updatedAt": "2026-12-01T19:06:23.067144+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -135,6 +135,21 @@
       "inKta": true,
       "lat": 57.5604597,
       "lon": 40.1579512
+    },
+    {
+      "id": "779349003e1450fd",
+      "action": "ADD",
+      "name": "Шереметьево",
+      "icao": "UUEE",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-01T19:04:47+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5932",
+      "text": "🔴🛩️ Шереметьево, UUEE",
+      "inKta": true,
+      "lat": 55.9760876,
+      "lon": 37.4238008
     }
   ],
   "forecasts": []
