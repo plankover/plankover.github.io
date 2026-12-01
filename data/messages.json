@@ -42308,22 +42308,29 @@
     "chatId": -1003822338715,
     "messageId": 5917,
     "timestamp": "2026-12-01T13:01:56+00:00",
-    "text": "🔴🛩️ Волгоград - Гумрак, URWW\n\nВ аэропорту воздушная тревога",
-    "entities": [],
+    "text": "🔴🛩️ Волгоград - Гумрак, URWW / 50 км \nКОВЕР ВОЛГОГРАД (ГУМРАК) АЭР. ВОЛГОГРАД (ГУМРАК) ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС.\n\nВ аэропорту воздушная тревога",
+    "entities": [
+      {
+        "offset": 40,
+        "length": 77,
+        "type": "blockquote"
+      }
+    ],
     "sourceUrl": "https://t.me/PlanKoverTDay/5917",
     "events": [
       {
-        "id": "29950ea388050ddf",
+        "id": "3e731d7748a55811",
         "action": "ADD",
         "name": "Гумрак",
         "icao": "URWW",
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 50.0,
         "messageTimestamp": "2026-12-01T13:01:56+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/5917",
-        "text": "🔴🛩️ Волгоград - Гумрак, URWW",
-        "inKta": true
+        "text": "🔴🛩️ Волгоград - Гумрак, URWW / 50 км ",
+        "inKta": true,
+        "notamText": "КОВЕР ВОЛГОГРАД (ГУМРАК) АЭР. ВОЛГОГРАД (ГУМРАК) ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС."
       }
     ]
   },
@@ -42416,21 +42423,32 @@
     "chatId": -1003822338715,
     "messageId": 5921,
     "timestamp": "2026-12-01T13:19:55+00:00",
-    "text": "🔴 Плёс (🛩️ Саратов - Гагарин, UWSG)",
-    "entities": [],
+    "text": "🔴 Плёс (🛩️ Саратов - Гагарин, UWSG) / 150 км\nСИГНАЛ КОВЕР ПЛЕС. АЭРОПОРТ САРАТОВ(ГАГАРИН) ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС\n\n🔴 Пенза (🛩️ Пенза, UWPP) / 50 км\nСИГНАЛ КОВЕР (ПЕНЗА). АЭРОПОРТ ПЕНЗА ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС",
+    "entities": [
+      {
+        "offset": 47,
+        "length": 70,
+        "type": "blockquote"
+      },
+      {
+        "offset": 154,
+        "length": 62,
+        "type": "blockquote"
+      }
+    ],
     "sourceUrl": "https://t.me/PlanKoverTDay/5921",
     "events": [
       {
-        "id": "07f8928694b4b215",
+        "id": "2328a40e4b55841a",
         "action": "ADD",
         "name": "Плёс",
         "icao": null,
         "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 150.0,
         "messageTimestamp": "2026-12-01T13:19:55+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/5921",
-        "text": "🔴 Плёс (🛩️ Саратов - Гагарин, UWSG)",
+        "text": "🔴 Плёс (🛩️ Саратов - Гагарин, UWSG) / 150 км",
         "affectedAirports": [
           {
             "name": "Гагарин",
@@ -42439,6 +42457,27 @@
           }
         ],
         "inKta": false
+      },
+      {
+        "id": "d07a09b0055b6e9a",
+        "action": "ADD",
+        "name": "Пенза",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-01T13:19:55+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5921",
+        "text": "🔴 Пенза (🛩️ Пенза, UWPP) / 50 км",
+        "affectedAirports": [
+          {
+            "name": "Пенза",
+            "icao": "UWPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "notamText": "СИГНАЛ КОВЕР ПЛЕС. АЭРОПОРТ САРАТОВ(ГАГАРИН) ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС\nСИГНАЛ КОВЕР (ПЕНЗА). АЭРОПОРТ ПЕНЗА ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС"
       }
     ]
   }
