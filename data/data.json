@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T03:42:23.091979+00:00",
+  "updatedAt": "2026-12-01T04:14:30.427197+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -46,36 +46,6 @@
       "inKta": false,
       "lat": 57.9791414,
       "lon": 33.2537994
-    },
-    {
-      "id": "521d6b2691c82512",
-      "action": "ADD",
-      "name": "Псков",
-      "icao": "ULOO",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-11-30T22:40:43+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5904",
-      "text": "🔴🛩️ Псков, ULOO",
-      "inKta": true,
-      "lat": 57.7594629,
-      "lon": 29.5587337
-    },
-    {
-      "id": "6f0953332358e6c5",
-      "action": "ADD",
-      "name": "Пулково",
-      "icao": "ULLI",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-01T03:41:44+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5907",
-      "text": "🟡🛩️ Санкт-Петербург - Пулково, ULLI",
-      "inKta": true,
-      "lat": 59.8016986,
-      "lon": 30.2676011
     }
   ],
   "forecasts": [
