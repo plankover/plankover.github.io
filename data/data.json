@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:58:24.023622+00:00",
+  "updatedAt": "2026-12-01T22:01:02.394153+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -141,6 +141,26 @@
       "inKta": true,
       "lat": 51.7139093,
       "lon": 46.1672319
+    },
+    {
+      "id": "55395438f7c94f12",
+      "action": "ADD",
+      "name": "Внуково",
+      "icao": "UUWW",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-01T22:00:54+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5937",
+      "text": "🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-330)",
+      "sector": {
+        "radiusKm": 100.0,
+        "startAzimuth": 150,
+        "endAzimuth": 330
+      },
+      "inKta": true,
+      "lat": 55.5995278,
+      "lon": 37.2735752
     }
   ],
   "forecasts": []

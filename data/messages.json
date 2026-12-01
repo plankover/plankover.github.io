@@ -42901,5 +42901,46 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5937,
+    "timestamp": "2026-12-01T22:00:54+00:00",
+    "text": "🟢🛩️ Шереметьево, UUEE\n\n🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-330)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5937",
+    "events": [
+      {
+        "id": "85e487f327d1f523",
+        "action": "REMOVE",
+        "name": "Шереметьево",
+        "icao": "UUEE",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-01T22:00:54+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5937",
+        "text": "🟢🛩️ Шереметьево, UUEE",
+        "inKta": true
+      },
+      {
+        "id": "55395438f7c94f12",
+        "action": "ADD",
+        "name": "Внуково",
+        "icao": "UUWW",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-01T22:00:54+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5937",
+        "text": "🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-330)",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 150,
+          "endAzimuth": 330
+        },
+        "inKta": true
+      }
+    ]
   }
 ]
