@@ -65,3 +65,16 @@ GitHub → Settings → Developer settings → GitHub Apps → New GitHub App:
 - Первым этапом панель управляет ручным слоем поверх Telegram-данных; она не переписывает сообщения канала и не редактирует исходный parser.
 - Удаление вручную снятого ограничения возможно удалением соответствующего override из файла; UI для управления историей корректировок можно расширить следующим шагом.
 - Перед реальным использованием нужно проверить ручное добавление/снятие на тестовом объекте и проверить конфликт ручных правок с новыми сообщениями Telegram.
+
+
+## 5. Cloudflare Workers Builds
+
+The Worker is deployed from the `admin-api` directory of the `main` branch.
+
+- Build command: `npm install`
+- Deploy command: `npx wrangler deploy`
+- Preview builds: disabled
+- Preview command: empty
+- Cloudflare-managed secrets remain configured in the Worker environment and must not be committed to this repository.
+
+After connecting the repository in Cloudflare Workers Builds, a new commit on `main` starts the first deployment. Verify the build result in Cloudflare before testing OAuth or using the admin panel.
