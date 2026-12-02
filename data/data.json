@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:36:24.854646+00:00",
+  "updatedAt": "2026-12-02T21:38:25.595372+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -419,35 +419,36 @@
       "lon": 49.1115022
     },
     {
-      "id": "b3f76a87a0711c7c",
+      "id": "8822f8de5c1e6ca1",
       "action": "ADD",
-      "name": "Баратаевка",
-      "icao": "UWLL",
-      "kind": "airport",
+      "name": "Биринск",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 150.0,
       "messageTimestamp": "2026-12-02T21:35:56+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/5968",
-      "text": "🔴🛩️ Ульяновск - Баратаевка, UWLL",
-      "inKta": true,
-      "lat": 54.2690213,
-      "lon": 48.2248287
-    },
-    {
-      "id": "e84246e5e2433bc6",
-      "action": "ADD",
-      "name": "Курумоч",
-      "icao": "UWWW",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-02T21:35:56+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5968",
-      "text": "❔🔴🛩️ Самара - Курумоч, UWWW",
-      "inKta": true,
-      "uncertain": true,
-      "lat": 53.5057511,
-      "lon": 50.1569939
+      "text": "🔴 Биринск (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 (❔) км",
+      "affectedAirports": [
+        {
+          "name": "Баратаевка",
+          "icao": "UWLL",
+          "kind": "airport",
+          "lat": 54.2690213,
+          "lon": 48.2248287
+        },
+        {
+          "name": "Курумоч",
+          "icao": "UWWW",
+          "kind": "airport",
+          "lat": 53.5057511,
+          "lon": 50.1569939
+        }
+      ],
+      "inKta": false,
+      "radiusUncertain": true,
+      "lat": 53.5798818,
+      "lon": 48.6498061
     }
   ],
   "forecasts": [
