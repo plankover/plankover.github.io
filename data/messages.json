@@ -43596,5 +43596,35 @@
         "snapshot": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5952,
+    "timestamp": "2026-12-02T19:10:32+00:00",
+    "text": "🟢🛩️ Домодедово, UUDD (🛩️ Жуковский, UUBW)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5952",
+    "events": [
+      {
+        "id": "01702745a594162b",
+        "action": "REMOVE",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-02T19:10:32+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5952",
+        "text": "🟢🛩️ Домодедово, UUDD (🛩️ Жуковский, UUBW)",
+        "affectedAirports": [
+          {
+            "name": "Жуковский",
+            "icao": "UUBW",
+            "kind": "airport"
+          }
+        ],
+        "inKta": true
+      }
+    ]
   }
 ]
