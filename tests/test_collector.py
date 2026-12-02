@@ -7,7 +7,65 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import collector
-from collector import build_data_payload, cache_coords, fetch_updates, polling_timeout, resolve_event_coords, apply_admin_overrides
+from collector import build_data_payload, build_active, cache_coords, fetch_updates, polling_timeout, resolve_event_coords, apply_admin_overrides
+from parser import parse_message
+
+
+
+class TelegramUpdateMarkerTests(unittest.TestCase):
+    def test_update_marker_parses_new_yellow_status_and_target(self):
+        events = parse_message("🔄 🟡 Казань / 25 км азимуты 40-120", "2026-12-02T10:00:00+00:00")
+        self.assertEqual(len(events), 1)
+        event = events[0]
+        self.assertEqual(event["action"], "UPDATE")
+        self.assertEqual(event["name"], "Казань")
+        self.assertEqual(event["type"], "partial")
+        self.assertEqual(event["radiusKm"], 25)
+        self.assertEqual(event["sector"]["startAzimuth"], 40)
+        self.assertEqual(event["sector"]["endAzimuth"], 120)
+
+    def test_update_marker_without_color_keeps_status_implicit(self):
+        events = parse_message("🔄 Казань / 30 км", "2026-12-02T10:00:00+00:00")
+        self.assertEqual(events[0]["action"], "UPDATE")
+        self.assertNotIn("type", events[0])
+        self.assertEqual(events[0]["radiusKm"], 30)
+
+    def test_update_replaces_radius_status_and_sector(self):
+        history = [
+            {"timestamp": "2026-12-02T09:00:00+00:00", "events": [{
+                "id": "old", "action": "ADD", "name": "Казань", "icao": None,
+                "kind": "city", "type": "partial", "radiusKm": 20,
+                "sector": {"radiusKm": 20, "startAzimuth": 30, "endAzimuth": 90},
+            }]},
+            {"timestamp": "2026-12-02T10:00:00+00:00", "events": [{
+                "id": "new", "action": "UPDATE", "name": "Казань", "icao": None,
+                "kind": "city", "type": "full", "radiusKm": 35, "sector": None,
+            }]},
+        ]
+        active, _ = build_active(history)
+        self.assertEqual(len(active), 1)
+        self.assertEqual(active[0]["id"], "new")
+        self.assertEqual(active[0]["type"], "full")
+        self.assertEqual(active[0]["radiusKm"], 35)
+        self.assertIsNone(active[0].get("sector"))
+
+    def test_update_without_status_keeps_previous_status(self):
+        history = [
+            {"timestamp": "2026-12-02T09:00:00+00:00", "events": [{
+                "id": "old", "action": "ADD", "name": "Казань", "icao": None,
+                "kind": "city", "type": "partial", "radiusKm": 20,
+                "sector": {"radiusKm": 20, "startAzimuth": 30, "endAzimuth": 90},
+            }]},
+            {"timestamp": "2026-12-02T10:00:00+00:00", "events": [{
+                "id": "new", "action": "UPDATE", "name": "Казань", "icao": None,
+                "kind": "city", "radiusKm": 35,
+            }]},
+        ]
+        active, _ = build_active(history)
+        self.assertEqual(len(active), 1)
+        self.assertEqual(active[0]["type"], "partial")
+        self.assertEqual(active[0]["radiusKm"], 35)
+        self.assertEqual(active[0]["sector"]["startAzimuth"], 30)
 
 
 class DataPayloadTests(unittest.TestCase):
