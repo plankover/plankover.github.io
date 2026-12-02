@@ -49,6 +49,23 @@ class TelegramUpdateMarkerTests(unittest.TestCase):
         self.assertEqual(active[0]["radiusKm"], 35)
         self.assertIsNone(active[0].get("sector"))
 
+    def test_update_without_icao_matches_existing_airport_by_name(self):
+        history = [
+            {"timestamp": "2026-12-02T09:00:00+00:00", "events": [{
+                "id": "old", "action": "ADD", "name": "Казань", "icao": "UWKD",
+                "kind": "airport", "type": "full", "radiusKm": 20,
+            }]},
+            {"timestamp": "2026-12-02T10:00:00+00:00", "events": [{
+                "id": "new", "action": "UPDATE", "name": "Казань", "icao": None,
+                "kind": "city", "type": "partial", "radiusKm": 15,
+            }]},
+        ]
+        active, _ = build_active(history)
+        self.assertEqual(len(active), 1)
+        self.assertEqual(active[0]["id"], "new")
+        self.assertEqual(active[0]["icao"], "UWKD")
+        self.assertEqual(active[0]["type"], "partial")
+
     def test_green_removal_clears_updated_restriction(self):
         history = [
             {"timestamp": "2026-12-02T09:00:00+00:00", "events": [{
