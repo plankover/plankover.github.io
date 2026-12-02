@@ -1,0 +1,195 @@
+/**
+ * Plan Kover admin API.
+ * Secrets are configured with `wrangler secret put`; never put them in source control.
+ */
+const API = "https://api.github.com";
+const REPO = "plankover/plankover.github.io";
+const DATA_PATH = "data/data.json";
+const OVERRIDES_PATH = "data/admin-overrides.json";
+const WORKFLOW = "telegram-collector.yml";
+const COOKIE = "pk_admin_session";
+const STATE_COOKIE = "pk_oauth_state";
+
+function b64url(input) {
+  const bytes = typeof input === "string" ? new TextEncoder().encode(input) : input;
+  let binary = "";
+  for (const b of bytes) binary += String.fromCharCode(b);
+  return btoa(binary).replace(/=/g, "").replace(/\+/g, "-").replace(/\//g, "_");
+}
+function fromB64url(s) {
+  const raw = atob(s.replace(/-/g, "+").replace(/_/g, "/") + "=".repeat((4 - s.length % 4) % 4));
+  return Uint8Array.from(raw, c => c.charCodeAt(0));
+}
+async function hmac(value, secret) {
+  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  return b64url(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(value)));
+}
+async function signed(value, secret) {
+  const body = b64url(JSON.stringify(value));
+  return body + "." + await hmac(body, secret);
+}
+async function verifySigned(token, secret) {
+  if (!token || !token.includes(".")) return null;
+  const [body, sig] = token.split(".");
+  if (await hmac(body, secret) !== sig) return null;
+  try { return JSON.parse(new TextDecoder().decode(fromB64url(body))); } catch { return null; }
+}
+function cookies(request) {
+  return Object.fromEntries((request.headers.get("Cookie") || "").split(";").map(v => v.trim()).filter(Boolean).map(v => {
+    const i = v.indexOf("="); return [v.slice(0, i), decodeURIComponent(v.slice(i + 1))];
+  }));
+}
+function cookie(name, value, maxAge) {
+  return name + "=" + encodeURIComponent(value) + "; Path=/; HttpOnly; Secure; SameSite=None; Max-Age=" + maxAge;
+}
+function response(body, status = 200, headers = {}) {
+  return new Response(body, { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...headers } });
+}
+function json(data, status = 200, headers = {}) { return response(JSON.stringify(data), status, headers); }
+function cors(env) {
+  return { "Access-Control-Allow-Origin": env.CORS_ORIGIN, "Access-Control-Allow-Credentials": "true", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Allow-Methods": "GET,POST,OPTIONS", "Vary": "Origin" };
+}
+async function requireAdmin(request, env) {
+  const token = cookies(request)[COOKIE];
+  const session = await verifySigned(token, env.SESSION_SECRET);
+  if (!session || session.exp < Date.now() || session.login !== env.ADMIN_GITHUB_LOGIN) return null;
+  return session;
+}
+async function githubAppToken(env) {
+  const now = Math.floor(Date.now() / 1000);
+  const header = b64url(JSON.stringify({ alg: "RS256", typ: "JWT" }));
+  const payload = b64url(JSON.stringify({ iat: now - 30, exp: now + 540, iss: env.GITHUB_APP_ID }));
+  const pem = env.GITHUB_APP_PRIVATE_KEY.replace(/\\n/g, "\n").replace(/-----BEGIN PRIVATE KEY-----|-----END PRIVATE KEY-----|\s/g, "");
+  const der = Uint8Array.from(atob(pem), c => c.charCodeAt(0));
+  const key = await crypto.subtle.importKey("pkcs8", der, { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" }, false, ["sign"]);
+  const signature = await crypto.subtle.sign("RSASSA-PKCS1-v1_5", key, new TextEncoder().encode(header + "." + payload));
+  const jwt = header + "." + payload + "." + b64url(signature);
+  const r = await fetch(API + "/app/installations/" + env.GITHUB_INSTALLATION_ID + "/access_tokens", {
+    method: "POST", headers: { Authorization: "Bearer " + jwt, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" }
+  });
+  if (!r.ok) throw new Error("GitHub App token error: " + r.status);
+  return (await r.json()).token;
+}
+async function gh(env, path, options = {}) {
+  const token = await githubAppToken(env);
+  const r = await fetch(API + path, { ...options, headers: {
+    Authorization: "Bearer " + token, Accept: "application/vnd.github+json",
+    "X-GitHub-Api-Version": "2022-11-28", "Content-Type": "application/json", ...(options.headers || {})
+  }});
+  const body = await r.text();
+  if (!r.ok) throw new Error("GitHub API " + r.status + ": " + body.slice(0, 400));
+  return body ? JSON.parse(body) : null;
+}
+async function readRepoFile(env, path) {
+  const file = await gh(env, "/repos/" + REPO + "/contents/" + path);
+  const bytes = Uint8Array.from(atob(file.content.replace(/\n/g, "")), c => c.charCodeAt(0));
+  return { sha: file.sha, text: new TextDecoder().decode(bytes) };
+}
+async function writeRepoFile(env, path, content, sha, message) {
+  return gh(env, "/repos/" + REPO + "/contents/" + path, {
+    method: "PUT",
+    body: JSON.stringify({ message, content: btoa(unescape(encodeURIComponent(content))), sha, branch: "main" })
+  });
+}
+async function audit(env, login, action, detail) {
+  await env.DB.prepare("INSERT INTO audit_log (actor, action, detail, created_at) VALUES (?, ?, ?, ?)")
+    .bind(login, action, JSON.stringify(detail || {}), new Date().toISOString()).run();
+}
+function normalizeName(v) { return String(v || "").toLocaleLowerCase("ru").replace(/[^а-яa-z0-9]/g, ""); }
+function validateOverride(item) {
+  if (!item || !["add", "remove", "update"].includes(item.action)) throw new Error("Неизвестный тип изменения.");
+  if (item.action === "add") {
+    const e = item.event || {};
+    if (!String(e.name || "").trim()) throw new Error("Укажите название объекта.");
+    if (!["full", "partial"].includes(e.type)) throw new Error("Выберите красный или жёлтый статус.");
+    if (e.lat != null && (Number(e.lat) < -90 || Number(e.lat) > 90)) throw new Error("Некорректная широта.");
+    if (e.lon != null && (Number(e.lon) < -180 || Number(e.lon) > 180)) throw new Error("Некорректная долгота.");
+    if (e.radiusKm != null && (Number(e.radiusKm) <= 0 || Number(e.radiusKm) > 1000)) throw new Error("Радиус должен быть от 0 до 1000 км.");
+  }
+  if (item.action !== "add" && !(item.target && (item.target.id || item.target.icao || item.target.name))) throw new Error("Не указан объект для изменения.");
+}
+async function apiRoute(request, env, path, session) {
+  if (path === "/api/me" && request.method === "GET") return json({ login: session.login });
+  if (path === "/api/dashboard" && request.method === "GET") {
+    const [dataFile, runs, auditRows] = await Promise.all([
+      readRepoFile(env, DATA_PATH),
+      gh(env, "/repos/" + REPO + "/actions/runs?per_page=12"),
+      env.DB.prepare("SELECT actor, action, detail, created_at FROM audit_log ORDER BY id DESC LIMIT 20").all()
+    ]);
+    const data = JSON.parse(dataFile.text);
+    return json({
+      updatedAt: data.updatedAt || null, restrictions: (data.restrictions || []).length,
+      forecasts: (data.forecasts || []).length,
+      runs: (runs.workflow_runs || []).map(x => ({ id: x.id, name: x.name, event: x.event, status: x.status, conclusion: x.conclusion, createdAt: x.created_at, url: x.html_url })),
+      audit: auditRows.results || []
+    });
+  }
+  if (path === "/api/overrides" && request.method === "GET") {
+    try { return json(JSON.parse((await readRepoFile(env, OVERRIDES_PATH)).text)); }
+    catch (e) { if (String(e).includes("GitHub API 404")) return json({ version: 1, items: [] }); throw e; }
+  }
+  if (path === "/api/overrides" && request.method === "POST") {
+    const body = await request.json();
+    if (!Array.isArray(body.items) || body.items.length > 500) return json({ error: "Некорректный список изменений." }, 400, cors(env));
+    body.items.forEach(validateOverride);
+    let sha = null;
+    try { sha = (await readRepoFile(env, OVERRIDES_PATH)).sha; } catch (e) { if (!String(e).includes("GitHub API 404")) throw e; }
+    const content = JSON.stringify({ version: 1, updatedAt: new Date().toISOString(), items: body.items }, null, 2) + "\n";
+    await writeRepoFile(env, OVERRIDES_PATH, content, sha, "Admin: update map overrides");
+    await audit(env, session.login, "overrides.updated", { count: body.items.length });
+    return json({ ok: true, count: body.items.length });
+  }
+  if (path === "/api/dispatch" && request.method === "POST") {
+    await gh(env, "/repos/" + REPO + "/actions/workflows/" + WORKFLOW + "/dispatches", {
+      method: "POST", body: JSON.stringify({ ref: "main" })
+    });
+    await audit(env, session.login, "collector.dispatched", {});
+    return json({ ok: true });
+  }
+  return json({ error: "Not found" }, 404, cors(env));
+}
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    const origin = request.headers.get("Origin");
+    const headers = cors(env);
+    if (request.method === "OPTIONS") return new Response(null, { status: 204, headers });
+    if (origin && origin !== env.CORS_ORIGIN) return json({ error: "Origin not allowed" }, 403);
+    try {
+      if (url.pathname === "/auth/login") {
+        const state = b64url(crypto.getRandomValues(new Uint8Array(24)));
+        const signedState = await signed({ state, exp: Date.now() + 600000 }, env.SESSION_SECRET);
+        const redirect = "https://github.com/login/oauth/authorize?client_id=" + encodeURIComponent(env.OAUTH_CLIENT_ID) +
+          "&redirect_uri=" + encodeURIComponent(env.OAUTH_CALLBACK_URL) + "&scope=read:user&state=" + state;
+        return new Response(null, { status: 302, headers: { Location: redirect, "Set-Cookie": cookie(STATE_COOKIE, signedState, 600), "Cache-Control": "no-store" } });
+      }
+      if (url.pathname === "/auth/callback") {
+        const state = await verifySigned(cookies(request)[STATE_COOKIE], env.SESSION_SECRET);
+        if (!state || state.exp < Date.now() || state.state !== url.searchParams.get("state")) return new Response("OAuth state invalid", { status: 400 });
+        const exchange = await fetch("https://github.com/login/oauth/access_token", {
+          method: "POST", headers: { Accept: "application/json", "Content-Type": "application/json" },
+          body: JSON.stringify({ client_id: env.OAUTH_CLIENT_ID, client_secret: env.OAUTH_CLIENT_SECRET, code: url.searchParams.get("code"), redirect_uri: env.OAUTH_CALLBACK_URL })
+        });
+        const tokenData = await exchange.json();
+        if (!tokenData.access_token) return new Response("GitHub OAuth failed", { status: 401 });
+        const userResponse = await fetch("https://api.github.com/user", { headers: { Authorization: "Bearer " + tokenData.access_token, Accept: "application/vnd.github+json", "User-Agent": "PlanKover-Admin" } });
+        const user = await userResponse.json();
+        if (!user.login || user.login.toLowerCase() !== env.ADMIN_GITHUB_LOGIN.toLowerCase()) return new Response("Доступ запрещён: этот GitHub-аккаунт не является администратором.", { status: 403 });
+        const session = await signed({ login: user.login, exp: Date.now() + 8 * 60 * 60 * 1000 }, env.SESSION_SECRET);
+        return new Response(null, { status: 302, headers: { Location: env.ADMIN_URL, "Set-Cookie": [cookie(COOKIE, session, 28800), cookie(STATE_COOKIE, "", 0)], "Cache-Control": "no-store" } });
+      }
+      if (url.pathname === "/auth/logout") return new Response(null, { status: 302, headers: { Location: env.ADMIN_URL, "Set-Cookie": cookie(COOKIE, "", 0) } });
+      if (url.pathname.startsWith("/api/")) {
+        const session = await requireAdmin(request, env);
+        if (!session) return json({ error: "Требуется вход через GitHub." }, 401, headers);
+        const result = await apiRoute(request, env, url.pathname, session);
+        const merged = new Headers(result.headers);
+        for (const [k, v] of Object.entries(headers)) merged.set(k, v);
+        return new Response(result.body, { status: result.status, headers: merged });
+      }
+      return new Response("Plan Kover admin API", { status: 200 });
+    } catch (error) {
+      return json({ error: error.message || "Internal error" }, 500, headers);
+    }
+  }
+};
