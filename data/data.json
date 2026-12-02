@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:50:39.989008+00:00",
+  "updatedAt": "2026-12-02T22:32:33.222310+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -487,6 +487,54 @@
       "inKta": false,
       "lat": 54.6571958,
       "lon": 39.6308884
+    },
+    {
+      "id": "edd162cad4e674c7",
+      "action": "ADD",
+      "name": "Нижнекамск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-02T22:31:06+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5970",
+      "text": "🔴 Нижнекамск (🛩️ Бегишево, UWKE) / 100 км",
+      "affectedAirports": [
+        {
+          "name": "Бегишево",
+          "icao": "UWKE",
+          "kind": "airport",
+          "lat": 55.5655378,
+          "lon": 52.0988028
+        }
+      ],
+      "inKta": false,
+      "lat": 55.6412879,
+      "lon": 51.8160376
+    },
+    {
+      "id": "2c4b86236634a376",
+      "action": "ADD",
+      "name": "Альметьевск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-02T22:31:06+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5970",
+      "text": "🔴 Альметьевск (🛩️ Бугульма, UWKB) / 50 км",
+      "affectedAirports": [
+        {
+          "name": "Бугульма",
+          "icao": "UWKB",
+          "kind": "airport",
+          "lat": 54.6375722,
+          "lon": 52.7976418
+        }
+      ],
+      "inKta": false,
+      "lat": 54.9005008,
+      "lon": 52.2963777
     }
   ],
   "forecasts": [
