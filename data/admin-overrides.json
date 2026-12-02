@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T18:27:19.655Z",
+  "updatedAt": "2026-12-02T18:33:10.512Z",
   "items": [
     {
       "id": "96a7d5cc-b432-47a2-900e-22da10e19519",
@@ -39,6 +39,15 @@
       "patch": {
         "type": "partial",
         "radiusKm": 109
+      }
+    },
+    {
+      "id": "f797448e-67ff-4c5b-a09d-cb2d9b99f118",
+      "action": "remove",
+      "target": {
+        "id": "7130f8022c4b8bb6",
+        "icao": "UUDD",
+        "name": "Домодедово"
       }
     }
   ]
