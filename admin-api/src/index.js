@@ -75,7 +75,7 @@ function der(tag, content) {
 }
 function pkcs8KeyBytes(pem) {
   const clean = pem.replace(/\\n/g, "\n").trim();
-  const body = clean.replace(/-----BEGIN [^-]+-----|-----END [^-]+-----|\\s/g, "");
+  const body = clean.replace(/-----BEGIN [^-]+-----|-----END [^-]+-----|\s/g, "");
   const raw = Uint8Array.from(atob(body), c => c.charCodeAt(0));
   if (clean.includes("BEGIN PRIVATE KEY")) return raw;
   if (!clean.includes("BEGIN RSA PRIVATE KEY")) throw new Error("GitHub App key must be an RSA PEM private key.");
@@ -93,9 +93,8 @@ async function githubAppToken(env) {
   const now = Math.floor(Date.now() / 1000);
   const header = b64url(JSON.stringify({ alg: "RS256", typ: "JWT" }));
   const payload = b64url(JSON.stringify({ iat: now - 30, exp: now + 540, iss: env.GITHUB_APP_ID }));
-  const pem = env.GITHUB_APP_PRIVATE_KEY.replace(/\\n/g, "\n").replace(/-----BEGIN PRIVATE KEY-----|-----END PRIVATE KEY-----|\s/g, "");
-  const der = Uint8Array.from(atob(pem), c => c.charCodeAt(0));
-  const key = await crypto.subtle.importKey("pkcs8", der, { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" }, false, ["sign"]);
+  const keyDer = pkcs8KeyBytes(env.GITHUB_APP_PRIVATE_KEY);
+  const key = await crypto.subtle.importKey("pkcs8", keyDer, { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" }, false, ["sign"]);
   const signature = await crypto.subtle.sign("RSASSA-PKCS1-v1_5", key, new TextEncoder().encode(header + "." + payload));
   const jwt = header + "." + payload + "." + b64url(signature);
   const r = await fetch(API + "/app/installations/" + env.GITHUB_INSTALLATION_ID + "/access_tokens", {
