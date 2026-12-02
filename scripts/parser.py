@@ -72,7 +72,7 @@ def detect_action(text):
 def parse_target_line(line):
     """Parse the restriction center and separately identify an explicit KTA marker."""
     line = clean_text(line)
-    marker_match = re.search(r"[🔴🟡🟢]|⬜️", line)
+    marker_match = re.search(r"[🔴🟡🟢🔄]|⬜️", line)
     if not line or not marker_match:
         return None
 
@@ -391,10 +391,10 @@ def parse_message(message, published_at=None, source_url=None, entities=None):
             continue
         radius = parse_radius(line)
         sector = parse_sector(line)
-        marker_match = re.search(r"[🔴🟡🟢]", line)
+        marker_match = re.search(r"[🔴🟡🟢🔄]", line)
         marker = marker_match.group(0) if marker_match else ""
         yellow = marker == "🟡"
-        line_action = "REMOVE" if marker in {"🟢", "⬜️"} else "ADD"
+        line_action = "REMOVE" if marker in {"🟢", "⬜️"} else ("UPDATE" if marker == "🔄" else "ADD")
         key = target.get("icao") or target["name"].casefold()
         eid = hashlib.sha256(f"{digest}|{key}|{line_no}".encode()).hexdigest()[:16]
         uncertain_restriction = bool(re.match(r"^\s*❔\s*[🔴🟡]", line))
