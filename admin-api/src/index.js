@@ -80,6 +80,9 @@ function der(tag, content) {
   return concatBytes(Uint8Array.of(tag), length, content);
 }
 function pkcs8KeyBytes(pem) {
+  if (typeof pem !== "string" || !pem.trim()) {
+    throw new Error("Missing Worker secret GITHUB_APP_PRIVATE_KEY in the Production environment.");
+  }
   const clean = pem.replace(/\\n/g, "\n").trim();
   const body = clean.replace(/-----BEGIN [^-]+-----|-----END [^-]+-----|\s/g, "");
   const raw = Uint8Array.from(atob(body), c => c.charCodeAt(0));
@@ -121,6 +124,9 @@ async function gh(env, path, options = {}) {
 }
 async function readRepoFile(env, path) {
   const file = await gh(env, "/repos/" + REPO + "/contents/" + path);
+  if (!file || typeof file.content !== "string") {
+    throw new Error("GitHub did not return file content for " + path + " (encoding: " + (file?.encoding || "unknown") + ").");
+  }
   const bytes = Uint8Array.from(atob(file.content.replace(/\n/g, "")), c => c.charCodeAt(0));
   return { sha: file.sha, text: new TextDecoder().decode(bytes) };
 }
