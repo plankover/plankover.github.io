@@ -109,8 +109,13 @@ async function githubAppToken(env) {
   const r = await fetch(API + "/app/installations/" + env.GITHUB_INSTALLATION_ID + "/access_tokens", {
     method: "POST", headers: { Authorization: "Bearer " + jwt, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" }
   });
-  if (!r.ok) throw new Error("GitHub App token error: " + r.status);
-  return (await r.json()).token;
+  if (!r.ok) {
+    const detail = await r.text();
+    throw new Error("GitHub App token error: " + r.status + " — " + detail.slice(0, 500));
+  }
+  const tokenData = await r.json();
+  if (!tokenData.token) throw new Error("GitHub App token response did not contain an access token.");
+  return tokenData.token;
 }
 async function gh(env, path, options = {}) {
   const token = await githubAppToken(env);
