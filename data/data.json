@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-02T13:04:22.058668+00:00",
+  "updatedAt": "2026-12-02T13:14:24.135144+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "c11fc182226ced70",
+      "id": "c702347a947ca037",
       "action": "ADD",
       "name": "Грабцево",
       "icao": "UUBC",
@@ -18,7 +18,7 @@
       "lon": 36.3697725
     },
     {
-      "id": "98960ebd74aa9013",
+      "id": "2ecfdc318e5b72ae",
       "action": "ADD",
       "name": "Клоково, Тула",
       "icao": null,
@@ -31,6 +31,21 @@
       "inKta": false,
       "lat": 54.2418249,
       "lon": 37.6000197
+    },
+    {
+      "id": "e04cb36957496000",
+      "action": "ADD",
+      "name": "Михайлов",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-02T13:00:57+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5944",
+      "text": "🔴 Михайлов / 70 км",
+      "inKta": false,
+      "lat": 54.2301856,
+      "lon": 39.0274629
     }
   ],
   "forecasts": []
