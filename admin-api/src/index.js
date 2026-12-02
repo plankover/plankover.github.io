@@ -55,6 +55,40 @@ async function requireAdmin(request, env) {
   if (!session || session.exp < Date.now() || session.login !== env.ADMIN_GITHUB_LOGIN) return null;
   return session;
 }
+function concatBytes(...arrays) {
+  const size = arrays.reduce((n, a) => n + a.length, 0);
+  const out = new Uint8Array(size);
+  let offset = 0;
+  for (const a of arrays) { out.set(a, offset); offset += a.length; }
+  return out;
+}
+function der(tag, content) {
+  let length;
+  if (content.length < 128) length = Uint8Array.of(content.length);
+  else {
+    const bytes = [];
+    let n = content.length;
+    while (n) { bytes.unshift(n & 255); n >>>= 8; }
+    length = Uint8Array.of(0x80 | bytes.length, ...bytes);
+  }
+  return concatBytes(Uint8Array.of(tag), length, content);
+}
+function pkcs8KeyBytes(pem) {
+  const clean = pem.replace(/\\n/g, "\n").trim();
+  const body = clean.replace(/-----BEGIN [^-]+-----|-----END [^-]+-----|\\s/g, "");
+  const raw = Uint8Array.from(atob(body), c => c.charCodeAt(0));
+  if (clean.includes("BEGIN PRIVATE KEY")) return raw;
+  if (!clean.includes("BEGIN RSA PRIVATE KEY")) throw new Error("GitHub App key must be an RSA PEM private key.");
+  const algorithm = Uint8Array.from([0x30,0x0d,0x06,0x09,0x2a,0x86,0x48,0x86,0xf7,0x0d,0x01,0x01,0x01,0x05,0x00]);
+  const version = Uint8Array.from([0x02,0x01,0x00]);
+  return der(0x30, concatBytes(version, algorithm, der(0x04, raw)));
+}
+function base64Utf8(value) {
+  const bytes = new TextEncoder().encode(value);
+  let binary = "";
+  for (const byte of bytes) binary += String.fromCharCode(byte);
+  return btoa(binary);
+}
 async function githubAppToken(env) {
   const now = Math.floor(Date.now() / 1000);
   const header = b64url(JSON.stringify({ alg: "RS256", typ: "JWT" }));
@@ -88,7 +122,7 @@ async function readRepoFile(env, path) {
 async function writeRepoFile(env, path, content, sha, message) {
   return gh(env, "/repos/" + REPO + "/contents/" + path, {
     method: "PUT",
-    body: JSON.stringify({ message, content: btoa(unescape(encodeURIComponent(content))), sha, branch: "main" })
+    body: JSON.stringify({ message, content: base64Utf8(content), ...(sha ? { sha } : {}), branch: "main" })
   });
 }
 async function audit(env, login, action, detail) {
@@ -176,7 +210,10 @@ export default {
         const user = await userResponse.json();
         if (!user.login || user.login.toLowerCase() !== env.ADMIN_GITHUB_LOGIN.toLowerCase()) return new Response("Доступ запрещён: этот GitHub-аккаунт не является администратором.", { status: 403 });
         const session = await signed({ login: user.login, exp: Date.now() + 8 * 60 * 60 * 1000 }, env.SESSION_SECRET);
-        return new Response(null, { status: 302, headers: { Location: env.ADMIN_URL, "Set-Cookie": [cookie(COOKIE, session, 28800), cookie(STATE_COOKIE, "", 0)], "Cache-Control": "no-store" } });
+        const headers = new Headers({ Location: env.ADMIN_URL, "Cache-Control": "no-store" });
+        headers.append("Set-Cookie", cookie(COOKIE, session, 28800));
+        headers.append("Set-Cookie", cookie(STATE_COOKIE, "", 0));
+        return new Response(null, { status: 302, headers });
       }
       if (url.pathname === "/auth/logout") return new Response(null, { status: 302, headers: { Location: env.ADMIN_URL, "Set-Cookie": cookie(COOKIE, "", 0) } });
       if (url.pathname.startsWith("/api/")) {
