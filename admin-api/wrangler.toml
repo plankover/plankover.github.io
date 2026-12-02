@@ -14,4 +14,4 @@ OAUTH_CLIENT_ID = "REPLACE_WITH_OAUTH_CLIENT_ID"
 [[d1_databases]]
 binding = "DB"
 database_name = "plankover-admin"
-database_id = "REPLACE_AFTER_CREATING_D1"
+database_id = "4787665f-c05c-40b3-ba3e-b78dcb42b3e9"
