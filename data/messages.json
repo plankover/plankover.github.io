@@ -30993,11 +30993,17 @@
     "sourceUrl": "https://t.me/PlanKoverTDay/5580",
     "events": [
       {
-        "id": "02cdd33bf031144e",
-        "action": "UNKNOWN",
+        "id": "feccde875dd706af",
+        "action": "UPDATE",
+        "name": "Более 3100 самолётов экстренно направляются на посадку в США из-за сбоев в системе авиации",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": null,
         "messageTimestamp": "2026-11-13T21:35:20+00:00",
-        "text": "⚡️ В США временно запретили вылеты во всех аэропортах страны. Радиолокационные системы вышли из строя.\n\n🔄: Более 3100 самолётов экстренно направляются на посадку в США из-за сбоев в системе авиации",
-        "sourceUrl": "https://t.me/PlanKoverTDay/5580"
+        "sourceUrl": "https://t.me/PlanKoverTDay/5580",
+        "text": "🔄: Более 3100 самолётов экстренно направляются на посадку в США из-за сбоев в системе авиации",
+        "inKta": false
       }
     ]
   },
@@ -40005,9 +40011,9 @@
     "sourceUrl": "https://t.me/PlanKoverTDay/5850",
     "events": [
       {
-        "id": "d156f9ae49104a18",
-        "action": "ADD",
-        "name": "Плёс",
+        "id": "450d956e060d8c89",
+        "action": "UPDATE",
+        "name": "🔴 Плёс",
         "icao": null,
         "kind": "city",
         "type": "full",
@@ -40042,7 +40048,7 @@
     "events": [
       {
         "id": "b19fd70cd607c900",
-        "action": "ADD",
+        "action": "UPDATE",
         "name": "Внуково",
         "icao": "UUWW",
         "kind": "airport",
@@ -40056,7 +40062,7 @@
           "startAzimuth": 150,
           "endAzimuth": 330
         },
-        "inKta": true
+        "inKta": false
       }
     ]
   },
@@ -40829,7 +40835,7 @@
     "events": [
       {
         "id": "412a17ac49c04a43",
-        "action": "ADD",
+        "action": "UPDATE",
         "name": "Внуково",
         "icao": "UUWW",
         "kind": "airport",
@@ -40850,7 +40856,7 @@
             "kind": "airport"
           }
         ],
-        "inKta": true
+        "inKta": false
       }
     ]
   },
@@ -41227,7 +41233,7 @@
     "events": [
       {
         "id": "aa7c436c10c1f42b",
-        "action": "ADD",
+        "action": "UPDATE",
         "name": "Внуково",
         "icao": "UUWW",
         "kind": "airport",
@@ -41248,7 +41254,7 @@
             "kind": "airport"
           }
         ],
-        "inKta": true
+        "inKta": false
       }
     ]
   },
@@ -43344,6 +43350,41 @@
         "messageTimestamp": "2026-12-02T17:52:54+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/5946",
         "text": "🔴 а/д Северный, Смоленск / 50 км",
+        "inKta": false
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5947,
+    "timestamp": "2026-12-02T18:22:22+00:00",
+    "text": "🔄🟡🛩️ Москва - Внуково, UUWW (🟡🛩️ Шереметьево, UUEE) / 100 км (азимуты 150-350)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5947",
+    "events": [
+      {
+        "id": "6aa6234a79613045",
+        "action": "UPDATE",
+        "name": "Внуково",
+        "icao": "UUWW",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-02T18:22:22+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5947",
+        "text": "🔄🟡🛩️ Москва - Внуково, UUWW (🟡🛩️ Шереметьево, UUEE) / 100 км (азимуты 150-350)",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 150,
+          "endAzimuth": 350
+        },
+        "affectedAirports": [
+          {
+            "name": "🟡🛩️ Шереметьево",
+            "icao": "UUEE",
+            "kind": "airport"
+          }
+        ],
         "inKta": false
       }
     ]
