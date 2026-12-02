@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T01:30:49.589447+00:00",
+  "updatedAt": "2026-12-02T02:46:21.660815+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -113,55 +113,6 @@
       "lon": 37.9094307
     },
     {
-      "id": "e0c21de4c9a4c1ea",
-      "action": "ADD",
-      "name": "Медведица",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-01T21:57:50+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5936",
-      "text": "🔴 Медведица (🛩️ Саратов - Гагарин, UWSG) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Гагарин",
-          "icao": "UWSG",
-          "kind": "airport",
-          "lat": 51.7139093,
-          "lon": 46.1672319
-        }
-      ],
-      "inKta": false,
-      "lat": 51.079559,
-      "lon": 44.8182885
-    },
-    {
-      "id": "0ed89b175052989c",
-      "action": "ADD",
-      "name": "Плёс",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-01T21:57:50+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5936",
-      "text": "🔴 Плёс (🛩️ Саратов - Гагарин, UWSG) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Гагарин",
-          "icao": "UWSG",
-          "kind": "airport",
-          "lat": 51.7139093,
-          "lon": 46.1672319
-        }
-      ],
-      "inKta": false,
-      "notamText": "СИГНАЛ КОВЕР МЕДВЕДИЦА. АЭРОПОРТ САРАТОВ(ГАГАРИН) ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС, ЗАКРЫТА ТРУБА\nСИГНАЛ КОВЕР ПЛЕС. АЭРОПОРТ САРАТОВ(ГАГАРИН) ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС",
-      "lat": 51.292837,
-      "lon": 47.777662
-    },
-    {
       "id": "cc01498cc2db68b9",
       "action": "ADD",
       "name": "Внуково",
@@ -180,36 +131,6 @@
       "inKta": true,
       "lat": 55.5995278,
       "lon": 37.2735752
-    },
-    {
-      "id": "6ff74a9e7c905636",
-      "action": "ADD",
-      "name": "Пенза",
-      "icao": "UWPP",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-01T22:58:51+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5938",
-      "text": "🔴🛩️ Пенза, UWPP",
-      "inKta": true,
-      "lat": 53.110734,
-      "lon": 45.023455
-    },
-    {
-      "id": "2aabcc9acce8ded9",
-      "action": "ADD",
-      "name": "Курумоч",
-      "icao": "UWWW",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-02T00:25:24+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5939",
-      "text": "🔴🛩️ Самара - Курумоч, UWWW",
-      "inKta": true,
-      "lat": 53.5057511,
-      "lon": 50.1569939
     },
     {
       "id": "242f195555c4c260",
