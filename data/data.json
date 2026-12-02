@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:18:23.137007+00:00",
+  "updatedAt": "2026-12-02T21:22:24.979088+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -286,7 +286,7 @@
       "lon": 49.81575
     },
     {
-      "id": "ded1beff6411dcc7",
+      "id": "9c05dcf4bf0e0e85",
       "action": "ADD",
       "name": "Сызрань",
       "icao": null,
@@ -295,9 +295,8 @@
       "radiusKm": 100.0,
       "messageTimestamp": "2026-12-02T21:17:24+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/5964",
-      "text": "🔴 Сызрань / 100 (❔) км",
+      "text": "🔴 Сызрань / 100 км",
       "inKta": false,
-      "radiusUncertain": true,
       "lat": 53.15538,
       "lon": 48.474121
     }

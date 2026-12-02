@@ -44022,12 +44022,12 @@
     "chatId": -1003822338715,
     "messageId": 5964,
     "timestamp": "2026-12-02T21:17:24+00:00",
-    "text": "🔴 Сызрань / 100 (❔) км",
+    "text": "🔴 Сызрань / 100 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/5964",
     "events": [
       {
-        "id": "ded1beff6411dcc7",
+        "id": "9c05dcf4bf0e0e85",
         "action": "ADD",
         "name": "Сызрань",
         "icao": null,
@@ -44036,9 +44036,8 @@
         "radiusKm": 100.0,
         "messageTimestamp": "2026-12-02T21:17:24+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/5964",
-        "text": "🔴 Сызрань / 100 (❔) км",
-        "inKta": false,
-        "radiusUncertain": true
+        "text": "🔴 Сызрань / 100 км",
+        "inKta": false
       }
     ]
   }
