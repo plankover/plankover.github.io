@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:33:03.198692+00:00",
+  "updatedAt": "2026-12-02T18:33:19.423211+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -75,30 +75,6 @@
       "inKta": false,
       "lat": 55.5995278,
       "lon": 37.2735752
-    },
-    {
-      "id": "983380185d4985b6",
-      "action": "UPDATE",
-      "name": "🔴🛩️ Домодедово",
-      "icao": "UUDD",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 40.0,
-      "messageTimestamp": "2026-12-02T18:32:38+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5948",
-      "text": "🔄🔴🛩️ Домодедово, UUDD (🔴🛩️ Жуковский, UUBW) / 40 км",
-      "affectedAirports": [
-        {
-          "name": "🔴🛩️ Жуковский",
-          "icao": "UUBW",
-          "kind": "airport",
-          "lat": 55.5496554,
-          "lon": 38.1547897
-        }
-      ],
-      "inKta": false,
-      "lat": 55.4087122,
-      "lon": 37.9094307
     }
   ],
   "forecasts": []
