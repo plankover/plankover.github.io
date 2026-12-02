@@ -43478,12 +43478,12 @@
     "chatId": -1003822338715,
     "messageId": 5951,
     "timestamp": "2026-12-02T19:00:49+00:00",
-    "text": "🕒 Актуальные ограничения на 22:00 мск\n\n🔴🛩️ Калуга - Грабцево, UUBC / 70 км\n🔴🛩️ Домодедово, UUDD (🛩️ Жуковский, UUBW; 🛩️ Внуково, UUWW) / 40 км\n🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-350) \n🟡🛩️ Домодедово, UUDD / 100 км (азимуты 090-270) \n\n🔴 а/д Клоково, Тула / 70 км\n🔴 а/д Северный, Смоленск / 50 км",
+    "text": "🕒 Актуальные ограничения на 22:00 мск\n\n🔴🛩️ Калуга - Грабцево, UUBC / 70 км\n🔴🛩️ Домодедово, UUDD (🛩️ Жуковский, UUBW; 🛩️ Внуково, UUWW) / 40 км\n🟡🛩️ Внуково, UUWW (🟡🛩️ Шереметьево, UUEE) / 100 км (азимуты 150-350) \n🟡🛩️ Домодедово, UUDD / 100 км (азимуты 090-270) \n\n🔴 а/д Клоково, Тула / 70 км\n🔴 а/д Северный, Смоленск / 50 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/5951",
     "events": [
       {
-        "id": "4d165278c0203d09",
+        "id": "f1b909e2e7e5b2a0",
         "action": "ADD",
         "name": "Грабцево",
         "icao": "UUBC",
@@ -43497,7 +43497,7 @@
         "snapshot": true
       },
       {
-        "id": "9f10a2200edae896",
+        "id": "67b10de2577e5e56",
         "action": "ADD",
         "name": "Домодедово",
         "icao": "UUDD",
@@ -43523,7 +43523,7 @@
         "snapshot": true
       },
       {
-        "id": "fbb2c8ac4de314fe",
+        "id": "7aaf3bc9743c1fb4",
         "action": "ADD",
         "name": "Внуково",
         "icao": "UUWW",
@@ -43532,17 +43532,24 @@
         "radiusKm": 100.0,
         "messageTimestamp": "2026-12-02T19:00:49+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/5951",
-        "text": "🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-350) ",
+        "text": "🟡🛩️ Внуково, UUWW (🟡🛩️ Шереметьево, UUEE) / 100 км (азимуты 150-350) ",
         "sector": {
           "radiusKm": 100.0,
           "startAzimuth": 150,
           "endAzimuth": 350
         },
+        "affectedAirports": [
+          {
+            "name": "Шереметьево",
+            "icao": "UUEE",
+            "kind": "airport"
+          }
+        ],
         "inKta": true,
         "snapshot": true
       },
       {
-        "id": "9f37789bd915ad11",
+        "id": "f0e17949596ec44a",
         "action": "ADD",
         "name": "Домодедово",
         "icao": "UUDD",
@@ -43561,7 +43568,7 @@
         "snapshot": true
       },
       {
-        "id": "8a961aa3138adcab",
+        "id": "800c243505fa4500",
         "action": "ADD",
         "name": "Клоково, Тула",
         "icao": null,
@@ -43575,7 +43582,7 @@
         "snapshot": true
       },
       {
-        "id": "4f701e72473f1be4",
+        "id": "ae2e6bc891c26600",
         "action": "ADD",
         "name": "Северный, Смоленск",
         "icao": null,
