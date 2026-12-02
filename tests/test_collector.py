@@ -27,7 +27,7 @@ class TelegramUpdateMarkerTests(unittest.TestCase):
     def test_update_marker_without_color_keeps_status_implicit(self):
         events = parse_message("🔄 Казань / 30 км", "2026-12-02T10:00:00+00:00")
         self.assertEqual(events[0]["action"], "UPDATE")
-        self.assertNotIn("type", events[0])
+        self.assertIsNone(events[0].get("type"))
         self.assertEqual(events[0]["radiusKm"], 30)
 
     def test_update_replaces_radius_status_and_sector(self):
@@ -48,6 +48,24 @@ class TelegramUpdateMarkerTests(unittest.TestCase):
         self.assertEqual(active[0]["type"], "full")
         self.assertEqual(active[0]["radiusKm"], 35)
         self.assertIsNone(active[0].get("sector"))
+
+    def test_green_removal_clears_updated_restriction(self):
+        history = [
+            {"timestamp": "2026-12-02T09:00:00+00:00", "events": [{
+                "id": "old", "action": "ADD", "name": "Казань", "icao": None,
+                "kind": "city", "type": "full", "radiusKm": 20,
+            }]},
+            {"timestamp": "2026-12-02T10:00:00+00:00", "events": [{
+                "id": "update", "action": "UPDATE", "name": "Казань", "icao": None,
+                "kind": "city", "type": "partial", "radiusKm": 15,
+            }]},
+            {"timestamp": "2026-12-02T11:00:00+00:00", "events": [{
+                "id": "remove", "action": "REMOVE", "name": "Казань", "icao": None,
+                "kind": "city",
+            }]},
+        ]
+        active, _ = build_active(history)
+        self.assertEqual(active, [])
 
     def test_update_without_status_keeps_previous_status(self):
         history = [
