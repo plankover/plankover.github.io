@@ -121,7 +121,7 @@ async function gh(env, path, options = {}) {
   const token = await githubAppToken(env);
   const r = await fetch(API + path, { ...options, headers: {
     Authorization: "Bearer " + token, Accept: "application/vnd.github+json",
-    "X-GitHub-Api-Version": "2022-11-28", "Content-Type": "application/json", ...(options.headers || {})
+    "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "PlanKover-Admin", "Content-Type": "application/json", ...(options.headers || {})
   }});
   const body = await r.text();
   if (!r.ok) throw new Error("GitHub API " + r.status + ": " + body.slice(0, 400));
