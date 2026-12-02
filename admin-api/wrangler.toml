@@ -9,7 +9,7 @@ OAUTH_CALLBACK_URL = "https://plankover-admin-api.feofankorneplod.workers.dev/au
 ADMIN_GITHUB_LOGIN = "plankover"
 GITHUB_APP_ID = "REPLACE_WITH_GITHUB_APP_ID"
 GITHUB_INSTALLATION_ID = "REPLACE_WITH_INSTALLATION_ID"
-OAUTH_CLIENT_ID = "REPLACE_WITH_OAUTH_CLIENT_ID"
+OAUTH_CLIENT_ID = "Ov23liR4BzwS6PyxjSL3"
 
 [[d1_databases]]
 binding = "DB"
