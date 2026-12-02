@@ -64,6 +64,7 @@ class TelegramUpdateMarkerTests(unittest.TestCase):
         self.assertEqual(len(active), 1)
         self.assertEqual(active[0]["id"], "new")
         self.assertEqual(active[0]["icao"], "UWKD")
+        self.assertEqual(active[0]["kind"], "airport")
         self.assertEqual(active[0]["type"], "partial")
 
     def test_green_removal_clears_updated_restriction(self):
