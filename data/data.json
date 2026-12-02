@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-02T13:01:02.727817+00:00",
+  "updatedAt": "2026-12-02T13:02:24.516631+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "39defd700e6fca46",
+      "id": "5958a0acf8652dd7",
       "action": "ADD",
       "name": "Грабцево",
       "icao": "UUBC",
@@ -12,9 +12,8 @@
       "radiusKm": null,
       "messageTimestamp": "2026-12-02T13:00:57+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/5944",
-      "text": "❔🔴🛩️ Калуга - Грабцево, UUBC",
+      "text": "🔴🛩️ Калуга - Грабцево, UUBC",
       "inKta": true,
-      "uncertain": true,
       "lat": 54.5488708,
       "lon": 36.3697725
     }
