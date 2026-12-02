@@ -211,14 +211,29 @@ def build_active(history):
                 if was_active and not active and had_active_since_forecast:
                     forecasts_by_id.clear()
                     had_active_since_forecast=False
-            elif action in {"ADD", "UPDATE"} and e.get("name"):
-                # An explicit 🔄 refresh replaces the prior restriction for
-                # this object even when its radius or sector has changed.
-                if action == "UPDATE":
-                    identity = key(e)
-                    for active_id, current in list(active.items()):
-                        if key(current) == identity:
-                            active.pop(active_id, None)
+            elif action == "UPDATE" and e.get("name"):
+                # 🔄 updates the matching active object. Fields not supplied
+                # in an update-only line remain unchanged; an explicit new
+                # color/radius/sector replaces the corresponding old values.
+                identity = key(e)
+                matched = None
+                for active_id, current in list(active.items()):
+                    if key(current) == identity:
+                        matched = dict(current)
+                        active.pop(active_id, None)
+                updated = matched or {}
+                for field, value in e.items():
+                    if field in {"type", "radiusKm", "sector"} and value is None and matched and not (
+                        field == "sector" and "sector" in e
+                    ):
+                        continue
+                    updated[field] = value
+                updated["action"] = "ADD"
+                if not updated.get("type"):
+                    updated["type"] = "full"
+                active[active_key(updated)] = updated
+                had_active_since_forecast=True
+            elif action == "ADD" and e.get("name"):
                 active[active_key(e)]=dict(e)
                 had_active_since_forecast=True
     forecasts=sorted(forecasts_by_id.values(),key=lambda f:dt(f.get("timestamp")) or datetime.min.replace(tzinfo=timezone.utc))
