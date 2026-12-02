@@ -43921,5 +43921,53 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5961,
+    "timestamp": "2026-12-02T20:59:04+00:00",
+    "text": "🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км\n\n🔴 Балаково",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5961",
+    "events": [
+      {
+        "id": "231b86bd4655fa22",
+        "action": "ADD",
+        "name": "Леляевка",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-02T20:59:04+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5961",
+        "text": "🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Гагарин",
+            "icao": "UWSG",
+            "kind": "airport"
+          },
+          {
+            "name": "Пенза",
+            "icao": "UWPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "ebea3b29847baaaa",
+        "action": "ADD",
+        "name": "Балаково",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-02T20:59:04+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5961",
+        "text": "🔴 Балаково",
+        "inKta": false
+      }
+    ]
   }
 ]
