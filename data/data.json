@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:38:25.595372+00:00",
+  "updatedAt": "2026-12-02T21:42:26.116682+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -419,7 +419,7 @@
       "lon": 49.1115022
     },
     {
-      "id": "8822f8de5c1e6ca1",
+      "id": "0faea4895dc6f9e0",
       "action": "ADD",
       "name": "Биринск",
       "icao": null,
@@ -428,7 +428,7 @@
       "radiusKm": 150.0,
       "messageTimestamp": "2026-12-02T21:35:56+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/5968",
-      "text": "🔴 Биринск (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 (❔) км",
+      "text": "🔴 Биринск (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 км",
       "affectedAirports": [
         {
           "name": "Баратаевка",
@@ -446,7 +446,6 @@
         }
       ],
       "inKta": false,
-      "radiusUncertain": true,
       "lat": 53.5798818,
       "lon": 48.6498061
     }

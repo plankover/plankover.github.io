@@ -44175,12 +44175,12 @@
     "chatId": -1003822338715,
     "messageId": 5968,
     "timestamp": "2026-12-02T21:35:56+00:00",
-    "text": "🔴 Биринск (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 (❔) км",
+    "text": "🔴 Биринск (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/5968",
     "events": [
       {
-        "id": "8822f8de5c1e6ca1",
+        "id": "0faea4895dc6f9e0",
         "action": "ADD",
         "name": "Биринск",
         "icao": null,
@@ -44189,7 +44189,7 @@
         "radiusKm": 150.0,
         "messageTimestamp": "2026-12-02T21:35:56+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/5968",
-        "text": "🔴 Биринск (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 (❔) км",
+        "text": "🔴 Биринск (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 км",
         "affectedAirports": [
           {
             "name": "Баратаевка",
@@ -44202,8 +44202,7 @@
             "kind": "airport"
           }
         ],
-        "inKta": false,
-        "radiusUncertain": true
+        "inKta": false
       }
     ]
   }
