@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:32:33.222310+00:00",
+  "updatedAt": "2026-12-02T23:40:39.791963+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -66,37 +66,6 @@
       "lon": 37.1623696
     },
     {
-      "id": "4d9c5980cc929bc7",
-      "action": "ADD",
-      "name": "Новоселовка",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-02T19:17:35+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5954",
-      "text": "🔴 Новоселовка (🛩️ Пенза, UWPP; 🛩️ Саратов - Гагарин, UWSG) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Пенза",
-          "icao": "UWPP",
-          "kind": "airport",
-          "lat": 53.110734,
-          "lon": 45.023455
-        },
-        {
-          "name": "Гагарин",
-          "icao": "UWSG",
-          "kind": "airport",
-          "lat": 51.7139093,
-          "lon": 46.1672319
-        }
-      ],
-      "inKta": false,
-      "lat": 51.9489,
-      "lon": 44.2678
-    },
-    {
       "id": "debaa8cec7f5423b",
       "action": "ADD",
       "name": "Внуково",
@@ -139,31 +108,6 @@
       "inKta": false,
       "lat": 56.5536,
       "lon": 36.5595
-    },
-    {
-      "id": "6d21705529efce9d",
-      "action": "ADD",
-      "name": "Энгельс-2",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-02T19:55:12+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5957",
-      "text": "🔴 а/д Энгельс-2 (🛩️ Саратов - Гагарин UWSG) / 100 км",
-      "affectedAirports": [
-        {
-          "name": "Гагарин",
-          "icao": "UWSG",
-          "kind": "airport",
-          "lat": 51.7139093,
-          "lon": 46.1672319
-        }
-      ],
-      "inKta": false,
-      "notamText": "СИГНАЛ КОВЕР (ЭНГЕЛЬС). АЭРОПОРТ САРАТОВ(ГАГАРИН) ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС, ТРУБА ПО САМАРСКОМУ РЕГ Ц ЗАКРЫТА",
-      "lat": 51.4809114,
-      "lon": 46.2072401
     },
     {
       "id": "5ecbbae4b8f95db8",
@@ -223,37 +167,6 @@
       "inKta": false,
       "lat": 47.2223323,
       "lon": 39.7096214
-    },
-    {
-      "id": "231b86bd4655fa22",
-      "action": "ADD",
-      "name": "Леляевка",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-02T20:59:04+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5961",
-      "text": "🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Гагарин",
-          "icao": "UWSG",
-          "kind": "airport",
-          "lat": 51.7139093,
-          "lon": 46.1672319
-        },
-        {
-          "name": "Пенза",
-          "icao": "UWPP",
-          "kind": "airport",
-          "lat": 53.110734,
-          "lon": 45.023455
-        }
-      ],
-      "inKta": false,
-      "lat": 52.392879,
-      "lon": 45.885208
     },
     {
       "id": "ebea3b29847baaaa",
