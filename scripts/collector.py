@@ -193,10 +193,11 @@ def build_active(history):
             elif action=="REMOVE":
                 was_active=bool(active)
                 targets=e.get("targets") or ([e] if e.get("name") else [])
-                removed_icaos = {str(t.get("icao") or "").strip().upper() for t in targets if (t.get("kind") == "airport" or e.get("strikethrough")) and t.get("icao")}
-                removed_names = {re.sub(r"[^а-яa-z0-9]", "", str(t.get("name") or "").casefold()) for t in targets if (t.get("kind") == "airport" or e.get("strikethrough")) and t.get("name")}
+                # Explicit green-marked targets cancel matching restrictions,
+                # whether the target is an airport or a city/place.
+                removed_icaos = {str(t.get("icao") or "").strip().upper() for t in targets if t.get("icao")}
+                removed_names = {re.sub(r"[^а-яa-z0-9]", "", str(t.get("name") or "").casefold()) for t in targets if t.get("name")}
                 for active_id, restriction in list(active.items()):
-                    if restriction.get('kind') != 'airport' and not e.get("strikethrough"): continue
                     ri=str(restriction.get('icao') or '').strip().upper()
                     rn=re.sub(r'[^а-яa-z0-9]','',str(restriction.get('name') or '').casefold())
                     if ri in removed_icaos or rn in removed_names: active.pop(active_id,None)
@@ -204,7 +205,7 @@ def build_active(history):
                     for active_id, restriction in list(active.items()):
                         affected=restriction.get("affectedAirports",[])
                         rn=re.sub(r"[^а-яa-z0-9]","",str(restriction.get("name") or "").casefold())
-                        direct=restriction.get("kind")=="airport" and rn in removed_names
+                        direct=rn in removed_names
                         linked=any(str(x.get("icao") or "").strip().upper() in removed_icaos or re.sub(r"[^а-яa-z0-9]","",str(x.get("name") or "").casefold()) in removed_names for x in affected)
                         if direct or linked: active.pop(active_id,None)
                 if was_active and not active and had_active_since_forecast:
