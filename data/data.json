@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:56:22.503736+00:00",
+  "updatedAt": "2026-12-02T20:04:24.607068+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -184,6 +184,21 @@
       "notamText": "СИГНАЛ КОВЕР (ЭНГЕЛЬС). АЭРОПОРТ САРАТОВ(ГАГАРИН) ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС, ТРУБА ПО САМАРСКОМУ РЕГ Ц ЗАКРЫТА",
       "lat": 51.4809114,
       "lon": 46.2072401
+    },
+    {
+      "id": "5ecbbae4b8f95db8",
+      "action": "ADD",
+      "name": "Донское",
+      "icao": "UUOT",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-02T20:04:22+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5958",
+      "text": "🔴🛩️ Тамбов - Донское, UUOT / 50 км",
+      "inKta": true,
+      "lat": 52.8060125,
+      "lon": 41.4845129
     }
   ],
   "forecasts": [
