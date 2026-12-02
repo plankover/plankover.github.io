@@ -44096,5 +44096,29 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5966,
+    "timestamp": "2026-12-02T21:29:15+00:00",
+    "text": "❔🔴🛩️ Чебоксары, UWKS (или близлежащие)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5966",
+    "events": [
+      {
+        "id": "12ac7a6d8f0aaf1a",
+        "action": "ADD",
+        "name": "Чебоксары",
+        "icao": "UWKS",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-02T21:29:15+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5966",
+        "text": "❔🔴🛩️ Чебоксары, UWKS (или близлежащие)",
+        "inKta": true,
+        "uncertain": true
+      }
+    ]
   }
 ]
