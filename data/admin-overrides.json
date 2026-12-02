@@ -1,5 +1,19 @@
 {
   "version": 1,
-  "updatedAt": null,
-  "items": []
+  "updatedAt": "2026-12-02T18:26:35.834Z",
+  "items": [
+    {
+      "id": "96a7d5cc-b432-47a2-900e-22da10e19519",
+      "action": "update",
+      "target": {
+        "id": "6aa6234a79613045",
+        "icao": "UUWW",
+        "name": "Внуково"
+      },
+      "patch": {
+        "type": "partial",
+        "radiusKm": 100
+      }
+    }
+  ]
 }
