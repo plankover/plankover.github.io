@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:24:22.613250+00:00",
+  "updatedAt": "2026-12-02T18:27:25.987263+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -74,7 +74,7 @@
       "icao": "UUWW",
       "kind": "airport",
       "type": "partial",
-      "radiusKm": 100.0,
+      "radiusKm": 109,
       "messageTimestamp": "2026-12-02T18:22:22+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/5947",
       "text": "🔄🟡🛩️ Москва - Внуково, UUWW (🟡🛩️ Шереметьево, UUEE) / 100 км (азимуты 150-350)",
