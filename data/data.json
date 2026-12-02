@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-02T19:01:01.164330+00:00",
+  "updatedAt": "2026-12-02T19:04:23.347819+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "533be1ca1dcae54f",
+      "id": "4d165278c0203d09",
       "action": "ADD",
       "name": "Грабцево",
       "icao": "UUBC",
@@ -19,7 +19,7 @@
       "lon": 36.3697725
     },
     {
-      "id": "53d29e45a132dfde",
+      "id": "fbb2c8ac4de314fe",
       "action": "ADD",
       "name": "Внуково",
       "icao": "UUWW",
@@ -28,11 +28,11 @@
       "radiusKm": 109,
       "messageTimestamp": "2026-12-02T19:00:49+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/5951",
-      "text": "🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-330) ",
+      "text": "🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-350) ",
       "sector": {
         "radiusKm": 100.0,
         "startAzimuth": 150,
-        "endAzimuth": 330
+        "endAzimuth": 350
       },
       "inKta": true,
       "snapshot": true,
@@ -40,7 +40,7 @@
       "lon": 37.2735752
     },
     {
-      "id": "09055266ffa52157",
+      "id": "8a961aa3138adcab",
       "action": "ADD",
       "name": "Клоково, Тула",
       "icao": null,
@@ -56,7 +56,7 @@
       "lon": 37.6000197
     },
     {
-      "id": "e714f154b90075f0",
+      "id": "4f701e72473f1be4",
       "action": "ADD",
       "name": "Северный, Смоленск",
       "icao": null,
