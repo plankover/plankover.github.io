@@ -189,6 +189,14 @@ export default {
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers });
     if (origin && origin !== env.CORS_ORIGIN) return json({ error: "Origin not allowed" }, 403);
     try {
+      if (url.pathname === "/admin") {
+        return new Response(null, { status: 302, headers: { Location: env.ADMIN_URL, "Cache-Control": "no-store" } });
+      }
+      if (url.pathname === "/admin/") {
+        const page = await fetch("https://raw.githubusercontent.com/" + REPO + "/main/admin/index.html", { cf: { cacheTtl: 60, cacheEverything: true } });
+        if (!page.ok) return new Response("Admin interface unavailable", { status: 502 });
+        return new Response(page.body, { status: 200, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } });
+      }
       if (url.pathname === "/auth/login") {
         const state = b64url(crypto.getRandomValues(new Uint8Array(24)));
         const signedState = await signed({ state, exp: Date.now() + 600000 }, env.SESSION_SECRET);
@@ -216,6 +224,8 @@ export default {
       }
       if (url.pathname === "/auth/logout") return new Response(null, { status: 302, headers: { Location: env.ADMIN_URL, "Set-Cookie": cookie(COOKIE, "", 0) } });
       if (url.pathname.startsWith("/api/")) {
+        if (request.method !== "GET" && origin !== env.CORS_ORIGIN) return json({ error: "Origin not allowed" }, 403, headers);
+        if (request.method !== "GET" && !request.headers.get("Content-Type")?.toLowerCase().startsWith("application/json")) return json({ error: "JSON required" }, 415, headers);
         const session = await requireAdmin(request, env);
         if (!session) return json({ error: "Требуется вход через GitHub." }, 401, headers);
         const result = await apiRoute(request, env, url.pathname, session);
