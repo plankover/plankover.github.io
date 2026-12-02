@@ -320,6 +320,10 @@
       background: #080c12f5; box-shadow: 0 3px 14px #0005;
       pointer-events: auto;
     }
+    /* Darken only the raster tiles; markers, labels and restriction overlays stay vivid. */
+    #map.dark-basemap .leaflet-tile-pane {
+      filter: invert(1) hue-rotate(180deg) brightness(.82) contrast(.92) saturate(.72);
+    }
     .basemap-button {
       border: 0; border-radius: 3px; padding: 8px 10px;
       color: #9eacbd; background: transparent; font-size: 11px;
@@ -440,28 +444,19 @@
   map.attributionControl.setPrefix(false);
   L.control.zoom({ position: "bottomright" }).addTo(map);
 
-  const basemaps = {
-    light: L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
-      maxZoom: 20, subdomains: "abcd", crossOrigin: true,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
-    }),
-    dark: L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
-      maxZoom: 20, subdomains: "abcd", crossOrigin: true,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
-    })
-  };
+  const baseLayer = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+  }).addTo(map);
   let activeBasemap = "dark";
   try {
     const savedBasemap = localStorage.getItem("plankover-basemap");
     if (savedBasemap === "light" || savedBasemap === "dark") activeBasemap = savedBasemap;
   } catch (_) {}
   function setBasemap(name) {
-    if (!basemaps[name]) return;
-    Object.values(basemaps).forEach(tileLayer => {
-      if (map.hasLayer(tileLayer)) map.removeLayer(tileLayer);
-    });
-    basemaps[name].addTo(map);
+    if (name !== "light" && name !== "dark") return;
     activeBasemap = name;
+    map.getContainer().classList.toggle("dark-basemap", name === "dark");
     document.getElementById("basemap-light").classList.toggle("active", name === "light");
     document.getElementById("basemap-dark").classList.toggle("active", name === "dark");
     document.getElementById("basemap-light").setAttribute("aria-pressed", String(name === "light"));
