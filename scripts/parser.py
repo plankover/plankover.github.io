@@ -62,6 +62,8 @@ def detect_action(text):
         return "REMOVE"
     if re.search(r"(?:ограничени\w*|при[её]м\s+и\s+выпуск).{0,180}(?:сняты|снято|отменены|отменено|прекращены|прекращено)", t):
         return "REMOVE"
+    if "🔄" in text:
+        return "UPDATE"
     if "🔴" in text or "🟡" in text:
         return "ADD"
     if re.search(r"(?:введен[ыо]?|вводятся|действуют|установлен[ыо]?|временно\s+ограничен[ыо]?|ограничен[ыо]?)", t):
@@ -77,6 +79,8 @@ def parse_target_line(line):
         return None
 
     body = line[marker_match.end():].strip()
+    # 🔄 may be followed by the new restriction color (e.g. 🔄 🟡 Казань).
+    body = re.sub(r"^\s*[🔴🟡🔄]\s*", "", body)
     # An airplane emoji attached directly to the target is the channel's
     # explicit signal that this restriction is tied to an airport/KTA.
     in_kta = bool(re.match(r"(?:🛩️|✈️)\s*", body))
@@ -393,7 +397,9 @@ def parse_message(message, published_at=None, source_url=None, entities=None):
         sector = parse_sector(line)
         marker_match = re.search(r"[🔴🟡🟢🔄]", line)
         marker = marker_match.group(0) if marker_match else ""
-        yellow = marker == "🟡"
+        status_match = re.match(r"^\s*(?:🔄\s*)?([🔴🟡])", line)
+        status_marker = status_match.group(1) if status_match else None
+        yellow = status_marker == "🟡"
         line_action = "REMOVE" if marker in {"🟢", "⬜️"} else ("UPDATE" if marker == "🔄" else "ADD")
         key = target.get("icao") or target["name"].casefold()
         eid = hashlib.sha256(f"{digest}|{key}|{line_no}".encode()).hexdigest()[:16]
@@ -405,7 +411,7 @@ def parse_message(message, published_at=None, source_url=None, entities=None):
             "name": target["name"],
             "icao": target.get("icao"),
             "kind": target["kind"],
-            "type": "partial" if yellow or sector else "full",
+            "type": "partial" if yellow or sector else ("full" if status_marker == "🔴" or line_action == "ADD" else None),
             "radiusKm": radius,
             "messageTimestamp": ts,
             "sourceUrl": source_url,
@@ -415,6 +421,9 @@ def parse_message(message, published_at=None, source_url=None, entities=None):
             event["locationHint"] = target["locationHint"]
         if sector:
             event["sector"] = {"radiusKm": radius, **sector}
+        elif line_action == "UPDATE" and status_marker:
+            # An explicit new color without azimuths clears any old sector.
+            event["sector"] = None
         affected_airports = parse_affected_airports(line)
         if affected_airports:
             event["affectedAirports"] = affected_airports
