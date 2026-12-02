@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-02T13:32:22.670232+00:00",
+  "updatedAt": "2026-12-02T15:24:00.098463+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [
-    {
-      "id": "e04cb36957496000",
-      "action": "ADD",
-      "name": "Михайлов",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-02T13:00:57+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5944",
-      "text": "🔴 Михайлов / 70 км",
-      "inKta": false,
-      "lat": 54.2301856,
-      "lon": 39.0274629
-    }
-  ],
+  "restrictions": [],
   "forecasts": []
 }
