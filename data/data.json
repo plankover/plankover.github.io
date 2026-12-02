@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T00:26:22.971156+00:00",
+  "updatedAt": "2026-12-02T00:42:21.737484+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -210,6 +210,36 @@
       "inKta": true,
       "lat": 53.5057511,
       "lon": 50.1569939
+    },
+    {
+      "id": "242f195555c4c260",
+      "action": "ADD",
+      "name": "Внуково",
+      "icao": "UUWW",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-02T00:41:46+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5940",
+      "text": "🟡🛩️ Москва - Внуково, UUWW",
+      "inKta": true,
+      "lat": 55.5995278,
+      "lon": 37.2735752
+    },
+    {
+      "id": "abf696aca903c1a0",
+      "action": "ADD",
+      "name": "Шереметьево",
+      "icao": "UUEE",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-02T00:41:46+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5940",
+      "text": "🟡🛩️ Москва - Шереметьево, UUEE",
+      "inKta": true,
+      "lat": 55.9760876,
+      "lon": 37.4238008
     }
   ],
   "forecasts": []
