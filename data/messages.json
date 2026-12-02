@@ -43994,5 +43994,28 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/5962"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5963,
+    "timestamp": "2026-12-02T21:11:54+00:00",
+    "text": "🔴 Первоцелинный / 150 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5963",
+    "events": [
+      {
+        "id": "f8041cf019979b50",
+        "action": "ADD",
+        "name": "Первоцелинный",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-02T21:11:54+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5963",
+        "text": "🔴 Первоцелинный / 150 км",
+        "inKta": false
+      }
+    ]
   }
 ]
