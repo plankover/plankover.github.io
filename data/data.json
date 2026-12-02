@@ -1,80 +1,75 @@
 {
-  "updatedAt": "2026-12-02T18:46:24.758821+00:00",
+  "updatedAt": "2026-12-02T19:01:01.164330+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "ace66a15c53a9b18",
+      "id": "533be1ca1dcae54f",
       "action": "ADD",
       "name": "Грабцево",
       "icao": "UUBC",
       "kind": "airport",
       "type": "full",
       "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-02T17:52:54+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5946",
+      "messageTimestamp": "2026-12-02T19:00:49+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5951",
       "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
       "inKta": true,
+      "snapshot": true,
       "lat": 54.5488708,
       "lon": 36.3697725
     },
     {
-      "id": "70b6f08056cc0b4b",
-      "action": "ADD",
-      "name": "Клоково, Тула",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-02T17:52:54+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5946",
-      "text": "🔴 а/д Клоково, Тула / 70 км",
-      "inKta": false,
-      "lat": 54.2418249,
-      "lon": 37.6000197
-    },
-    {
-      "id": "581dec6ba0d4259a",
-      "action": "ADD",
-      "name": "Северный, Смоленск",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-02T17:52:54+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5946",
-      "text": "🔴 а/д Северный, Смоленск / 50 км",
-      "inKta": false,
-      "lat": 54.823085,
-      "lon": 32.0231288
-    },
-    {
-      "id": "6aa6234a79613045",
+      "id": "53d29e45a132dfde",
       "action": "ADD",
       "name": "Внуково",
       "icao": "UUWW",
       "kind": "airport",
       "type": "partial",
       "radiusKm": 109,
-      "messageTimestamp": "2026-12-02T18:22:22+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5947",
-      "text": "🔄🟡🛩️ Москва - Внуково, UUWW (🟡🛩️ Шереметьево, UUEE) / 100 км (азимуты 150-350)",
+      "messageTimestamp": "2026-12-02T19:00:49+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5951",
+      "text": "🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-330) ",
       "sector": {
         "radiusKm": 100.0,
         "startAzimuth": 150,
-        "endAzimuth": 350
+        "endAzimuth": 330
       },
       "inKta": true,
-      "affectedAirports": [
-        {
-          "name": "Шереметьево",
-          "icao": "UUEE",
-          "kind": "airport",
-          "lat": 55.9760876,
-          "lon": 37.4238008
-        }
-      ],
+      "snapshot": true,
       "lat": 55.5995278,
       "lon": 37.2735752
+    },
+    {
+      "id": "09055266ffa52157",
+      "action": "ADD",
+      "name": "Клоково, Тула",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-02T19:00:49+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5951",
+      "text": "🔴 а/д Клоково, Тула / 70 км",
+      "inKta": false,
+      "snapshot": true,
+      "lat": 54.2418249,
+      "lon": 37.6000197
+    },
+    {
+      "id": "e714f154b90075f0",
+      "action": "ADD",
+      "name": "Северный, Смоленск",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-02T19:00:49+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5951",
+      "text": "🔴 а/д Северный, Смоленск / 50 км",
+      "inKta": false,
+      "snapshot": true,
+      "lat": 54.823085,
+      "lon": 32.0231288
     },
     {
       "name": "Домодедово",
@@ -103,5 +98,12 @@
       "lon": 37.9094307
     }
   ],
-  "forecasts": []
+  "forecasts": [
+    {
+      "label": "Прогноз",
+      "timestamp": "2026-12-02T18:49:22+00:00",
+      "text": "📌 Прогноз.\n\nОграничения в московской зоне могут продлиться долго, на регион массовая атака.\n\nПо остальным регионам: возможны ограничения в воздушном пространстве в западных регионах ПФО.",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5950"
+    }
+  ]
 }
