@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:32:23.233031+00:00",
+  "updatedAt": "2026-12-02T21:36:24.854646+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -417,6 +417,37 @@
       "inKta": false,
       "lat": 55.7946485,
       "lon": 49.1115022
+    },
+    {
+      "id": "b3f76a87a0711c7c",
+      "action": "ADD",
+      "name": "Баратаевка",
+      "icao": "UWLL",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-02T21:35:56+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5968",
+      "text": "🔴🛩️ Ульяновск - Баратаевка, UWLL",
+      "inKta": true,
+      "lat": 54.2690213,
+      "lon": 48.2248287
+    },
+    {
+      "id": "e84246e5e2433bc6",
+      "action": "ADD",
+      "name": "Курумоч",
+      "icao": "UWWW",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-02T21:35:56+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5968",
+      "text": "❔🔴🛩️ Самара - Курумоч, UWWW",
+      "inKta": true,
+      "uncertain": true,
+      "lat": 53.5057511,
+      "lon": 50.1569939
     }
   ],
   "forecasts": [
