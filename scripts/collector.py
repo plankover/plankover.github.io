@@ -217,6 +217,49 @@ def build_active(history):
     forecasts=sorted(forecasts_by_id.values(),key=lambda f:dt(f.get("timestamp")) or datetime.min.replace(tzinfo=timezone.utc))
     return list(active.values()),forecasts
 
+
+def apply_admin_overrides(public, cache):
+    """Apply persistent, explicitly-authored admin corrections after Telegram parsing."""
+    overrides = read(DATA / "admin-overrides.json", {"version": 1, "items": []})
+    items = overrides.get("items", []) if isinstance(overrides, dict) else []
+    result = [dict(item) for item in public]
+
+    def matches(event, target):
+        if not isinstance(target, dict):
+            return False
+        if target.get("id") and str(event.get("id")) == str(target["id"]):
+            return True
+        if target.get("icao") and str(event.get("icao") or "").upper() == str(target["icao"]).upper():
+            return True
+        if target.get("name"):
+            norm = lambda value: re.sub(r"[^а-яa-z0-9]", "", str(value or "").casefold())
+            return norm(event.get("name")) == norm(target.get("name"))
+        return False
+
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        action = item.get("action")
+        if action == "remove":
+            target = item.get("target") or {}
+            result = [event for event in result if not matches(event, target)]
+        elif action == "update":
+            target = item.get("target") or {}
+            patch = item.get("patch") or {}
+            allowed = {"name", "type", "kind", "icao", "lat", "lon", "radiusKm", "sector", "geometry"}
+            safe_patch = {key: value for key, value in patch.items() if key in allowed}
+            result = [dict(event, **safe_patch) if matches(event, target) else event for event in result]
+        elif action == "add":
+            event = dict(item.get("event") or {})
+            event["id"] = str(item.get("id") or event.get("id") or hashlib.sha256(canonical(event).encode()).hexdigest()[:16])
+            event["source"] = "admin"
+            event["sourceUrl"] = None
+            if not (isinstance(event.get("lat"), (int, float)) and isinstance(event.get("lon"), (int, float))):
+                event = resolve_event_coords(event, cache)
+            result = [existing for existing in result if not matches(existing, {"id": event["id"]})]
+            result.append(event)
+    return result
+
 def main():
     if not TOKEN:raise RuntimeError("Не задан TELEGRAM_BOT_TOKEN в GitHub Secrets.")
     chat=api("getChat",{"chat_id":CHANNEL}); chat_id=chat["id"]
@@ -280,6 +323,7 @@ def main():
         # Airport markers are published only for airports explicitly listed
         # as affected in the source message; geographic proximity is not enough.
         public.append(resolve_event_coords(e,cache))
+    public = apply_admin_overrides(public, cache)
     existing_data=read(DATA_FILE,{})
     payload=build_data_payload(existing_data,public,CHANNEL,now())
     payload["forecasts"]=forecasts
