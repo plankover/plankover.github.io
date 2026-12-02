@@ -1,67 +1,6 @@
 {
-  "updatedAt": "2026-12-02T04:02:22.340954+00:00",
+  "updatedAt": "2026-12-02T06:40:36.989657+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [
-    {
-      "id": "62bbdd84bf235835",
-      "action": "ADD",
-      "name": "Клоково, Тула",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-01T15:46:39+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5927",
-      "text": "🔴 а/д Клоково, Тула / 70 км",
-      "inKta": false,
-      "lat": 54.2418249,
-      "lon": 37.6000197
-    },
-    {
-      "id": "a4115d490a26ce55",
-      "action": "ADD",
-      "name": "Гагарин",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-01T15:46:39+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5927",
-      "text": "🔴 Гагарин / 70 км",
-      "inKta": false,
-      "lat": 55.553306,
-      "lon": 34.9968416
-    },
-    {
-      "id": "e60451b4bfaadb7b",
-      "action": "ADD",
-      "name": "Конаково",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-01T18:47:33+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5930",
-      "text": "🔴 Конаково / 50 км",
-      "inKta": false,
-      "lat": 56.7126,
-      "lon": 36.779
-    },
-    {
-      "id": "0ebd9e2d2398194c",
-      "action": "ADD",
-      "name": "Сергиев Посад",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 30.0,
-      "messageTimestamp": "2026-12-01T18:47:33+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5930",
-      "text": "🔴 Сергиев Посад / 30 км",
-      "inKta": false,
-      "lat": 56.3153284,
-      "lon": 38.1359898
-    }
-  ],
+  "restrictions": [],
   "forecasts": []
 }
