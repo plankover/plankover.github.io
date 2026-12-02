@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:42:26.116682+00:00",
+  "updatedAt": "2026-12-02T21:50:39.989008+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -448,6 +448,45 @@
       "inKta": false,
       "lat": 53.5798818,
       "lon": 48.6498061
+    },
+    {
+      "id": "989a39a8a204a958",
+      "action": "ADD",
+      "name": "Ульяновск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-02T21:49:43+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5969",
+      "text": "🔴 Ульяновск (🛩️ Баратаевка, UWLL) / 50 км",
+      "affectedAirports": [
+        {
+          "name": "Баратаевка",
+          "icao": "UWLL",
+          "kind": "airport",
+          "lat": 54.2690213,
+          "lon": 48.2248287
+        }
+      ],
+      "inKta": false,
+      "lat": 54.3150278,
+      "lon": 48.403373
+    },
+    {
+      "id": "29f486c58533fc38",
+      "action": "ADD",
+      "name": "Дягилево, Рязань",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-02T21:49:43+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5969",
+      "text": "🔴 а/д Дягилево, Рязань / 70 км",
+      "inKta": false,
+      "lat": 54.6571958,
+      "lon": 39.6308884
     }
   ],
   "forecasts": [
