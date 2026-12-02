@@ -44,7 +44,7 @@ form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{d
 <div id="notice" class="hint" style="margin-top:16px" role="status"></div>
 </div></div></main>
 <script>
-const API_BASE = "https://REPLACE_WITH_WORKER.workers.dev";
+const API_BASE = "https://plankover-admin-api.feofankorneplod.workers.dev";
 let dashboard=null, overrides={version:1,items:[]}, activeData=[];
 const $=id=>document.getElementById(id);
 function api(path,options={}){return fetch(API_BASE+path,{...options,credentials:"include",headers:{"Content-Type":"application/json",...(options.headers||{})}}).then(async r=>{const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||"HTTP "+r.status);return d;});}
