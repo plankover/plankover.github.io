@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Администрирование — План «Ковер»</title>
+<style>
+:root{color-scheme:dark;--bg:#05070b;--panel:#0b1119;--panel2:#101925;--line:#253243;--text:#f4f7fb;--muted:#91a0b2;--blue:#55a7ff;--red:#ff4655;--yellow:#ffc247;--green:#39e6a0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+button,input,select{font:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:7px;background:#172333;color:var(--text);padding:10px 13px}button:hover{border-color:var(--blue)}button.primary{background:#1768b5;border-color:#287ecb}button.danger{color:#ff8790;border-color:#74333b;background:#29151a}
+header{height:64px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 22px;background:#080c12;position:sticky;top:0;z-index:5}
+.brand{font-weight:750;letter-spacing:.02em}.brand small{display:block;color:var(--muted);font-size:11px;font-weight:500}
+main{max-width:1180px;margin:auto;padding:28px 20px 70px}.top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}h1{font-size:25px;margin:0 0 4px}h2{font-size:16px;margin:0 0 14px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:20px}.card{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:16px}.metric{font-size:25px;font-weight:750;margin-top:7px}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:20px 0}.tab.active{background:#18304b;border-color:#2b75b8;color:#fff}.section{display:none}.section.active{display:block}.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:11px 9px;border-bottom:1px solid var(--line);vertical-align:middle}th{color:var(--muted);font-weight:600}.scroll{overflow:auto}.status{display:inline-block;padding:3px 8px;border-radius:20px;font-size:11px;background:#172333}.status.success{color:var(--green)}.status.failure{color:#ff8790}.status.full{color:var(--red)}.status.partial{color:var(--yellow)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{display:grid;gap:6px;color:var(--muted);font-size:12px}input,select{width:100%;border:1px solid var(--line);border-radius:6px;background:#070c12;color:var(--text);padding:11px} .wide{grid-column:1/-1}.hint{font-size:12px;color:var(--muted)}.empty{padding:30px;text-align:center;color:var(--muted)}.error{color:#ff8790}.login{min-height:calc(100vh - 64px);display:grid;place-items:center}.login .card{max-width:420px;width:100%;text-align:center;padding:30px}.hidden{display:none!important}.audit-item,.run-item{padding:11px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}.actions{display:flex;gap:6px;flex-wrap:wrap}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}header{padding:0 14px}main{padding:20px 13px}.top{align-items:flex-start;flex-direction:column}form{grid-template-columns:1fr}.wide{grid-column:auto}table{min-width:650px}}
+</style></head>
+<body>
+<header><div class="brand">ПЛАН «КОВЕР»<small>СИСТЕМА АДМИНИСТРИРОВАНИЯ</small></div><div class="actions"><a href="/" style="color:var(--muted);text-decoration:none;padding:8px">Открыть карту ↗</a><button id="logout" class="hidden">Выйти</button></div></header>
+<main>
+<div id="login" class="login"><div class="card"><div style="font-size:32px;margin-bottom:8px">⌁</div><h1>Панель управления</h1><p class="muted">Войдите через разрешённый GitHub-аккаунт. Доступ проверяется сервером.</p><button class="primary" id="loginBtn">Продолжить с GitHub</button><p class="hint" id="loginHint">Авторизация защищена GitHub OAuth.</p></div></div>
+<div id="app" class="hidden">
+<div class="top"><div><h1>Обзор системы</h1><div class="muted">Состояние карты, сборщика и ручных корректировок</div></div><div class="actions"><button id="refresh">Обновить</button><button class="primary" id="poll">Запустить сборщик</button></div></div>
+<div class="grid">
+<div class="card"><div class="muted">Ограничений на карте</div><div class="metric" id="mRestrictions">—</div></div>
+<div class="card"><div class="muted">Прогнозов</div><div class="metric" id="mForecasts">—</div></div>
+<div class="card"><div class="muted">Последнее изменение данных</div><div class="metric" style="font-size:15px" id="mUpdated">—</div></div>
+<div class="card"><div class="muted">Последний запуск сборщика</div><div class="metric" style="font-size:15px" id="mRun">—</div></div>
+</div>
+<div class="tabs"><button class="tab active" data-tab="restrictions">Ограничения</button><button class="tab" data-tab="add">Добавить вручную</button><button class="tab" data-tab="runs">Мониторинг</button><button class="tab" data-tab="audit">Журнал действий</button></div>
+<section class="section active" id="section-restrictions"><div class="card"><div class="toolbar"><h2 style="margin:0 auto 0 0">Активные ограничения</h2><span class="hint">Ручные действия сохраняются отдельно от Telegram</span></div><div class="scroll"><table><thead><tr><th>Объект</th><th>Тип</th><th>Радиус</th><th>Источник</th><th>Действие</th></tr></thead><tbody id="restrictionRows"></tbody></table></div></div></section>
+<section class="section" id="section-add"><div class="card"><h2>Новое ограничение</h2><p class="hint">Ручное ограничение сохраняется как административное наложение и не стирается следующим опросом Telegram.</p>
+<form id="addForm">
+<label>Название объекта<input name="name" required placeholder="Например, Михайлов"></label>
+<label>Статус<select name="type"><option value="full">Красный — полное</option><option value="partial">Жёлтый — частичное</option></select></label>
+<label>Широта<input name="lat" type="number" step="any" placeholder="Например, 54.5"></label>
+<label>Долгота<input name="lon" type="number" step="any" placeholder="Например, 38.1"></label>
+<label>Радиус, км<input name="radiusKm" type="number" min="1" max="1000" step="any" placeholder="Необязательно"></label>
+<label>ICAO аэропорта<input name="icao" maxlength="4" placeholder="Например, UUEE"></label>
+<label>Тип объекта<select name="kind"><option value="city">Город / населённый пункт</option><option value="airport">Аэропорт</option></select></label>
+<div class="wide actions"><button class="primary" type="submit">Сохранить ограничение</button><span class="hint">Координаты необязательны, но без них объект может потребовать геокодирования.</span></div>
+</form></div></section>
+<section class="section" id="section-runs"><div class="card"><h2>Запуски GitHub Actions</h2><div id="runsList"></div></div></section>
+<section class="section" id="section-audit"><div class="card"><h2>Журнал административных действий</h2><div id="auditList"></div></div></section>
+<div id="notice" class="hint" style="margin-top:16px" role="status"></div>
+</div></div></main>
+<script>
+const API_BASE = "https://REPLACE_WITH_WORKER.workers.dev";
+let dashboard=null, overrides={version:1,items:[]}, activeData=[];
+const $=id=>document.getElementById(id);
+function api(path,options={}){return fetch(API_BASE+path,{...options,credentials:"include",headers:{"Content-Type":"application/json",...(options.headers||{})}}).then(async r=>{const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||"HTTP "+r.status);return d;});}
+function notice(text,error=false){$("notice").textContent=text;$("notice").className=error?"error":"hint";}
+function fmt(v){if(!v)return"—";return new Date(v).toLocaleString("ru-RU",{timeZone:"Europe/Moscow"});}
+function targetFor(x){return {id:x.id||null,icao:x.icao||null,name:x.name||null};}
+function hasTarget(x,t){return (t.id&&x.id===t.id)||(t.icao&&String(x.icao||"").toUpperCase()===t.icao)||(t.name&&String(x.name||"").toLocaleLowerCase("ru")===t.name.toLocaleLowerCase("ru"));}
+function applyLocal(items){let out=activeData.map(x=>({...x}));for(const o of items){if(o.action==="remove")out=out.filter(x=>!hasTarget(x,o.target));else if(o.action==="update")out=out.map(x=>hasTarget(x,o.target)?{...x,...o.patch}:x);else if(o.action==="add")out.push({...o.event,id:o.id,source:"admin",sourceUrl:null});}return out;}
+function renderRestrictions(){const rows=applyLocal(overrides.items);$("restrictionRows").innerHTML=rows.map(x=>{const manual=overrides.items.some(o=>o.id===x.id);return '<tr><td><strong>'+esc(x.name||"Без названия")+'</strong><div class="hint">'+esc(x.icao||x.kind||"")+'</div></td><td><span class="status '+(x.type==="partial"?"partial":"full")+'">'+(x.type==="partial"?"Частичное":"Полное")+'</span></td><td>'+((x.radiusKm??"—"))+' км</td><td>'+(manual?"Ручное":"Telegram")+'</td><td><div class="actions"><button data-remove="'+esc(x.id||"")+'" '+(!x.id?"disabled":"")+' class="danger">Снять</button></div></td></tr>'}).join("")||'<tr><td colspan="5" class="empty">Активных ограничений нет</td></tr>';}
+function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+async function load(){dashboard=await api("/api/dashboard");const raw=await api("/api/overrides");overrides=raw;const data=await fetch("https://raw.githubusercontent.com/plankover/plankover.github.io/main/data/data.json?ts="+Date.now(),{cache:"no-store"}).then(r=>r.json());activeData=data.restrictions||[];$("mRestrictions").textContent=applyLocal(overrides.items).length;$("mForecasts").textContent=dashboard.forecasts;$("mUpdated").textContent=fmt(dashboard.updatedAt);const latest=dashboard.runs.find(x=>x.name==="Telegram collector");$("mRun").textContent=latest?fmt(latest.createdAt):"Нет данных";renderRestrictions();
+$("runsList").innerHTML=dashboard.runs.map(r=>'<div class="run-item"><div><strong>'+esc(r.name)+'</strong><div class="hint">'+fmt(r.createdAt)+' · '+esc(r.event)+'</div></div><div><span class="status '+(r.conclusion==="success"?"success":r.conclusion==="failure"?"failure":"")+'">'+esc(r.status==="completed"?(r.conclusion||"completed"):r.status)+'</span> <a href="'+esc(r.url)+'" target="_blank" rel="noopener" style="color:var(--blue)">Логи ↗</a></div></div>').join("");
+$("auditList").innerHTML=dashboard.audit.map(a=>'<div class="audit-item"><div><strong>'+esc(a.action)+'</strong><div class="hint">'+esc(a.actor)+' · '+fmt(a.created_at)+'</div></div><span class="hint">'+esc(a.detail||"")+'</span></div>').join("")||'<div class="empty">Записей пока нет</div>';
+}
+async function save(){await api("/api/overrides",{method:"POST",body:JSON.stringify(overrides)});await load();notice("Изменения сохранены. Карта обновится после обработки сборщиком.");}
+$("loginBtn").onclick=()=>location.href=API_BASE+"/auth/login";
+$("refresh").onclick=()=>load().then(()=>notice("Данные обновлены.")).catch(e=>notice(e.message,true));
+$("poll").onclick=()=>api("/api/dispatch",{method:"POST",body:"{}"}).then(()=>notice("Сборщик запущен через GitHub Actions.")).catch(e=>notice(e.message,true));
+$("logout").onclick=()=>location.href=API_BASE+"/auth/logout";
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll(".section").forEach(x=>x.classList.toggle("active",x.id==="section-"+b.dataset.tab));});
+$("addForm").onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target),event={name:String(f.get("name")).trim(),type:f.get("type"),kind:f.get("kind"),icao:String(f.get("icao")||"").trim().toUpperCase()||null,source:"admin",messageTimestamp:new Date().toISOString()};for(const k of ["lat","lon","radiusKm"])if(f.get(k)!=="")event[k]=Number(f.get(k));overrides.items.push({id:crypto.randomUUID(),action:"add",event});try{await save();e.target.reset();notice("Ограничение добавлено.");}catch(err){notice(err.message,true);}};
+$("restrictionRows").onclick=async e=>{const id=e.target.dataset.remove;if(!id)return;const x=applyLocal(overrides.items).find(v=>v.id===id);if(!x)return;if(!confirm("Снять ограничение «"+x.name+"»?"))return;overrides.items.push({id:crypto.randomUUID(),action:"remove",target:targetFor(x)});try{await save();notice("Ограничение снято вручную.");}catch(err){notice(err.message,true);}};
+(async()=>{try{await api("/api/me");$("login").classList.add("hidden");$("app").classList.remove("hidden");$("logout").classList.remove("hidden");await load();}catch(e){if(e.message.includes("вход")||e.message.includes("HTTP 401")){$("login").classList.remove("hidden");}else{$("loginHint").textContent=e.message;}}})();
+</script></body></html>
