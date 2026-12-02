@@ -27,6 +27,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Run parser and collector tests
+        run: python -m unittest discover -s tests -p 'test_*.py'
+
       - name: Collect and publish Telegram updates
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
