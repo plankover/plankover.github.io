@@ -118,7 +118,7 @@ async function apiRoute(request, env, path, session) {
     ]);
     const data = JSON.parse(dataFile.text);
     return json({
-      updatedAt: data.updatedAt || null, restrictions: (data.restrictions || []).length,
+      updatedAt: data.updatedAt || null, restrictions: (data.restrictions || []).length, restrictionItems: data.restrictions || [],
       forecasts: (data.forecasts || []).length,
       runs: (runs.workflow_runs || []).map(x => ({ id: x.id, name: x.name, event: x.event, status: x.status, conclusion: x.conclusion, createdAt: x.created_at, url: x.html_url })),
       audit: auditRows.results || []
