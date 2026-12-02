@@ -231,9 +231,13 @@ def build_active(history):
                         active.pop(active_id, None)
                 updated = matched or {}
                 for field, value in e.items():
-                    if field in {"type", "radiusKm", "sector"} and value is None and matched and not (
+                    if matched and value is None and not (
                         field == "sector" and "sector" in e
                     ):
+                        continue
+                    # If the update omits an airport ICAO, retain the
+                    # established airport identity and its kind.
+                    if matched and field == "kind" and matched.get("icao") and not e.get("icao"):
                         continue
                     updated[field] = value
                 updated["action"] = "ADD"
