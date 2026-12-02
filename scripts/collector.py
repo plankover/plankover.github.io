@@ -215,10 +215,18 @@ def build_active(history):
                 # 🔄 updates the matching active object. Fields not supplied
                 # in an update-only line remain unchanged; an explicit new
                 # color/radius/sector replaces the corresponding old values.
-                identity = key(e)
+                def same_target(left, right):
+                    left_icao = str(left.get("icao") or "").strip().upper()
+                    right_icao = str(right.get("icao") or "").strip().upper()
+                    if left_icao and right_icao:
+                        return left_icao == right_icao
+                    normalize = lambda value: re.sub(r"[^а-яa-z0-9]", "", str(value or "").casefold())
+                    left_name, right_name = normalize(left.get("name")), normalize(right.get("name"))
+                    return bool(left_name and right_name and left_name == right_name)
+
                 matched = None
                 for active_id, current in list(active.items()):
-                    if key(current) == identity:
+                    if same_target(current, e):
                         matched = dict(current)
                         active.pop(active_id, None)
                 updated = matched or {}
