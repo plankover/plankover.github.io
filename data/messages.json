@@ -43164,5 +43164,29 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/5943"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5944,
+    "timestamp": "2026-12-02T13:00:57+00:00",
+    "text": "❔🔴🛩️ Калуга - Грабцево, UUBC",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5944",
+    "events": [
+      {
+        "id": "39defd700e6fca46",
+        "action": "ADD",
+        "name": "Грабцево",
+        "icao": "UUBC",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-02T13:00:57+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5944",
+        "text": "❔🔴🛩️ Калуга - Грабцево, UUBC",
+        "inKta": true,
+        "uncertain": true
+      }
+    ]
   }
 ]
