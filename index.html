@@ -260,6 +260,76 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
     }
+    /* Visual refresh: restrained near-black interface, crisp typography, vivid status colors. */
+    :root {
+      color-scheme: dark;
+      --bg: #05070b;
+      --panel: #090d13;
+      --panel2: #101722;
+      --line: #202a37;
+      --text: #f4f7fb;
+      --muted: #8794a5;
+      --red: #ff4655;
+      --yellow: #ffc247;
+      --green: #39e6a0;
+      --blue: #55a7ff;
+    }
+    body { background: #05070b; color: #f4f7fb; }
+    header { background: #070a0f; border-bottom-color: #222c39; }
+    .logo { border-radius: 9px; background: #111a26; }
+    h1 { letter-spacing: -.025em; font-weight: 750; }
+    .subtitle { color: #8795a7; }
+    aside { background: #090d13; border-right-color: #202a37; }
+    .sidebar-head { padding-top: 16px; }
+    .section-title { color: #f4f7fb; letter-spacing: .015em; }
+    .count { color: #d7e2ef; background: #111925; border-color: #2a3748; border-radius: 5px; }
+    .stat { background: #070b10; border-color: #202b39; border-radius: 6px; }
+    .stat-num { text-shadow: 0 0 18px currentColor; }
+    .stat-label { color: #98a6b8; }
+    .search { background: #060a0f; border-color: #263242; border-radius: 6px; }
+    .search:focus { background: #0a111a; border-color: #55a7ff; box-shadow: 0 0 0 2px #55a7ff20; }
+    .filter { background: #0b1119; border-color: #263242; border-radius: 5px; color: #b8c5d5; }
+    .filter.active { background: #142a40; border-color: #398bdc; color: #fff; box-shadow: inset 0 -2px #55a7ff; }
+    .list-head { background: #080c12; border-color: #202a37; color: #9cabbc; letter-spacing: .12em; }
+    .item { background: #0b1017; border-color: #1d2835; border-radius: 6px; }
+    .item:hover { background: #111a25; border-color: #3a526d; }
+    .item.selected { background: #122235; border-color: #55a7ff; box-shadow: inset 3px 0 #55a7ff; }
+    .item-name { color: #f2f6fb; font-weight: 680; }
+    .item-meta, .age { color: #91a0b2; }
+    .tag { background: #481b24; color: #ff8992; border-radius: 4px; }
+    .tag.partial { background: #473417; color: #ffd477; }
+    .tag.stale { background: #39301b; color: #ffe0a0; }
+    .map-card, .map-status, .map-help, .map-info, .legend {
+      background: #080c12f2; border-color: #293646; border-radius: 6px;
+      box-shadow: 0 8px 26px #0008; backdrop-filter: blur(12px);
+    }
+    .map-card strong, .map-status strong { color: #f5f8fc; }
+    .map-card small, .map-help p { color: #aab7c7; }
+    .action { background: #0a1018f5; border-color: #334459; color: #edf4fc; border-radius: 5px; }
+    .action:hover { background: #142337; border-color: #55a7ff; }
+    .legend { border-radius: 6px; }
+    .legend-row { color: #d0d9e4; }
+    .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: #0c131d; color: #f3f6fb; border: 1px solid #293849; }
+    .popup-muted { color: #aab8c8; }
+    .marker-cluster div { background: #102a43; border-color: #55a7ff; }
+    footer { background: #070a0f; border-top-color: #202a37; color: #8794a5; }
+    footer a { color: #62b1ff; }
+    .basemap-switch {
+      display: inline-flex; gap: 3px; padding: 3px;
+      border: 1px solid #334459; border-radius: 5px;
+      background: #080c12f5; box-shadow: 0 3px 14px #0005;
+      pointer-events: auto;
+    }
+    .basemap-button {
+      border: 0; border-radius: 3px; padding: 8px 10px;
+      color: #9eacbd; background: transparent; font-size: 11px;
+      font-weight: 700; letter-spacing: .02em; cursor: pointer;
+    }
+    .basemap-button:hover { color: #fff; background: #172333; }
+    .basemap-button.active { color: #fff; background: #1b3854; box-shadow: inset 0 0 0 1px #397bb3; }
+    @media (max-width: 420px) {
+      .basemap-button { padding: 8px 7px; font-size: 10px; }
+    }
   </style>
 </head>
 <body>
@@ -323,7 +393,13 @@
       <div class="map-top">
         <div class="map-actions">
           <button class="action" id="refresh-btn">↻ Обновить</button>
-          <button class="action" id="export-btn" title="Скачать изображение карты">📸 Скриншот</button>
+          <button class="action" id="export-btn" title="Скачать изображение карты">Скриншот</button>
+        </div>
+        <div class="map-actions">
+          <div class="basemap-switch" role="group" aria-label="Подложка карты">
+            <button class="basemap-button" id="basemap-light" type="button" aria-pressed="false">СВЕТЛАЯ</button>
+            <button class="basemap-button" id="basemap-dark" type="button" aria-pressed="true">ТЁМНАЯ</button>
+          </div>
         </div>
       </div>
       <button class="map-info" id="map-info" aria-label="Условные обозначения" title="Условные обозначения">i</button>
@@ -364,10 +440,37 @@
   map.attributionControl.setPrefix(false);
   L.control.zoom({ position: "bottomright" }).addTo(map);
 
-  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 18,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-  }).addTo(map);
+  const basemaps = {
+    light: L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
+      maxZoom: 20, subdomains: "abcd", crossOrigin: true,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+    }),
+    dark: L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+      maxZoom: 20, subdomains: "abcd", crossOrigin: true,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+    })
+  };
+  let activeBasemap = "dark";
+  try {
+    const savedBasemap = localStorage.getItem("plankover-basemap");
+    if (savedBasemap === "light" || savedBasemap === "dark") activeBasemap = savedBasemap;
+  } catch (_) {}
+  function setBasemap(name) {
+    if (!basemaps[name]) return;
+    Object.values(basemaps).forEach(tileLayer => {
+      if (map.hasLayer(tileLayer)) map.removeLayer(tileLayer);
+    });
+    basemaps[name].addTo(map);
+    activeBasemap = name;
+    document.getElementById("basemap-light").classList.toggle("active", name === "light");
+    document.getElementById("basemap-dark").classList.toggle("active", name === "dark");
+    document.getElementById("basemap-light").setAttribute("aria-pressed", String(name === "light"));
+    document.getElementById("basemap-dark").setAttribute("aria-pressed", String(name === "dark"));
+    try { localStorage.setItem("plankover-basemap", name); } catch (_) {}
+  }
+  setBasemap(activeBasemap);
+  document.getElementById("basemap-light").addEventListener("click", () => setBasemap("light"));
+  document.getElementById("basemap-dark").addEventListener("click", () => setBasemap("dark"));
 
   const layer = L.featureGroup().addTo(map);
   const airportMarkers = L.markerClusterGroup({
