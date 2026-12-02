@@ -1,0 +1,17 @@
+name = "plankover-admin-api"
+main = "src/index.js"
+compatibility_date = "2026-12-02"
+
+[vars]
+CORS_ORIGIN = "https://plankover.github.io"
+ADMIN_URL = "https://plankover.github.io/admin/"
+OAUTH_CALLBACK_URL = "https://REPLACE_WITH_WORKER.workers.dev/auth/callback"
+ADMIN_GITHUB_LOGIN = "REPLACE_WITH_GITHUB_LOGIN"
+GITHUB_APP_ID = "REPLACE_WITH_GITHUB_APP_ID"
+GITHUB_INSTALLATION_ID = "REPLACE_WITH_INSTALLATION_ID"
+OAUTH_CLIENT_ID = "REPLACE_WITH_OAUTH_CLIENT_ID"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "plankover-admin"
+database_id = "REPLACE_AFTER_CREATING_D1"
