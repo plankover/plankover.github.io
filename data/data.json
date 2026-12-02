@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:16:26.992282+00:00",
+  "updatedAt": "2026-12-02T19:18:25.607323+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -101,7 +101,7 @@
       "lon": 37.9094307
     },
     {
-      "id": "c84c40fa47fba23e",
+      "id": "069cf31a3cc18ca2",
       "action": "ADD",
       "name": "Шереметьево",
       "icao": "UUEE",
@@ -114,6 +114,52 @@
       "inKta": true,
       "lat": 55.9760876,
       "lon": 37.4238008
+    },
+    {
+      "id": "8b52ae83f3f1a203",
+      "action": "ADD",
+      "name": "Дубна",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 20.0,
+      "messageTimestamp": "2026-12-02T19:15:26+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5953",
+      "text": "🔴 Дубна / 20 км",
+      "inKta": false,
+      "lat": 56.7362705,
+      "lon": 37.1623696
+    },
+    {
+      "id": "4d9c5980cc929bc7",
+      "action": "ADD",
+      "name": "Новоселовка",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-02T19:17:35+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5954",
+      "text": "🔴 Новоселовка (🛩️ Пенза, UWPP; 🛩️ Саратов - Гагарин, UWSG) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Пенза",
+          "icao": "UWPP",
+          "kind": "airport",
+          "lat": 53.110734,
+          "lon": 45.023455
+        },
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        }
+      ],
+      "inKta": false,
+      "lat": 51.9489,
+      "lon": 44.2678
     }
   ],
   "forecasts": [
