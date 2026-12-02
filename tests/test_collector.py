@@ -6,7 +6,8 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from collector import build_data_payload, cache_coords, fetch_updates, polling_timeout, resolve_event_coords
+import collector
+from collector import build_data_payload, cache_coords, fetch_updates, polling_timeout, resolve_event_coords, apply_admin_overrides
 
 
 class DataPayloadTests(unittest.TestCase):
@@ -44,6 +45,36 @@ class DataPayloadTests(unittest.TestCase):
         self.assertEqual(result["restrictions"], current_restrictions)
 
 
+
+
+class AdminOverrideTests(unittest.TestCase):
+    def test_remove_by_icao_and_update_by_id(self):
+        public = [
+            {"id": "a1", "name": "Шереметьево", "icao": "UUEE", "type": "full"},
+            {"id": "b2", "name": "Сочи", "icao": "URSS", "type": "full"},
+        ]
+        overrides = {"items": [
+            {"id": "r1", "action": "remove", "target": {"icao": "UUEE"}},
+            {"id": "u1", "action": "update", "target": {"id": "b2"}, "patch": {"type": "partial", "radiusKm": 15}},
+        ]}
+        with patch("collector.read", return_value=overrides):
+            result = apply_admin_overrides(public, {})
+        self.assertEqual(len(result), 1)
+        self.assertEqual(result[0]["id"], "b2")
+        self.assertEqual(result[0]["type"], "partial")
+        self.assertEqual(result[0]["radiusKm"], 15)
+
+    def test_manual_add_is_persistent_and_tagged(self):
+        overrides = {"items": [{
+            "id": "manual-1", "action": "add",
+            "event": {"name": "Тестовый объект", "type": "partial", "kind": "city", "lat": 54.5, "lon": 38.1}
+        }]}
+        with patch("collector.read", return_value=overrides):
+            result = apply_admin_overrides([], {})
+        self.assertEqual(len(result), 1)
+        self.assertEqual(result[0]["id"], "manual-1")
+        self.assertEqual(result[0]["source"], "admin")
+        self.assertEqual((result[0]["lat"], result[0]["lon"]), (54.5, 38.1))
 
 class AffectedAirportCoordinateTests(unittest.TestCase):
     def test_resolves_coordinates_for_restriction_and_each_affected_airport(self):
