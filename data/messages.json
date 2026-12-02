@@ -43601,12 +43601,12 @@
     "chatId": -1003822338715,
     "messageId": 5952,
     "timestamp": "2026-12-02T19:10:32+00:00",
-    "text": "🟢🛩️ Домодедово, UUDD (🛩️ Жуковский, UUBW)",
+    "text": "🟢🛩️ Домодедово, UUDD (🛩️ Жуковский, UUBW)\n\n🟡🛩️ Домодедово, UUDD / 100 км (азимуты 090-270) - сохраняется",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/5952",
     "events": [
       {
-        "id": "01702745a594162b",
+        "id": "cfec8310027deb10",
         "action": "REMOVE",
         "name": "Домодедово",
         "icao": "UUDD",
@@ -43623,6 +43623,24 @@
             "kind": "airport"
           }
         ],
+        "inKta": true
+      },
+      {
+        "id": "34ce1fe301468481",
+        "action": "ADD",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-02T19:10:32+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5952",
+        "text": "🟡🛩️ Домодедово, UUDD / 100 км (азимуты 090-270) - сохраняется",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 90,
+          "endAzimuth": 270
+        },
         "inKta": true
       }
     ]
