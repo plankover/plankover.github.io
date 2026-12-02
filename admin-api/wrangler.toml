@@ -5,7 +5,7 @@ compatibility_date = "2026-12-02"
 [vars]
 CORS_ORIGIN = "https://plankover.github.io"
 ADMIN_URL = "https://plankover.github.io/admin/"
-OAUTH_CALLBACK_URL = "https://REPLACE_WITH_WORKER.workers.dev/auth/callback"
+OAUTH_CALLBACK_URL = "https://plankover-admin-api.feofankorneplod.workers.dev/auth/callback"
 ADMIN_GITHUB_LOGIN = "plankover"
 GITHUB_APP_ID = "REPLACE_WITH_GITHUB_APP_ID"
 GITHUB_INSTALLATION_ID = "REPLACE_WITH_INSTALLATION_ID"
