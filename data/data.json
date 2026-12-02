@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:38:27.882188+00:00",
+  "updatedAt": "2026-12-02T18:45:21.521582+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -75,30 +75,6 @@
       ],
       "lat": 55.5995278,
       "lon": 37.2735752
-    },
-    {
-      "name": "Домодедово",
-      "type": "full",
-      "kind": "airport",
-      "icao": "UUDD",
-      "source": "admin",
-      "messageTimestamp": "2026-12-02T18:37:08.086Z",
-      "id": "a9b7302b-49eb-4dcd-a4ff-6b9dea5df13b",
-      "sourceUrl": null,
-      "lat": 55.4087122,
-      "lon": 37.9094307
-    },
-    {
-      "name": "Домодедово",
-      "type": "full",
-      "kind": "airport",
-      "icao": "UUDD",
-      "source": "admin",
-      "messageTimestamp": "2026-12-02T18:37:10.798Z",
-      "id": "62eb6173-605a-431b-8f24-11e7a4926f69",
-      "sourceUrl": null,
-      "lat": 55.4087122,
-      "lon": 37.9094307
     }
   ],
   "forecasts": []
