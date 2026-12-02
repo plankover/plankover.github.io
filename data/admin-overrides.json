@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T18:37:08.874Z",
+  "updatedAt": "2026-12-02T18:37:11.398Z",
   "items": [
     {
       "id": "96a7d5cc-b432-47a2-900e-22da10e19519",
@@ -60,6 +60,18 @@
         "icao": "UUDD",
         "source": "admin",
         "messageTimestamp": "2026-12-02T18:37:08.086Z"
+      }
+    },
+    {
+      "id": "62eb6173-605a-431b-8f24-11e7a4926f69",
+      "action": "add",
+      "event": {
+        "name": "Домодедово",
+        "type": "full",
+        "kind": "airport",
+        "icao": "UUDD",
+        "source": "admin",
+        "messageTimestamp": "2026-12-02T18:37:10.798Z"
       }
     }
   ]
