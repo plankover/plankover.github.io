@@ -43969,5 +43969,30 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5962,
+    "timestamp": "2026-12-02T21:04:07+00:00",
+    "text": "⚠️ Московские аэропорты, возможно будут повторные ограничения в течение часа. Ещё волна атаки на область",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6275948470821987795"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5962",
+    "events": [
+      {
+        "id": "7fdc3c4325216b10",
+        "action": "FORECAST",
+        "label": "Оперативный",
+        "messageTimestamp": "2026-12-02T21:04:07+00:00",
+        "text": "⚠️ Московские аэропорты, возможно будут повторные ограничения в течение часа. Ещё волна атаки на область",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5962"
+      }
+    ]
   }
 ]
