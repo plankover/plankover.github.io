@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:33:19.423211+00:00",
+  "updatedAt": "2026-12-02T18:38:27.882188+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -49,7 +49,7 @@
     },
     {
       "id": "6aa6234a79613045",
-      "action": "UPDATE",
+      "action": "ADD",
       "name": "Внуково",
       "icao": "UUWW",
       "kind": "airport",
@@ -63,18 +63,42 @@
         "startAzimuth": 150,
         "endAzimuth": 350
       },
+      "inKta": true,
       "affectedAirports": [
         {
-          "name": "🟡🛩️ Шереметьево",
+          "name": "Шереметьево",
           "icao": "UUEE",
           "kind": "airport",
           "lat": 55.9760876,
           "lon": 37.4238008
         }
       ],
-      "inKta": false,
       "lat": 55.5995278,
       "lon": 37.2735752
+    },
+    {
+      "name": "Домодедово",
+      "type": "full",
+      "kind": "airport",
+      "icao": "UUDD",
+      "source": "admin",
+      "messageTimestamp": "2026-12-02T18:37:08.086Z",
+      "id": "a9b7302b-49eb-4dcd-a4ff-6b9dea5df13b",
+      "sourceUrl": null,
+      "lat": 55.4087122,
+      "lon": 37.9094307
+    },
+    {
+      "name": "Домодедово",
+      "type": "full",
+      "kind": "airport",
+      "icao": "UUDD",
+      "source": "admin",
+      "messageTimestamp": "2026-12-02T18:37:10.798Z",
+      "id": "62eb6173-605a-431b-8f24-11e7a4926f69",
+      "sourceUrl": null,
+      "lat": 55.4087122,
+      "lon": 37.9094307
     }
   ],
   "forecasts": []
