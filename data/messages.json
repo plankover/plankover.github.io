@@ -43262,5 +43262,90 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5946,
+    "timestamp": "2026-12-02T17:52:54+00:00",
+    "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км\n🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-330) \n🟡🛩️ Домодедово, UUDD / 100 км (азимуты 090-270) \n\n🔴 а/д Клоково, Тула / 70 км\n🔴 а/д Северный, Смоленск / 50 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5946",
+    "events": [
+      {
+        "id": "ace66a15c53a9b18",
+        "action": "ADD",
+        "name": "Грабцево",
+        "icao": "UUBC",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-02T17:52:54+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5946",
+        "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
+        "inKta": true
+      },
+      {
+        "id": "9a2f4a746b4208a4",
+        "action": "ADD",
+        "name": "Внуково",
+        "icao": "UUWW",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-02T17:52:54+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5946",
+        "text": "🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-330) ",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 150,
+          "endAzimuth": 330
+        },
+        "inKta": true
+      },
+      {
+        "id": "7130f8022c4b8bb6",
+        "action": "ADD",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-02T17:52:54+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5946",
+        "text": "🟡🛩️ Домодедово, UUDD / 100 км (азимуты 090-270) ",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 90,
+          "endAzimuth": 270
+        },
+        "inKta": true
+      },
+      {
+        "id": "70b6f08056cc0b4b",
+        "action": "ADD",
+        "name": "Клоково, Тула",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-02T17:52:54+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5946",
+        "text": "🔴 а/д Клоково, Тула / 70 км",
+        "inKta": false
+      },
+      {
+        "id": "581dec6ba0d4259a",
+        "action": "ADD",
+        "name": "Северный, Смоленск",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-02T17:52:54+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5946",
+        "text": "🔴 а/д Северный, Смоленск / 50 км",
+        "inKta": false
+      }
+    ]
   }
 ]
