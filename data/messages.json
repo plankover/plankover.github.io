@@ -44455,5 +44455,41 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5975,
+    "timestamp": "2026-12-03T02:37:51+00:00",
+    "text": "🟢🛩️ Бугульма, UWKB\n🟢🛩️ Казань, UWKD",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5975",
+    "events": [
+      {
+        "id": "f8f29937f554c130",
+        "action": "REMOVE",
+        "name": "Бугульма",
+        "icao": "UWKB",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-03T02:37:51+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5975",
+        "text": "🟢🛩️ Бугульма, UWKB",
+        "inKta": true
+      },
+      {
+        "id": "5a4c3a32474b5ffe",
+        "action": "REMOVE",
+        "name": "Казань",
+        "icao": "UWKD",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-03T02:37:51+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5975",
+        "text": "🟢🛩️ Казань, UWKD",
+        "inKta": true
+      }
+    ]
   }
 ]

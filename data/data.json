@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:32:22.290039+00:00",
+  "updatedAt": "2026-12-03T02:38:34.381637+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -204,30 +204,6 @@
       "lon": 44.198032
     },
     {
-      "id": "a443c1c01430c69d",
-      "action": "ADD",
-      "name": "Казань",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-02T21:30:56+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5967",
-      "text": "🔴 Казань (🛩️ Казань, UWKD) / 100 км",
-      "affectedAirports": [
-        {
-          "name": "Казань",
-          "icao": "UWKD",
-          "kind": "airport",
-          "lat": 55.6074098,
-          "lon": 49.2855138
-        }
-      ],
-      "inKta": false,
-      "lat": 55.7946485,
-      "lon": 49.1115022
-    },
-    {
       "id": "29f486c58533fc38",
       "action": "ADD",
       "name": "Дягилево, Рязань",
@@ -265,30 +241,6 @@
       "inKta": false,
       "lat": 55.6412879,
       "lon": 51.8160376
-    },
-    {
-      "id": "b153c267239481a6",
-      "action": "ADD",
-      "name": "Альметьевск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-02T22:31:06+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5970",
-      "text": "🔴 Альметьевск (🛩️ Бугульма, UWKB) / 50 км",
-      "affectedAirports": [
-        {
-          "name": "Бугульма",
-          "icao": "UWKB",
-          "kind": "airport",
-          "lat": 54.6375722,
-          "lon": 52.7976418
-        }
-      ],
-      "inKta": false,
-      "lat": 54.9005008,
-      "lon": 52.2963777
     }
   ],
   "forecasts": [
