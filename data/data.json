@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:38:34.381637+00:00",
+  "updatedAt": "2026-12-03T03:04:24.942680+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -148,30 +148,6 @@
       "inKta": false,
       "lat": 53.15538,
       "lon": 48.474121
-    },
-    {
-      "id": "68d2c8db6170c6eb",
-      "action": "ADD",
-      "name": "Дзержинск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 20.0,
-      "messageTimestamp": "2026-12-02T21:25:42+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5965",
-      "text": "🔴 Дзержинск (🟡🛩️ Нижний Новгород - Стригино, UWGG) / 20 км",
-      "affectedAirports": [
-        {
-          "name": "Стригино",
-          "icao": "UWGG",
-          "kind": "airport",
-          "lat": 56.2295198,
-          "lon": 43.7840064
-        }
-      ],
-      "inKta": false,
-      "lat": 56.2382157,
-      "lon": 43.4617405
     },
     {
       "id": "4c837d8f2ce00497",

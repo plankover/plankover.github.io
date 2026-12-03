@@ -44491,5 +44491,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5976,
+    "timestamp": "2026-12-03T03:04:01+00:00",
+    "text": "🟢🛩️ Нижний Новгород - Чкалов, UWGG",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5976",
+    "events": [
+      {
+        "id": "dffd65df1183dea1",
+        "action": "REMOVE",
+        "name": "Чкалов",
+        "icao": "UWGG",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-03T03:04:01+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5976",
+        "text": "🟢🛩️ Нижний Новгород - Чкалов, UWGG",
+        "inKta": true
+      }
+    ]
   }
 ]
