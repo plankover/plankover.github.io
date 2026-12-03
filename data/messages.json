@@ -44537,5 +44537,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5978,
+    "timestamp": "2026-12-03T05:06:07+00:00",
+    "text": "🟢🛩️ Нижнекамск - Бегишево, UWKE",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5978",
+    "events": [
+      {
+        "id": "f20ece2d94864eec",
+        "action": "REMOVE",
+        "name": "Бегишево",
+        "icao": "UWKE",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-03T05:06:07+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5978",
+        "text": "🟢🛩️ Нижнекамск - Бегишево, UWKE",
+        "inKta": true
+      }
+    ]
   }
 ]
