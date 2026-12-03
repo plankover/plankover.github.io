@@ -44918,5 +44918,28 @@
         "notamText": "КОВЕР Н.НОВГОРОД 70"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5987,
+    "timestamp": "2026-12-03T23:53:46+00:00",
+    "text": "🟢🛩️ Саратов - Гагарин, UWSG",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5987",
+    "events": [
+      {
+        "id": "58aa017396dccffa",
+        "action": "REMOVE",
+        "name": "Гагарин",
+        "icao": "UWSG",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-03T23:53:46+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5987",
+        "text": "🟢🛩️ Саратов - Гагарин, UWSG",
+        "inKta": true
+      }
+    ]
   }
 ]
