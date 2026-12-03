@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T00:29:48.751514+00:00",
+  "updatedAt": "2026-12-03T02:01:03.034952+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -66,35 +66,6 @@
       "lon": 37.1623696
     },
     {
-      "id": "debaa8cec7f5423b",
-      "action": "ADD",
-      "name": "Внуково",
-      "icao": "UUWW",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": 109,
-      "messageTimestamp": "2026-12-02T19:33:41+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5955",
-      "text": "🟡🛩️ Внуково, UUWW (🟡🛩️ Шереметьево, UUEE) / 100 км (азимуты 150-350) - сохраняется",
-      "sector": {
-        "radiusKm": 100.0,
-        "startAzimuth": 150,
-        "endAzimuth": 350
-      },
-      "affectedAirports": [
-        {
-          "name": "Шереметьево",
-          "icao": "UUEE",
-          "kind": "airport",
-          "lat": 55.9760876,
-          "lon": 37.4238008
-        }
-      ],
-      "inKta": true,
-      "lat": 55.5995278,
-      "lon": 37.2735752
-    },
-    {
       "id": "5cef12397a7de3c8",
       "action": "ADD",
       "name": "Большое, Завидово",
@@ -108,41 +79,6 @@
       "inKta": false,
       "lat": 56.5536,
       "lon": 36.5595
-    },
-    {
-      "id": "5ecbbae4b8f95db8",
-      "action": "ADD",
-      "name": "Донское",
-      "icao": "UUOT",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-02T20:04:22+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5958",
-      "text": "🔴🛩️ Тамбов - Донское, UUOT / 50 км",
-      "inKta": true,
-      "lat": 52.8060125,
-      "lon": 41.4845129
-    },
-    {
-      "id": "fcf7806c5fa7ff1c",
-      "action": "ADD",
-      "name": "Домодедово",
-      "icao": "UUDD",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-02T20:13:55+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5959",
-      "text": "🔄🟡🛩️ Домодедово, UUDD / 100 км (азимуты 100-270)",
-      "sector": {
-        "radiusKm": 100.0,
-        "startAzimuth": 100,
-        "endAzimuth": 270
-      },
-      "inKta": true,
-      "lat": 55.4087122,
-      "lon": 37.9094307
     },
     {
       "id": "e44d563b0bc09058",
