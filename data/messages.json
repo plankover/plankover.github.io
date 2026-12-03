@@ -44789,5 +44789,53 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5984,
+    "timestamp": "2026-12-03T22:50:43+00:00",
+    "text": "🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км\n🔴 Базарный Сызган / 50 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5984",
+    "events": [
+      {
+        "id": "4362bb01b545cb80",
+        "action": "ADD",
+        "name": "Леляевка",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-03T22:50:43+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5984",
+        "text": "🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Гагарин",
+            "icao": "UWSG",
+            "kind": "airport"
+          },
+          {
+            "name": "Пенза",
+            "icao": "UWPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "85d19f3bf6eba10c",
+        "action": "ADD",
+        "name": "Базарный Сызган",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-03T22:50:43+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5984",
+        "text": "🔴 Базарный Сызган / 50 км",
+        "inKta": false
+      }
+    ]
   }
 ]
