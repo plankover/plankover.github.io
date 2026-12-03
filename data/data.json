@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:36:25.012652+00:00",
+  "updatedAt": "2026-12-03T22:42:29.733463+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -119,7 +119,29 @@
       "inKta": false,
       "lat": 51.3677214,
       "lon": 42.1756878
+    },
+    {
+      "id": "c2324654b0a2fc16",
+      "action": "ADD",
+      "name": "Чкалов",
+      "icao": "UWGG",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-03T22:41:34+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5983",
+      "text": "🟡🛩️ Нижний Новгород - Чкалов, UWGG",
+      "inKta": true,
+      "lat": 56.2295198,
+      "lon": 43.7840064
     }
   ],
-  "forecasts": []
+  "forecasts": [
+    {
+      "label": "Прогноз",
+      "timestamp": "2026-12-03T22:40:12+00:00",
+      "text": "📌 Прогноз.\n\nПредположительно, сегодняшняя цель атаки - Нижегородская область. Будут ограничения в аэропорту Стригино.\n\nТакже возможны ковры в других близлежащих регионах (+ Краснодарский край)",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5982"
+    }
+  ]
 }
