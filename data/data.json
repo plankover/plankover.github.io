@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:52:25.098025+00:00",
+  "updatedAt": "2026-12-03T23:01:03.034322+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -219,6 +219,21 @@
       "inKta": false,
       "lat": 53.7482676,
       "lon": 46.7584818
+    },
+    {
+      "id": "776259f04ca8bec7",
+      "action": "ADD",
+      "name": "Стригино",
+      "icao": "UWGG",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-03T22:59:54+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5986",
+      "text": "🔴🛩️ Нижний Новгород - Стригино, UWGG / 70 км",
+      "inKta": true,
+      "lat": 56.2295198,
+      "lon": 43.7840064
     }
   ],
   "forecasts": [
