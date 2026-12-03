@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:42:29.733463+00:00",
+  "updatedAt": "2026-12-03T22:48:10.014832+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -121,19 +121,58 @@
       "lon": 42.1756878
     },
     {
-      "id": "c2324654b0a2fc16",
+      "id": "6186ef320c1a67b0",
       "action": "ADD",
-      "name": "Чкалов",
-      "icao": "UWGG",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": null,
+      "name": "Дзержинск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 20.0,
       "messageTimestamp": "2026-12-03T22:41:34+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/5983",
-      "text": "🟡🛩️ Нижний Новгород - Чкалов, UWGG",
-      "inKta": true,
-      "lat": 56.2295198,
-      "lon": 43.7840064
+      "text": "🔴 Дзержинск (🟡🛩️ Нижний Новгород - Стригино, UWGG) / 20 км",
+      "affectedAirports": [
+        {
+          "name": "Стригино",
+          "icao": "UWGG",
+          "kind": "airport",
+          "lat": 56.2295198,
+          "lon": 43.7840064
+        }
+      ],
+      "inKta": false,
+      "lat": 56.2382157,
+      "lon": 43.4617405
+    },
+    {
+      "id": "bddbf5893f11d94c",
+      "action": "ADD",
+      "name": "Саваслейка",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-03T22:41:34+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5983",
+      "text": "🔴 а/д Саваслейка / 50 км",
+      "inKta": false,
+      "lat": 55.439058,
+      "lon": 42.3063935
+    },
+    {
+      "id": "c0862314186b932a",
+      "action": "ADD",
+      "name": "Кстово",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 20.0,
+      "messageTimestamp": "2026-12-03T22:41:34+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5983",
+      "text": "🔴 Кстово / 20 км",
+      "inKta": false,
+      "lat": 56.149551,
+      "lon": 44.198032
     }
   ],
   "forecasts": [
