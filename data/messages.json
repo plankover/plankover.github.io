@@ -44582,21 +44582,21 @@
     "chatId": -1003822338715,
     "messageId": 5980,
     "timestamp": "2026-12-03T09:08:00+00:00",
-    "text": "🟢🛩️ Геленджик, URKA",
+    "text": "🟢🛩️ Геленджик, URKG",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/5980",
     "events": [
       {
-        "id": "90ca1f2c4e635cb9",
+        "id": "c0b1c315ad598d78",
         "action": "REMOVE",
         "name": "Геленджик",
-        "icao": "URKA",
+        "icao": "URKG",
         "kind": "airport",
         "type": null,
         "radiusKm": null,
         "messageTimestamp": "2026-12-03T09:08:00+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/5980",
-        "text": "🟢🛩️ Геленджик, URKA",
+        "text": "🟢🛩️ Геленджик, URKG",
         "inKta": true
       }
     ]
