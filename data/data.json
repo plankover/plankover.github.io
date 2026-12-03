@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T23:01:03.034322+00:00",
+  "updatedAt": "2026-12-03T23:04:24.692955+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -221,7 +221,7 @@
       "lon": 46.7584818
     },
     {
-      "id": "776259f04ca8bec7",
+      "id": "f3ac5c5165e6eab8",
       "action": "ADD",
       "name": "Стригино",
       "icao": "UWGG",
@@ -232,6 +232,7 @@
       "sourceUrl": "https://t.me/PlanKoverTDay/5986",
       "text": "🔴🛩️ Нижний Новгород - Стригино, UWGG / 70 км",
       "inKta": true,
+      "notamText": "КОВЕР Н.НОВГОРОД 70",
       "lat": 56.2295198,
       "lon": 43.7840064
     }
