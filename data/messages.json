@@ -44396,5 +44396,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5973,
+    "timestamp": "2026-12-03T02:16:00+00:00",
+    "text": "🟢🛩️ Самара - Курумоч, UWWW",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5973",
+    "events": [
+      {
+        "id": "70c23ab576060ac2",
+        "action": "REMOVE",
+        "name": "Курумоч",
+        "icao": "UWWW",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-03T02:16:00+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5973",
+        "text": "🟢🛩️ Самара - Курумоч, UWWW",
+        "inKta": true
+      }
+    ]
   }
 ]
