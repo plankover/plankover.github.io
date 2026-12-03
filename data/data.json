@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T23:40:39.791963+00:00",
+  "updatedAt": "2026-12-03T00:29:48.751514+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -402,7 +402,7 @@
       "lon": 39.6308884
     },
     {
-      "id": "edd162cad4e674c7",
+      "id": "3da75d23a729edc7",
       "action": "ADD",
       "name": "Нижнекамск",
       "icao": null,
@@ -426,7 +426,7 @@
       "lon": 51.8160376
     },
     {
-      "id": "2c4b86236634a376",
+      "id": "b153c267239481a6",
       "action": "ADD",
       "name": "Альметьевск",
       "icao": null,
