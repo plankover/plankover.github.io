@@ -44419,5 +44419,41 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5974,
+    "timestamp": "2026-12-03T02:30:50+00:00",
+    "text": "🟢🛩️ Ульяновск - Баратаевка, UWLW\n🟢🛩️ Чебоксары, UWKS",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5974",
+    "events": [
+      {
+        "id": "62cd525807deed43",
+        "action": "REMOVE",
+        "name": "Баратаевка",
+        "icao": "UWLW",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-03T02:30:50+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5974",
+        "text": "🟢🛩️ Ульяновск - Баратаевка, UWLW",
+        "inKta": true
+      },
+      {
+        "id": "1a38beaf8c7a7725",
+        "action": "REMOVE",
+        "name": "Чебоксары",
+        "icao": "UWKS",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-03T02:30:50+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5974",
+        "text": "🟢🛩️ Чебоксары, UWKS",
+        "inKta": true
+      }
+    ]
   }
 ]
