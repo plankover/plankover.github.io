@@ -45150,22 +45150,16 @@
     "chatId": -1003822338715,
     "messageId": 5994,
     "timestamp": "2026-12-04T10:52:50+00:00",
-    "text": "🟢🛩️ Калуга - Грабцево, UUBC",
+    "text": "✅ Ранее объявленные",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/5994",
     "events": [
       {
-        "id": "19907894a69671a4",
-        "action": "REMOVE",
-        "name": "Грабцево",
-        "icao": "UUBC",
-        "kind": "airport",
-        "type": null,
-        "radiusKm": null,
+        "id": "9759d4404b84ba8d",
+        "action": "CLEAR",
         "messageTimestamp": "2026-12-04T10:52:50+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/5994",
-        "text": "🟢🛩️ Калуга - Грабцево, UUBC",
-        "inKta": true
+        "text": "✅ Ранее объявленные",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5994"
       }
     ]
   }

@@ -1,67 +1,6 @@
 {
-  "updatedAt": "2026-12-04T10:54:22.896893+00:00",
+  "updatedAt": "2026-12-04T11:10:39.339375+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [
-    {
-      "id": "1315c6915f431c4f",
-      "action": "ADD",
-      "name": "Клоково, Тула",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-04T08:22:41+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5992",
-      "text": "🔴 а/д Клоково, Тула / 70 км",
-      "inKta": false,
-      "lat": 54.2418249,
-      "lon": 37.6000197
-    },
-    {
-      "id": "f9c4d0000f8f8e9f",
-      "action": "ADD",
-      "name": "Михайлов",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-04T08:22:41+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5992",
-      "text": "🔴 Михайлов / 70 км",
-      "inKta": false,
-      "lat": 54.2301856,
-      "lon": 39.0274629
-    },
-    {
-      "id": "1e654e29bb88a246",
-      "action": "ADD",
-      "name": "Северный, Смоленск",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-04T10:29:31+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5993",
-      "text": "🔴 а/д Северный, Смоленск / 70 км",
-      "inKta": false,
-      "lat": 54.823085,
-      "lon": 32.0231288
-    },
-    {
-      "id": "4364085c0a30141c",
-      "action": "ADD",
-      "name": "Двоевка, Вязьма",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-04T10:29:31+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5993",
-      "text": "🔴 а/д Двоевка, Вязьма / 70 км",
-      "inKta": false,
-      "lat": 55.1468584,
-      "lon": 34.3776834
-    }
-  ],
+  "restrictions": [],
   "forecasts": []
 }
