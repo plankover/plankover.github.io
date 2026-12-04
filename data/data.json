@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:40:39.631576+00:00",
+  "updatedAt": "2026-12-04T10:30:53.250360+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -46,6 +46,36 @@
       "inKta": false,
       "lat": 54.2301856,
       "lon": 39.0274629
+    },
+    {
+      "id": "1e654e29bb88a246",
+      "action": "ADD",
+      "name": "Северный, Смоленск",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-04T10:29:31+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5993",
+      "text": "🔴 а/д Северный, Смоленск / 70 км",
+      "inKta": false,
+      "lat": 54.823085,
+      "lon": 32.0231288
+    },
+    {
+      "id": "4364085c0a30141c",
+      "action": "ADD",
+      "name": "Двоевка, Вязьма",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-04T10:29:31+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/5993",
+      "text": "🔴 а/д Двоевка, Вязьма / 70 км",
+      "inKta": false,
+      "lat": 55.1468584,
+      "lon": 34.3776834
     }
   ],
   "forecasts": []
