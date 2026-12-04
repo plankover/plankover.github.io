@@ -45167,22 +45167,29 @@
     "chatId": -1003822338715,
     "messageId": 5995,
     "timestamp": "2026-12-04T20:51:48+00:00",
-    "text": "🔴🛩️ Геленджик, URKG",
+    "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/5995",
     "events": [
       {
-        "id": "cfc8a0fd7c38f7fe",
+        "id": "782d6cc52535d71e",
         "action": "ADD",
-        "name": "Геленджик",
-        "icao": "URKG",
-        "kind": "airport",
+        "name": "Новороссийск",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 30.0,
         "messageTimestamp": "2026-12-04T20:51:48+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/5995",
-        "text": "🔴🛩️ Геленджик, URKG",
-        "inKta": true
+        "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
+        "affectedAirports": [
+          {
+            "name": "Геленджик",
+            "icao": "URKG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       }
     ]
   }
