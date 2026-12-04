@@ -1,31 +1,7 @@
 {
-  "updatedAt": "2026-12-03T23:54:28.138286+00:00",
+  "updatedAt": "2026-12-04T00:22:24.701771+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "785ac5427816770f",
-      "action": "ADD",
-      "name": "Пенза",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-03T20:35:43+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5981",
-      "text": "🔴 Пенза (🛩️ Пенза UWPP) / 50 км",
-      "affectedAirports": [
-        {
-          "name": "Пенза",
-          "icao": "UWPP",
-          "kind": "airport",
-          "lat": 53.110734,
-          "lon": 45.023455
-        }
-      ],
-      "inKta": false,
-      "lat": 53.1953477,
-      "lon": 45.0190437
-    },
     {
       "id": "0126a1ddd70462b4",
       "action": "ADD",
