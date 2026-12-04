@@ -45065,48 +45065,22 @@
     "chatId": -1003822338715,
     "messageId": 5992,
     "timestamp": "2026-12-04T08:22:41+00:00",
-    "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км\n🔴 а/д Клоково, Тула / 70 км\n🔴 Михайлов / 70 км",
+    "text": "🔴🛩️ Калуга - Грабцево, UUBC",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/5992",
     "events": [
       {
-        "id": "95ab175d573624fc",
+        "id": "a2ab1ee5ee6d019a",
         "action": "ADD",
         "name": "Грабцево",
         "icao": "UUBC",
         "kind": "airport",
         "type": "full",
-        "radiusKm": 70.0,
+        "radiusKm": null,
         "messageTimestamp": "2026-12-04T08:22:41+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/5992",
-        "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
+        "text": "🔴🛩️ Калуга - Грабцево, UUBC",
         "inKta": true
-      },
-      {
-        "id": "1315c6915f431c4f",
-        "action": "ADD",
-        "name": "Клоково, Тула",
-        "icao": null,
-        "kind": "airport",
-        "type": "full",
-        "radiusKm": 70.0,
-        "messageTimestamp": "2026-12-04T08:22:41+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/5992",
-        "text": "🔴 а/д Клоково, Тула / 70 км",
-        "inKta": false
-      },
-      {
-        "id": "f9c4d0000f8f8e9f",
-        "action": "ADD",
-        "name": "Михайлов",
-        "icao": null,
-        "kind": "city",
-        "type": "full",
-        "radiusKm": 70.0,
-        "messageTimestamp": "2026-12-04T08:22:41+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/5992",
-        "text": "🔴 Михайлов / 70 км",
-        "inKta": false
       }
     ]
   }
