@@ -1,22 +1,7 @@
 {
-  "updatedAt": "2026-12-04T10:30:53.250360+00:00",
+  "updatedAt": "2026-12-04T10:54:22.896893+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "95ab175d573624fc",
-      "action": "ADD",
-      "name": "Грабцево",
-      "icao": "UUBC",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-04T08:22:41+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5992",
-      "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
-      "inKta": true,
-      "lat": 54.5488708,
-      "lon": 36.3697725
-    },
     {
       "id": "1315c6915f431c4f",
       "action": "ADD",
