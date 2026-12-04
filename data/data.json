@@ -1,67 +1,7 @@
 {
-  "updatedAt": "2026-12-04T08:24:24.419342+00:00",
+  "updatedAt": "2026-12-04T08:26:22.612366+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "0126a1ddd70462b4",
-      "action": "ADD",
-      "name": "Борисоглебск",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-03T20:35:43+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5981",
-      "text": "🔴 а/д Борисоглебск / 50 км",
-      "inKta": false,
-      "lat": 51.3677214,
-      "lon": 42.1756878
-    },
-    {
-      "id": "bddbf5893f11d94c",
-      "action": "ADD",
-      "name": "Саваслейка",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-03T22:41:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5983",
-      "text": "🔴 а/д Саваслейка / 50 км",
-      "inKta": false,
-      "lat": 55.439058,
-      "lon": 42.3063935
-    },
-    {
-      "id": "c0862314186b932a",
-      "action": "ADD",
-      "name": "Кстово",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 20.0,
-      "messageTimestamp": "2026-12-03T22:41:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5983",
-      "text": "🔴 Кстово / 20 км",
-      "inKta": false,
-      "lat": 56.149551,
-      "lon": 44.198032
-    },
-    {
-      "id": "85d19f3bf6eba10c",
-      "action": "ADD",
-      "name": "Базарный Сызган",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-03T22:50:43+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5984",
-      "text": "🔴 Базарный Сызган / 50 км",
-      "inKta": false,
-      "lat": 53.7482676,
-      "lon": 46.7584818
-    },
     {
       "id": "a2ab1ee5ee6d019a",
       "action": "ADD",
@@ -78,12 +18,5 @@
       "lon": 36.3697725
     }
   ],
-  "forecasts": [
-    {
-      "label": "Прогноз",
-      "timestamp": "2026-12-03T22:40:12+00:00",
-      "text": "📌 Прогноз.\n\nПредположительно, сегодняшняя цель атаки - Нижегородская область. Будут ограничения в аэропорту Стригино.\n\nТакже возможны ковры в других близлежащих регионах (+ Краснодарский край)",
-      "sourceUrl": "https://t.me/PlanKoverTDay/5982"
-    }
-  ]
+  "forecasts": []
 }
