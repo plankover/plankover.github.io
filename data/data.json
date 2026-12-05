@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:04:22.622746+00:00",
+  "updatedAt": "2026-12-05T22:18:23.366096+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -211,7 +211,7 @@
       "lon": 42.3063935
     },
     {
-      "id": "f54bb8211385014d",
+      "id": "2e0536816628532b",
       "action": "ADD",
       "name": "Туношна",
       "icao": "UUDL",
@@ -224,6 +224,21 @@
       "inKta": true,
       "lat": 57.5604597,
       "lon": 40.1579512
+    },
+    {
+      "id": "3570dd4c288777aa",
+      "action": "ADD",
+      "name": "Шатура",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 20.0,
+      "messageTimestamp": "2026-12-05T21:55:57+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6012",
+      "text": "🔴 Шатура / 20 км",
+      "inKta": false,
+      "lat": 55.578403,
+      "lon": 39.5437584
     },
     {
       "id": "e98ff3f306e7185a",

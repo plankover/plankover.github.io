@@ -45756,12 +45756,12 @@
     "chatId": -1003822338715,
     "messageId": 6012,
     "timestamp": "2026-12-05T21:55:57+00:00",
-    "text": "🔴🛩️ Ярославль - Туношна, UUDL / 50 км",
+    "text": "🔴🛩️ Ярославль - Туношна, UUDL / 50 км\n\n🔴 Шатура / 20 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6012",
     "events": [
       {
-        "id": "f54bb8211385014d",
+        "id": "2e0536816628532b",
         "action": "ADD",
         "name": "Туношна",
         "icao": "UUDL",
@@ -45772,6 +45772,19 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6012",
         "text": "🔴🛩️ Ярославль - Туношна, UUDL / 50 км",
         "inKta": true
+      },
+      {
+        "id": "3570dd4c288777aa",
+        "action": "ADD",
+        "name": "Шатура",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 20.0,
+        "messageTimestamp": "2026-12-05T21:55:57+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6012",
+        "text": "🔴 Шатура / 20 км",
+        "inKta": false
       }
     ]
   },
