@@ -45287,5 +45287,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 5999,
+    "timestamp": "2026-12-05T07:40:12+00:00",
+    "text": "🔴🛩️ Архангельск - Талаги, ULAA",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/5999",
+    "events": [
+      {
+        "id": "970fe4b362ef8a10",
+        "action": "ADD",
+        "name": "Талаги",
+        "icao": "ULAA",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-05T07:40:12+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/5999",
+        "text": "🔴🛩️ Архангельск - Талаги, ULAA",
+        "inKta": true
+      }
+    ]
   }
 ]
