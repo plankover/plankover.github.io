@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:10:39.545023+00:00",
+  "updatedAt": "2026-12-05T16:11:23.300946+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -74,12 +74,12 @@
       "icao": "UUWW",
       "kind": "airport",
       "type": "partial",
-      "radiusKm": 109,
+      "radiusKm": 100,
       "messageTimestamp": "2026-12-05T15:54:08+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6005",
       "text": "🟡🛩️ Москва - Внуково, UUWW / 100 км (азимуты 150-330)",
       "sector": {
-        "radiusKm": 100.0,
+        "radiusKm": 100,
         "startAzimuth": 150,
         "endAzimuth": 330
       },
