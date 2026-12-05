@@ -45756,21 +45756,21 @@
     "chatId": -1003822338715,
     "messageId": 6012,
     "timestamp": "2026-12-05T21:55:57+00:00",
-    "text": "🔴🛩️ Ярославль - Туношна, UUDL",
+    "text": "🔴🛩️ Ярославль - Туношна, UUDL / 50 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6012",
     "events": [
       {
-        "id": "8ad6331890b7a64d",
+        "id": "f54bb8211385014d",
         "action": "ADD",
         "name": "Туношна",
         "icao": "UUDL",
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 50.0,
         "messageTimestamp": "2026-12-05T21:55:57+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6012",
-        "text": "🔴🛩️ Ярославль - Туношна, UUDL",
+        "text": "🔴🛩️ Ярославль - Туношна, UUDL / 50 км",
         "inKta": true
       }
     ]
