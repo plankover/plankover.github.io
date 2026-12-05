@@ -45714,20 +45714,41 @@
     "entities": [
       {
         "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "6275948470821987795"
+        "length": 138,
+        "type": "strikethrough"
       }
     ],
     "sourceUrl": "https://t.me/PlanKoverTDay/6010",
     "events": [
       {
-        "id": "f85a2125082761b5",
-        "action": "FORECAST",
-        "label": "Оперативный",
+        "id": "aa4dd36897ae553e",
+        "action": "UNKNOWN",
         "messageTimestamp": "2026-12-05T20:34:29+00:00",
-        "text": "⚠️ В ближайшие минуты возможны дополнительные ограничения в воздушном пространстве ЦФО; в ряде регионов объявлен режим ракетной опасности.",
+        "text": "",
         "sourceUrl": "https://t.me/PlanKoverTDay/6010"
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6011,
+    "timestamp": "2026-12-05T21:05:38+00:00",
+    "text": "🔴 а/д Саваслейка / 50 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6011",
+    "events": [
+      {
+        "id": "7c09582a26a61bb2",
+        "action": "ADD",
+        "name": "Саваслейка",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-05T21:05:38+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6011",
+        "text": "🔴 а/д Саваслейка / 50 км",
+        "inKta": false
       }
     ]
   }
