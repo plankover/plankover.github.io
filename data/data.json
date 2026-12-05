@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:58:22.368914+00:00",
+  "updatedAt": "2026-12-05T19:16:24.321333+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -16,26 +16,6 @@
       "inKta": true,
       "lat": 54.5488708,
       "lon": 36.3697725
-    },
-    {
-      "id": "fcd979af128b47e7",
-      "action": "ADD",
-      "name": "Домодедово",
-      "icao": "UUDD",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-05T14:33:44+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6003",
-      "text": "🟡🛩️ Москва - Домодедово, UUDD / 100 км (азимуты 090-270)",
-      "sector": {
-        "radiusKm": 100.0,
-        "startAzimuth": 90,
-        "endAzimuth": 270
-      },
-      "inKta": true,
-      "lat": 55.4087122,
-      "lon": 37.9094307
     },
     {
       "id": "65ba453985e340e4",
@@ -68,26 +48,6 @@
       "lon": 39.0274629
     },
     {
-      "id": "7843c940c9c706e0",
-      "action": "ADD",
-      "name": "Внуково",
-      "icao": "UUWW",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": 100,
-      "messageTimestamp": "2026-12-05T15:54:08+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6005",
-      "text": "🟡🛩️ Москва - Внуково, UUWW / 100 км (азимуты 150-330)",
-      "sector": {
-        "radiusKm": 100,
-        "startAzimuth": 150,
-        "endAzimuth": 330
-      },
-      "inKta": true,
-      "lat": 55.5995278,
-      "lon": 37.2735752
-    },
-    {
       "id": "bfa46b8619b9b068",
       "action": "ADD",
       "name": "Большое, Завидово",
@@ -118,19 +78,62 @@
       "lon": 37.1623696
     },
     {
-      "id": "16bc70b888afd740",
+      "id": "629434930086bb6c",
       "action": "ADD",
-      "name": "Шереметьево",
-      "icao": "UUEE",
+      "name": "Внуково",
+      "icao": "UUWW",
       "kind": "airport",
       "type": "partial",
-      "radiusKm": null,
+      "radiusKm": 100,
       "messageTimestamp": "2026-12-05T18:57:51+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6007",
-      "text": "🟡🛩️ Москва - Шереметьево, UUEE",
+      "text": "🔄🟡🛩️ Москва - Внуково, UUWW (🟡🛩️ Шереметьево, UUEE) / 100 км (азимуты 150-350) ",
+      "sector": {
+        "radiusKm": 100,
+        "startAzimuth": 150,
+        "endAzimuth": 330
+      },
       "inKta": true,
-      "lat": 55.9760876,
-      "lon": 37.4238008
+      "affectedAirports": [
+        {
+          "name": "Шереметьево",
+          "icao": "UUEE",
+          "kind": "airport",
+          "lat": 55.9760876,
+          "lon": 37.4238008
+        }
+      ],
+      "lat": 55.5995278,
+      "lon": 37.2735752
+    },
+    {
+      "id": "6861254aa68d563e",
+      "action": "ADD",
+      "name": "Домодедово",
+      "icao": "UUDD",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-05T18:57:51+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6007",
+      "text": "🔄🟡🛩️ Москва - Домодедово, UUDD (🟡🛩️ Жуковский, UUBW) / 100 км (азимуты 060-270)",
+      "sector": {
+        "radiusKm": 100.0,
+        "startAzimuth": 60,
+        "endAzimuth": 270
+      },
+      "inKta": true,
+      "affectedAirports": [
+        {
+          "name": "Жуковский",
+          "icao": "UUBW",
+          "kind": "airport",
+          "lat": 55.5496554,
+          "lon": 38.1547897
+        }
+      ],
+      "lat": 55.4087122,
+      "lon": 37.9094307
     }
   ],
   "forecasts": [
