@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T19:04:33.883Z",
+  "updatedAt": "2026-12-05T16:11:05.393Z",
   "items": [
     {
       "id": "96a7d5cc-b432-47a2-900e-22da10e19519",
@@ -39,6 +39,25 @@
       "patch": {
         "type": "partial",
         "radiusKm": 109
+      }
+    },
+    {
+      "id": "4fb5dbba-3adc-42e5-99a1-3f66b361684e",
+      "action": "update",
+      "target": {
+        "id": "7843c940c9c706e0",
+        "icao": "UUWW",
+        "name": "Внуково"
+      },
+      "patch": {
+        "name": "Внуково",
+        "type": "partial",
+        "radiusKm": 100,
+        "sector": {
+          "radiusKm": 100,
+          "startAzimuth": 150,
+          "endAzimuth": 330
+        }
       }
     }
   ]
