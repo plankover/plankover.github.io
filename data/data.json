@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:46:22.910336+00:00",
+  "updatedAt": "2026-12-05T14:34:22.465122+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -16,7 +16,44 @@
       "inKta": true,
       "lat": 54.5488708,
       "lon": 36.3697725
+    },
+    {
+      "id": "ba4a96c30e346363",
+      "action": "ADD",
+      "name": "Внуково",
+      "icao": "UUWW",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": 109,
+      "messageTimestamp": "2026-12-05T14:33:44+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6003",
+      "text": "🟡🛩️ Москва - Внуково, UUWW",
+      "inKta": true,
+      "lat": 55.5995278,
+      "lon": 37.2735752
+    },
+    {
+      "id": "7fd929c0bbc2cfe4",
+      "action": "ADD",
+      "name": "Домодедово",
+      "icao": "UUDD",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-05T14:33:44+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6003",
+      "text": "🟡🛩️ Москва - Домодедово, UUDD",
+      "inKta": true,
+      "lat": 55.4087122,
+      "lon": 37.9094307
     }
   ],
-  "forecasts": []
+  "forecasts": [
+    {
+      "label": "Прогноз",
+      "timestamp": "2026-12-05T14:30:20+00:00",
+      "text": "📌 Прогноз.\n\nСегодня ожидаем ограничения в регионах ЦФО, преимущественно Московская область (в первую очередь Внуково, Домодедово).",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6002"
+    }
+  ]
 }
