@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:19:23.156692+00:00",
+  "updatedAt": "2026-12-05T20:26:22.106533+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -164,6 +164,36 @@
       "inKta": false,
       "lat": 56.4158101,
       "lon": 38.1736347
+    },
+    {
+      "id": "dec312cf70427f61",
+      "action": "ADD",
+      "name": "Валдай",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-05T20:25:35+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6009",
+      "text": "🔴 Валдай / 100 км",
+      "inKta": false,
+      "lat": 57.9791414,
+      "lon": 33.2537994
+    },
+    {
+      "id": "95ad9b3bc358b7a5",
+      "action": "ADD",
+      "name": "Конаково",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 30.0,
+      "messageTimestamp": "2026-12-05T20:25:35+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6009",
+      "text": "🔴 Конаково / 30 км",
+      "inKta": false,
+      "lat": 56.7126,
+      "lon": 36.779
     }
   ],
   "forecasts": [

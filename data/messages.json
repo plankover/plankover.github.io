@@ -45669,5 +45669,41 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6009,
+    "timestamp": "2026-12-05T20:25:35+00:00",
+    "text": "🔴 Валдай / 100 км\n🔴 Конаково / 30 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6009",
+    "events": [
+      {
+        "id": "dec312cf70427f61",
+        "action": "ADD",
+        "name": "Валдай",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-05T20:25:35+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6009",
+        "text": "🔴 Валдай / 100 км",
+        "inKta": false
+      },
+      {
+        "id": "95ad9b3bc358b7a5",
+        "action": "ADD",
+        "name": "Конаково",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-05T20:25:35+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6009",
+        "text": "🔴 Конаково / 30 км",
+        "inKta": false
+      }
+    ]
   }
 ]
