@@ -45531,12 +45531,12 @@
     "chatId": -1003822338715,
     "messageId": 6006,
     "timestamp": "2026-12-05T16:04:13+00:00",
-    "text": "🔴 а/д Большое, Завидово / 40 км\n🔴 Дубна / 20 (❔) км",
+    "text": "🔴 а/д Большое, Завидово / 40 км\n🔴 Дубна / 20 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6006",
     "events": [
       {
-        "id": "9c14313560854db6",
+        "id": "bfa46b8619b9b068",
         "action": "ADD",
         "name": "Большое, Завидово",
         "icao": null,
@@ -45549,7 +45549,7 @@
         "inKta": false
       },
       {
-        "id": "5a064d07f6b84727",
+        "id": "6f6188e53d874714",
         "action": "ADD",
         "name": "Дубна",
         "icao": null,
@@ -45558,9 +45558,8 @@
         "radiusKm": 20.0,
         "messageTimestamp": "2026-12-05T16:04:13+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6006",
-        "text": "🔴 Дубна / 20 (❔) км",
-        "inKta": false,
-        "radiusUncertain": true
+        "text": "🔴 Дубна / 20 км",
+        "inKta": false
       }
     ]
   }
