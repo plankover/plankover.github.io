@@ -45350,5 +45350,45 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6002,
+    "timestamp": "2026-12-05T14:30:20+00:00",
+    "text": "📌 Прогноз.\n\nСегодня ожидаем ограничения в регионах ЦФО, преимущественно Московская область (в первую очередь Внуково, Домодедово).",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6276313895229466513"
+      },
+      {
+        "offset": 52,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 73,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 84,
+        "length": 7,
+        "type": "bold"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6002",
+    "events": [
+      {
+        "id": "9716b06f35256deb",
+        "action": "FORECAST",
+        "label": "Прогноз",
+        "messageTimestamp": "2026-12-05T14:30:20+00:00",
+        "text": "📌 Прогноз.\n\nСегодня ожидаем ограничения в регионах ЦФО, преимущественно Московская область (в первую очередь Внуково, Домодедово).",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6002"
+      }
+    ]
   }
 ]
