@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:56:22.835874+00:00",
+  "updatedAt": "2026-12-05T16:04:22.872111+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -86,6 +86,37 @@
       "inKta": true,
       "lat": 55.5995278,
       "lon": 37.2735752
+    },
+    {
+      "id": "9c14313560854db6",
+      "action": "ADD",
+      "name": "Большое, Завидово",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 40.0,
+      "messageTimestamp": "2026-12-05T16:04:13+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6006",
+      "text": "🔴 а/д Большое, Завидово / 40 км",
+      "inKta": false,
+      "lat": 56.5536,
+      "lon": 36.5595
+    },
+    {
+      "id": "5a064d07f6b84727",
+      "action": "ADD",
+      "name": "Дубна",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 20.0,
+      "messageTimestamp": "2026-12-05T16:04:13+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6006",
+      "text": "🔴 Дубна / 20 (❔) км",
+      "inKta": false,
+      "radiusUncertain": true,
+      "lat": 56.7362705,
+      "lon": 37.1623696
     }
   ],
   "forecasts": [
