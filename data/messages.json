@@ -45751,5 +45751,51 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6012,
+    "timestamp": "2026-12-05T21:55:57+00:00",
+    "text": "🔴🛩️ Ярославль - Туношна, UUDL",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6012",
+    "events": [
+      {
+        "id": "8ad6331890b7a64d",
+        "action": "ADD",
+        "name": "Туношна",
+        "icao": "UUDL",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-05T21:55:57+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6012",
+        "text": "🔴🛩️ Ярославль - Туношна, UUDL",
+        "inKta": true
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6013,
+    "timestamp": "2026-12-05T21:56:08+00:00",
+    "text": "🔴🛩️ Ярославль - Туношна, UUDL",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6013",
+    "events": [
+      {
+        "id": "e98ff3f306e7185a",
+        "action": "ADD",
+        "name": "Туношна",
+        "icao": "UUDL",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-05T21:56:08+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6013",
+        "text": "🔴🛩️ Ярославль - Туношна, UUDL",
+        "inKta": true
+      }
+    ]
   }
 ]
