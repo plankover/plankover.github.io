@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:16:24.321333+00:00",
+  "updatedAt": "2026-12-05T19:18:25.214160+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -134,6 +134,36 @@
       ],
       "lat": 55.4087122,
       "lon": 37.9094307
+    },
+    {
+      "id": "6b40b54e802fafaf",
+      "action": "ADD",
+      "name": "Северный, Смоленск",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-05T19:17:36+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6008",
+      "text": "🔴 а/д Северный, Смоленск / 70 км",
+      "inKta": false,
+      "lat": 54.823085,
+      "lon": 32.0231288
+    },
+    {
+      "id": "b049dee0cdceb422",
+      "action": "ADD",
+      "name": "Пересвет",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 20.0,
+      "messageTimestamp": "2026-12-05T19:17:36+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6008",
+      "text": "🔴 Пересвет / 20 км",
+      "inKta": false,
+      "lat": 56.4158101,
+      "lon": 38.1736347
     }
   ],
   "forecasts": [
