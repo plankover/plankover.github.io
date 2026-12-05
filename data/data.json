@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:16:23.303579+00:00",
+  "updatedAt": "2026-12-05T15:20:36.534075+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -58,7 +58,7 @@
       "lon": 37.9094307
     },
     {
-      "id": "f7bbcbc2b7eb6df5",
+      "id": "0e0e019f85c7d732",
       "action": "ADD",
       "name": "Внуково",
       "icao": "UUWW",
@@ -71,6 +71,21 @@
       "inKta": true,
       "lat": 55.5995278,
       "lon": 37.2735752
+    },
+    {
+      "id": "dfa7a4f2269fca63",
+      "action": "ADD",
+      "name": "Клоково, Тула",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-05T15:15:23+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6004",
+      "text": "🔴 а/д Клоково, Тула / 70 км",
+      "inKta": false,
+      "lat": 54.2418249,
+      "lon": 37.6000197
     }
   ],
   "forecasts": [

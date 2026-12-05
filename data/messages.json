@@ -45441,12 +45441,12 @@
     "chatId": -1003822338715,
     "messageId": 6004,
     "timestamp": "2026-12-05T15:15:23+00:00",
-    "text": "🔴🛩️ Москва - Внуково, UUWW / 30 км",
+    "text": "🔴🛩️ Москва - Внуково, UUWW / 30 км\n\n🔴 а/д Клоково, Тула / 70 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6004",
     "events": [
       {
-        "id": "f7bbcbc2b7eb6df5",
+        "id": "0e0e019f85c7d732",
         "action": "ADD",
         "name": "Внуково",
         "icao": "UUWW",
@@ -45457,6 +45457,19 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6004",
         "text": "🔴🛩️ Москва - Внуково, UUWW / 30 км",
         "inKta": true
+      },
+      {
+        "id": "dfa7a4f2269fca63",
+        "action": "ADD",
+        "name": "Клоково, Тула",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-05T15:15:23+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6004",
+        "text": "🔴 а/д Клоково, Тула / 70 км",
+        "inKta": false
       }
     ]
   }
