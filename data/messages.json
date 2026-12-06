@@ -46156,5 +46156,40 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6022,
+    "timestamp": "2026-12-06T21:49:08+00:00",
+    "text": "🔴 Высокий Колок (🛩️ Самара - Курумоч, UWWW; 🛩️ Ульяновск - Баратаевка, UWLL) / 150 км\n\n*Казань пока открыта",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6022",
+    "events": [
+      {
+        "id": "3a90c836cf40d107",
+        "action": "ADD",
+        "name": "Высокий Колок",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-06T21:49:08+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6022",
+        "text": "🔴 Высокий Колок (🛩️ Самара - Курумоч, UWWW; 🛩️ Ульяновск - Баратаевка, UWLL) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Курумоч",
+            "icao": "UWWW",
+            "kind": "airport"
+          },
+          {
+            "name": "Баратаевка",
+            "icao": "UWLL",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:46:23.134266+00:00",
+  "updatedAt": "2026-12-06T21:50:41.190661+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -259,6 +259,37 @@
       "inKta": false,
       "lat": 55.7946485,
       "lon": 49.1115022
+    },
+    {
+      "id": "3a90c836cf40d107",
+      "action": "ADD",
+      "name": "Высокий Колок",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-06T21:49:08+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6022",
+      "text": "🔴 Высокий Колок (🛩️ Самара - Курумоч, UWWW; 🛩️ Ульяновск - Баратаевка, UWLL) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Курумоч",
+          "icao": "UWWW",
+          "kind": "airport",
+          "lat": 53.5057511,
+          "lon": 50.1569939
+        },
+        {
+          "name": "Баратаевка",
+          "icao": "UWLL",
+          "kind": "airport",
+          "lat": 54.2690213,
+          "lon": 48.2248287
+        }
+      ],
+      "inKta": false,
+      "lat": 54.0758471,
+      "lon": 50.0995865
     }
   ],
   "forecasts": []
