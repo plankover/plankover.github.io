@@ -1,22 +1,7 @@
 {
-  "updatedAt": "2026-12-05T22:18:23.366096+00:00",
+  "updatedAt": "2026-12-06T05:10:43.248419+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "db30426d5807897a",
-      "action": "ADD",
-      "name": "Грабцево",
-      "icao": "UUBC",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-05T13:34:18+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6001",
-      "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
-      "inKta": true,
-      "lat": 54.5488708,
-      "lon": 36.3697725
-    },
     {
       "id": "65ba453985e340e4",
       "action": "ADD",
@@ -211,21 +196,6 @@
       "lon": 42.3063935
     },
     {
-      "id": "2e0536816628532b",
-      "action": "ADD",
-      "name": "Туношна",
-      "icao": "UUDL",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-05T21:55:57+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6012",
-      "text": "🔴🛩️ Ярославль - Туношна, UUDL / 50 км",
-      "inKta": true,
-      "lat": 57.5604597,
-      "lon": 40.1579512
-    },
-    {
       "id": "3570dd4c288777aa",
       "action": "ADD",
       "name": "Шатура",
@@ -239,21 +209,6 @@
       "inKta": false,
       "lat": 55.578403,
       "lon": 39.5437584
-    },
-    {
-      "id": "e98ff3f306e7185a",
-      "action": "ADD",
-      "name": "Туношна",
-      "icao": "UUDL",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-05T21:56:08+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6013",
-      "text": "🔴🛩️ Ярославль - Туношна, UUDL",
-      "inKta": true,
-      "lat": 57.5604597,
-      "lon": 40.1579512
     }
   ],
   "forecasts": [
