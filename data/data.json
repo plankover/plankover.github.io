@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:30:50.724796+00:00",
+  "updatedAt": "2026-12-06T21:14:23.928598+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -191,7 +191,7 @@
       "lon": 44.2029162
     },
     {
-      "id": "91db4b5af77f2d7d",
+      "id": "5861beb35bcd78e6",
       "action": "ADD",
       "name": "Биринск",
       "icao": null,
@@ -220,6 +220,21 @@
       "inKta": false,
       "lat": 53.5798818,
       "lon": 48.6498061
+    },
+    {
+      "id": "08fd779dcc4ddcb8",
+      "action": "ADD",
+      "name": "Первоцелинный",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-06T20:29:34+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6020",
+      "text": "🔴 Первоцелинный / 150 км",
+      "inKta": false,
+      "lat": 51.625071,
+      "lon": 49.81575
     }
   ],
   "forecasts": []
