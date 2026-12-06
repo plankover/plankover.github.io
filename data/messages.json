@@ -46126,5 +46126,35 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6021,
+    "timestamp": "2026-12-06T21:46:00+00:00",
+    "text": "🔴 Казань (🛩️ Казань, UWKD)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6021",
+    "events": [
+      {
+        "id": "ec4907202c72c5a6",
+        "action": "ADD",
+        "name": "Казань",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-06T21:46:00+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6021",
+        "text": "🔴 Казань (🛩️ Казань, UWKD)",
+        "affectedAirports": [
+          {
+            "name": "Казань",
+            "icao": "UWKD",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]
