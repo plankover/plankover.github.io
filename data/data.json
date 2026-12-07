@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:38:24.501067+00:00",
+  "updatedAt": "2026-12-07T08:46:04.075287+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -149,7 +149,7 @@
       "icao": null,
       "kind": "city",
       "type": "full",
-      "radiusKm": 150.0,
+      "radiusKm": 150,
       "messageTimestamp": "2026-12-07T08:36:28+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6036",
       "text": "🔴 Трошково (🛩️ Тюмень - Рощино, USTR) / 150 км",
@@ -163,8 +163,9 @@
         }
       ],
       "inKta": false,
-      "lat": 55.6026042,
-      "lon": 38.4121528
+      "lat": 57.341389,
+      "lon": 64.4130556,
+      "sector": null
     }
   ],
   "forecasts": []
