@@ -46915,12 +46915,12 @@
     "chatId": -1003822338715,
     "messageId": 6044,
     "timestamp": "2026-12-07T09:36:39+00:00",
-    "text": "🟢 Сыйрышбашево (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB)\n🟢 Ленинский (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB)\n🟢 Абдуллино (🛩️ Уфа, UWUU)",
+    "text": "🟢 Сыйрышбашево (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB)\n🟢 Ленинский (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB)\n🟢 Абдуллино (🛩️ Уфа, UWUU)\n\n🟢 Бузат",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6044",
     "events": [
       {
-        "id": "458e88c5a78828b5",
+        "id": "9760bb405cc86a40",
         "action": "REMOVE",
         "name": "Уфа",
         "icao": "UWUU",
@@ -46932,7 +46932,7 @@
         "text": "🟢 🛩️ Уфа, UWUU"
       },
       {
-        "id": "00420141b5ba8485",
+        "id": "0909c95ce13aae7f",
         "action": "REMOVE",
         "name": "Бугульма",
         "icao": "UWKB",
@@ -46944,7 +46944,7 @@
         "text": "🟢 🛩️ Бугульма, UWKB"
       },
       {
-        "id": "b72c4ddd32f6c8c4",
+        "id": "1945888686df0ddf",
         "action": "REMOVE",
         "name": "Уфа",
         "icao": "UWUU",
@@ -46956,7 +46956,7 @@
         "text": "🟢 🛩️ Уфа, UWUU"
       },
       {
-        "id": "fcb6e40ffb3caf0e",
+        "id": "45ee10ef1f304d44",
         "action": "REMOVE",
         "name": "Бугульма",
         "icao": "UWKB",
@@ -46968,7 +46968,7 @@
         "text": "🟢 🛩️ Бугульма, UWKB"
       },
       {
-        "id": "9a75b532ba3187ce",
+        "id": "724845bcddd29be5",
         "action": "REMOVE",
         "name": "Абдуллино",
         "icao": null,
@@ -46985,6 +46985,19 @@
             "kind": "airport"
           }
         ],
+        "inKta": false
+      },
+      {
+        "id": "e67423f2f4305053",
+        "action": "REMOVE",
+        "name": "Бузат",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-07T09:36:39+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6044",
+        "text": "🟢 Бузат",
         "inKta": false
       }
     ]

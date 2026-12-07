@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:49:14.733030+00:00",
+  "updatedAt": "2026-12-07T09:49:27.872208+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -42,22 +42,6 @@
       "snapshot": true,
       "lat": 55.0456321,
       "lon": 58.9745689
-    },
-    {
-      "id": "3fdbb9e1835e7757",
-      "action": "ADD",
-      "name": "Бузат",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-07T08:00:29+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6035",
-      "text": "🔴 Бузат / 100 км",
-      "inKta": false,
-      "snapshot": true,
-      "lat": 53.3050521,
-      "lon": 54.6896917
     },
     {
       "id": "afb57a8a75846566",
