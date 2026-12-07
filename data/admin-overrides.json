@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T09:47:56.109Z",
+  "updatedAt": "2026-12-07T09:48:47.844Z",
   "items": [
     {
       "id": "96a7d5cc-b432-47a2-900e-22da10e19519",
@@ -201,6 +201,15 @@
         "id": "e25dee26b4ab6a9b",
         "icao": null,
         "name": "Березовка (Пермский край)"
+      }
+    },
+    {
+      "id": "dad25389-7e15-4503-bd95-437bcfc0ce59",
+      "action": "remove",
+      "target": {
+        "id": "906361c5d62d018e",
+        "icao": "USSS",
+        "name": "Кольцово"
       }
     }
   ]
