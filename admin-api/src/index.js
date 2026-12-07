@@ -156,6 +156,13 @@ function validateOverride(item) {
     if (e.lon != null && (Number(e.lon) < -180 || Number(e.lon) > 180)) throw new Error("Некорректная долгота.");
     if (e.radiusKm != null && (Number(e.radiusKm) <= 0 || Number(e.radiusKm) > 1000)) throw new Error("Радиус должен быть от 0 до 1000 км.");
   }
+  if (item.action === "update") {
+    const p = item.patch || {};
+    if (p.lat != null && (!Number.isFinite(Number(p.lat)) || Number(p.lat) < -90 || Number(p.lat) > 90)) throw new Error("Некорректная широта центра.");
+    if (p.lon != null && (!Number.isFinite(Number(p.lon)) || Number(p.lon) < -180 || Number(p.lon) > 180)) throw new Error("Некорректная долгота центра.");
+    if ((p.lat != null) !== (p.lon != null)) throw new Error("Для переноса центра нужны обе координаты.");
+    if (p.radiusKm != null && (!Number.isFinite(Number(p.radiusKm)) || Number(p.radiusKm) <= 0 || Number(p.radiusKm) > 1000)) throw new Error("Радиус должен быть от 0 до 1000 км.");
+  }
   if (item.action !== "add" && !(item.target && (item.target.id || item.target.icao || item.target.name))) throw new Error("Не указан объект для изменения.");
 }
 async function apiRoute(request, env, path, session) {
