@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T09:48:57.646Z",
+  "updatedAt": "2026-12-07T09:49:08.249Z",
   "items": [
     {
       "id": "96a7d5cc-b432-47a2-900e-22da10e19519",
@@ -219,6 +219,15 @@
         "id": "84e865ba3c3fb3ec",
         "icao": "USTR",
         "name": "Рощино"
+      }
+    },
+    {
+      "id": "b5fdc1ea-d751-4f4c-bfe8-fe4496cb8aae",
+      "action": "remove",
+      "target": {
+        "id": "4d3cb2eda28053b2",
+        "icao": "USTJ",
+        "name": "Ремезов"
       }
     }
   ]
