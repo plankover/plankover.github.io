@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T08:35:32.678Z",
+  "updatedAt": "2026-12-07T08:35:34.267Z",
   "items": [
     {
       "id": "96a7d5cc-b432-47a2-900e-22da10e19519",
@@ -119,6 +119,23 @@
     },
     {
       "id": "2cbf0bdb-2788-4470-88c6-2995131c3c17",
+      "action": "update",
+      "target": {
+        "id": "e25dee26b4ab6a9b",
+        "icao": null,
+        "name": "Березовка (Пермский край)"
+      },
+      "patch": {
+        "name": "Березовка (Пермский край)",
+        "type": "full",
+        "lat": 57.224722,
+        "lon": 55.966944,
+        "radiusKm": 150,
+        "sector": null
+      }
+    },
+    {
+      "id": "e8abf666-53cf-4e10-b07c-dcc823ddb063",
       "action": "update",
       "target": {
         "id": "e25dee26b4ab6a9b",
