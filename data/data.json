@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:01:04.693572+00:00",
+  "updatedAt": "2026-12-07T09:04:23.201707+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -143,7 +143,7 @@
       "lon": 54.6896917
     },
     {
-      "id": "9f5ca2195fc14568",
+      "id": "afb57a8a75846566",
       "action": "ADD",
       "name": "Трошково",
       "icao": null,
@@ -166,6 +166,21 @@
       "lat": 57.341389,
       "lon": 64.4130556,
       "sector": null
+    },
+    {
+      "id": "8fef4da3fe04b414",
+      "action": "ADD",
+      "name": "Рощино",
+      "icao": "USTR",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-07T08:36:28+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6036",
+      "text": "🔴🛩️ Тюмень - Рощино, USTR / 50 км",
+      "inKta": true,
+      "lat": 57.1799511,
+      "lon": 65.3494166
     },
     {
       "id": "906361c5d62d018e",
@@ -213,19 +228,28 @@
       "lon": 60.8027902
     },
     {
-      "id": "b60e68b1f19edf5e",
+      "id": "2667ba439870f072",
       "action": "ADD",
-      "name": "Баландино",
-      "icao": "USCC",
-      "kind": "airport",
+      "name": "Челябинск",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 100.0,
       "messageTimestamp": "2026-12-07T08:55:14+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6041",
-      "text": "🔴🛩️ Челябинск - Баландино, USCC",
-      "inKta": true,
-      "lat": 55.3015326,
-      "lon": 61.5128638
+      "text": "🔴 Челябинск (🛩️ Баландино, USCC) / 100 км",
+      "affectedAirports": [
+        {
+          "name": "Баландино",
+          "icao": "USCC",
+          "kind": "airport",
+          "lat": 55.3015326,
+          "lon": 61.5128638
+        }
+      ],
+      "inKta": false,
+      "lat": 55.1598408,
+      "lon": 61.4025547
     },
     {
       "id": "4d6407645a78a61c",
