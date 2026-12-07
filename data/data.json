@@ -1,33 +1,7 @@
 {
-  "updatedAt": "2026-12-07T09:38:24.060120+00:00",
+  "updatedAt": "2026-12-07T09:48:08.489530+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "e25dee26b4ab6a9b",
-      "action": "ADD",
-      "name": "Березовка (Пермский край)",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150,
-      "messageTimestamp": "2026-12-07T08:00:29+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6035",
-      "text": "🔴 Березовка (Пермский край) (🛩️ Пермь - Большое Савино, USPP) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Большое Савино",
-          "icao": "USPP",
-          "kind": "airport",
-          "lat": 57.9153712,
-          "lon": 56.0283146
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 57.224722,
-      "lon": 55.966944,
-      "sector": null
-    },
     {
       "id": "95ee812deaa7888b",
       "action": "ADD",
