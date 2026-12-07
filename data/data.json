@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:04:23.201707+00:00",
+  "updatedAt": "2026-12-07T09:20:45.481253+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -181,6 +181,37 @@
       "inKta": true,
       "lat": 57.1799511,
       "lon": 65.3494166
+    },
+    {
+      "id": "ac372c7a1bb74a2c",
+      "action": "ADD",
+      "name": "Ленинский (Башкортостан)",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 170.0,
+      "messageTimestamp": "2026-12-07T08:37:54+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6037",
+      "text": "🔴 Ленинский (Башкортостан) (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB) / 170 км",
+      "affectedAirports": [
+        {
+          "name": "Уфа",
+          "icao": "UWUU",
+          "kind": "airport",
+          "lat": 54.5543582,
+          "lon": 55.8822099
+        },
+        {
+          "name": "Бугульма",
+          "icao": "UWKB",
+          "kind": "airport",
+          "lat": 54.6375722,
+          "lon": 52.7976418
+        }
+      ],
+      "inKta": false,
+      "lat": 54.764191,
+      "lon": 56.70237
     },
     {
       "id": "906361c5d62d018e",
