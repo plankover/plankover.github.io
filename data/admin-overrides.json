@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T08:45:48.514Z",
+  "updatedAt": "2026-12-07T08:45:51.605Z",
   "items": [
     {
       "id": "96a7d5cc-b432-47a2-900e-22da10e19519",
@@ -173,6 +173,23 @@
         "type": "full",
         "lat": 57.341389,
         "lon": 64.413,
+        "radiusKm": 150,
+        "sector": null
+      }
+    },
+    {
+      "id": "9f664c52-a0e0-4831-ba87-6dca545c40f0",
+      "action": "update",
+      "target": {
+        "id": "9f5ca2195fc14568",
+        "icao": null,
+        "name": "Трошково"
+      },
+      "patch": {
+        "name": "Трошково",
+        "type": "full",
+        "lat": 57.341389,
+        "lon": 64.4130556,
         "radiusKm": 150,
         "sector": null
       }
