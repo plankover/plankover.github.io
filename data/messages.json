@@ -47153,5 +47153,35 @@
         "snapshot": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6047,
+    "timestamp": "2026-12-07T10:33:13+00:00",
+    "text": "🔴 Фадюшино (🛩️ Курган, USUU) / 150 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6047",
+    "events": [
+      {
+        "id": "60f8c3feeb780135",
+        "action": "ADD",
+        "name": "Фадюшино",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-07T10:33:13+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6047",
+        "text": "🔴 Фадюшино (🛩️ Курган, USUU) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Курган",
+            "icao": "USUU",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]

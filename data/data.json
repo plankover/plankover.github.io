@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:52:22.812146+00:00",
+  "updatedAt": "2026-12-07T10:34:26.200779+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -77,6 +77,30 @@
       "lat": 57.341389,
       "lon": 64.4130556,
       "sector": null
+    },
+    {
+      "id": "60f8c3feeb780135",
+      "action": "ADD",
+      "name": "Фадюшино",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-07T10:33:13+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6047",
+      "text": "🔴 Фадюшино (🛩️ Курган, USUU) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Курган",
+          "icao": "USUU",
+          "kind": "airport",
+          "lat": 55.4750269,
+          "lon": 65.4127512
+        }
+      ],
+      "inKta": false,
+      "lat": 55.604889,
+      "lon": 64.212143
     }
   ],
   "forecasts": []
