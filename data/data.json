@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:20:45.481253+00:00",
+  "updatedAt": "2026-12-07T09:38:24.060120+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -27,88 +27,6 @@
       "lat": 57.224722,
       "lon": 55.966944,
       "sector": null
-    },
-    {
-      "id": "da18726710286a79",
-      "action": "ADD",
-      "name": "Сыйрышбашево",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-07T08:00:29+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6035",
-      "text": "🔴 Сыйрышбашево (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Уфа",
-          "icao": "UWUU",
-          "kind": "airport",
-          "lat": 54.5543582,
-          "lon": 55.8822099
-        },
-        {
-          "name": "Бугульма",
-          "icao": "UWKB",
-          "kind": "airport",
-          "lat": 54.6375722,
-          "lon": 52.7976418
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 55.2102554,
-      "lon": 54.7493542
-    },
-    {
-      "id": "d2bd8b7608e22758",
-      "action": "ADD",
-      "name": "Абдуллино",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-07T08:00:29+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6035",
-      "text": "🔴 Абдуллино (🛩️ Уфа, UWUU) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Уфа",
-          "icao": "UWUU",
-          "kind": "airport",
-          "lat": 54.5543582,
-          "lon": 55.8822099
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 53.881107,
-      "lon": 55.660645
-    },
-    {
-      "id": "136e52c22eede3ec",
-      "action": "ADD",
-      "name": "Колпаковка",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-07T08:00:29+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6035",
-      "text": "🔴 Колпаковка (🛩️ Екатеринбург - Кольцoво, USSS) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Кольцoво",
-          "icao": "USSS",
-          "kind": "airport",
-          "lat": 56.7445764,
-          "lon": 60.8027902
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 57.4578864,
-      "lon": 58.8130692
     },
     {
       "id": "95ee812deaa7888b",
@@ -181,37 +99,6 @@
       "inKta": true,
       "lat": 57.1799511,
       "lon": 65.3494166
-    },
-    {
-      "id": "ac372c7a1bb74a2c",
-      "action": "ADD",
-      "name": "Ленинский (Башкортостан)",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 170.0,
-      "messageTimestamp": "2026-12-07T08:37:54+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6037",
-      "text": "🔴 Ленинский (Башкортостан) (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB) / 170 км",
-      "affectedAirports": [
-        {
-          "name": "Уфа",
-          "icao": "UWUU",
-          "kind": "airport",
-          "lat": 54.5543582,
-          "lon": 55.8822099
-        },
-        {
-          "name": "Бугульма",
-          "icao": "UWKB",
-          "kind": "airport",
-          "lat": 54.6375722,
-          "lon": 52.7976418
-        }
-      ],
-      "inKta": false,
-      "lat": 54.764191,
-      "lon": 56.70237
     },
     {
       "id": "906361c5d62d018e",
