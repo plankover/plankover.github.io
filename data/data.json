@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:34:26.200779+00:00",
+  "updatedAt": "2026-12-07T12:12:23.355812+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -26,31 +26,6 @@
       "snapshot": true,
       "lat": 57.4578864,
       "lon": 58.8130692
-    },
-    {
-      "id": "cb33de2caa744252",
-      "action": "ADD",
-      "name": "Челябинск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-07T09:51:24+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6046",
-      "text": "🔴 Челябинск (🛩️ Баландино, USCC) / 100 км",
-      "affectedAirports": [
-        {
-          "name": "Баландино",
-          "icao": "USCC",
-          "kind": "airport",
-          "lat": 55.3015326,
-          "lon": 61.5128638
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 55.1598408,
-      "lon": 61.4025547
     },
     {
       "id": "fcf6751ae7815082",

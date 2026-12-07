@@ -47239,5 +47239,35 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6048"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6049,
+    "timestamp": "2026-12-07T12:11:25+00:00",
+    "text": "🟢 Челябинск (🛩️ Баландино, USCC)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6049",
+    "events": [
+      {
+        "id": "addb6fea4d85b11c",
+        "action": "REMOVE",
+        "name": "Челябинск",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-07T12:11:25+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6049",
+        "text": "🟢 Челябинск (🛩️ Баландино, USCC)",
+        "affectedAirports": [
+          {
+            "name": "Баландино",
+            "icao": "USCC",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]
