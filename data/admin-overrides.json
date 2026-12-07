@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T08:45:51.605Z",
+  "updatedAt": "2026-12-07T09:47:56.109Z",
   "items": [
     {
       "id": "96a7d5cc-b432-47a2-900e-22da10e19519",
@@ -192,6 +192,15 @@
         "lon": 64.4130556,
         "radiusKm": 150,
         "sector": null
+      }
+    },
+    {
+      "id": "cd6f811b-ed54-42b1-8379-d77ecc79b45b",
+      "action": "remove",
+      "target": {
+        "id": "e25dee26b4ab6a9b",
+        "icao": null,
+        "name": "Березовка (Пермский край)"
       }
     }
   ]
