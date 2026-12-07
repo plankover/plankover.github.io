@@ -46327,5 +46327,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6028,
+    "timestamp": "2026-12-07T04:36:16+00:00",
+    "text": "🟢🛩️ Оренбург - Центральный, UWOO",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6028",
+    "events": [
+      {
+        "id": "e4fd6a15c5d07d9c",
+        "action": "REMOVE",
+        "name": "Центральный",
+        "icao": "UWOO",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-07T04:36:16+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6028",
+        "text": "🟢🛩️ Оренбург - Центральный, UWOO",
+        "inKta": true
+      }
+    ]
   }
 ]
