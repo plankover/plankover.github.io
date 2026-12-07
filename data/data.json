@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:35:55.511703+00:00",
+  "updatedAt": "2026-12-07T08:38:24.501067+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -59,38 +59,6 @@
       "snapshot": true,
       "lat": 55.2102554,
       "lon": 54.7493542
-    },
-    {
-      "id": "4f5897e474d791b0",
-      "action": "ADD",
-      "name": "Ленинский",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 170.0,
-      "messageTimestamp": "2026-12-07T08:00:29+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6035",
-      "text": "🔴 Ленинский (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB) / 170 км ",
-      "affectedAirports": [
-        {
-          "name": "Уфа",
-          "icao": "UWUU",
-          "kind": "airport",
-          "lat": 54.5543582,
-          "lon": 55.8822099
-        },
-        {
-          "name": "Бугульма",
-          "icao": "UWKB",
-          "kind": "airport",
-          "lat": 54.6375722,
-          "lon": 52.7976418
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 56.0736587,
-      "lon": 46.2661214
     },
     {
       "id": "d2bd8b7608e22758",
@@ -173,6 +141,30 @@
       "snapshot": true,
       "lat": 53.3050521,
       "lon": 54.6896917
+    },
+    {
+      "id": "9f5ca2195fc14568",
+      "action": "ADD",
+      "name": "Трошково",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-07T08:36:28+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6036",
+      "text": "🔴 Трошково (🛩️ Тюмень - Рощино, USTR) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Рощино",
+          "icao": "USTR",
+          "kind": "airport",
+          "lat": 57.1799511,
+          "lon": 65.3494166
+        }
+      ],
+      "inKta": false,
+      "lat": 55.6026042,
+      "lon": 38.4121528
     }
   ],
   "forecasts": []
