@@ -1,21 +1,36 @@
 {
-  "updatedAt": "2026-12-07T21:14:22.059330+00:00",
+  "updatedAt": "2026-12-07T21:44:22.859421+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "254627378bf05e97",
+      "id": "9df794465892fe4d",
       "action": "ADD",
       "name": "Сочи",
       "icao": "URSS",
       "kind": "airport",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 50.0,
       "messageTimestamp": "2026-12-07T21:12:29+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6052",
-      "text": "🔴🛩️ Сочи, URSS",
+      "text": "🔴🛩️ Сочи, URSS / 50 км",
       "inKta": true,
       "lat": 43.4439715,
       "lon": 39.9400928
+    },
+    {
+      "id": "2f65e4ed41a25720",
+      "action": "ADD",
+      "name": "Ряжск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-07T21:43:50+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6053",
+      "text": "🔴 Ряжск / 50 км",
+      "inKta": false,
+      "lat": 53.708878,
+      "lon": 40.062984
     }
   ],
   "forecasts": []
