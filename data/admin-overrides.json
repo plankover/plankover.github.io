@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T08:35:34.267Z",
+  "updatedAt": "2026-12-07T08:38:47.212Z",
   "items": [
     {
       "id": "96a7d5cc-b432-47a2-900e-22da10e19519",
@@ -149,6 +149,15 @@
         "lon": 55.966944,
         "radiusKm": 150,
         "sector": null
+      }
+    },
+    {
+      "id": "d31ca9fe-e29d-41a2-bb70-b1feaf557859",
+      "action": "remove",
+      "target": {
+        "id": "4f5897e474d791b0",
+        "icao": null,
+        "name": "Ленинский"
       }
     }
   ]
