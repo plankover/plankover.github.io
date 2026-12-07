@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:49:00.748537+00:00",
+  "updatedAt": "2026-12-07T09:49:14.733030+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -107,36 +107,6 @@
       "inKta": false,
       "lat": 55.1598408,
       "lon": 61.4025547
-    },
-    {
-      "id": "4d6407645a78a61c",
-      "action": "ADD",
-      "name": "Ремезов",
-      "icao": "USTJ",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-07T08:56:08+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6042",
-      "text": "🔴🛩️ Тобольск - Ремезов, USTJ / 50 км",
-      "inKta": true,
-      "lat": 58.0597696,
-      "lon": 68.3500985
-    },
-    {
-      "id": "4d3cb2eda28053b2",
-      "action": "ADD",
-      "name": "Ремезов",
-      "icao": "USTJ",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-07T09:00:49+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6043",
-      "text": "🔴🛩️ Тобольск - Ремезов, USTJ",
-      "inKta": true,
-      "lat": 58.0597696,
-      "lon": 68.3500985
     }
   ],
   "forecasts": []
