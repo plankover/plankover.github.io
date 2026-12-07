@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:01:10.410776+00:00",
+  "updatedAt": "2026-12-07T08:35:55.511703+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -9,7 +9,7 @@
       "icao": null,
       "kind": "city",
       "type": "full",
-      "radiusKm": 150.0,
+      "radiusKm": 150,
       "messageTimestamp": "2026-12-07T08:00:29+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6035",
       "text": "🔴 Березовка (Пермский край) (🛩️ Пермь - Большое Савино, USPP) / 150 км",
@@ -24,8 +24,9 @@
       ],
       "inKta": false,
       "snapshot": true,
-      "lat": 58.9374565,
-      "lon": 54.1167359
+      "lat": 57.224722,
+      "lon": 55.966944,
+      "sector": null
     },
     {
       "id": "da18726710286a79",
