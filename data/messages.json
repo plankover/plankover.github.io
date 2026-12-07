@@ -46915,12 +46915,12 @@
     "chatId": -1003822338715,
     "messageId": 6044,
     "timestamp": "2026-12-07T09:36:39+00:00",
-    "text": "🟢 Сыйрышбашево (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB)\n🟢 Ленинский (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB)\n🟢 Абдуллино (🛩️ Уфа, UWUU)\n🟢 Колпаковка (🛩️ Екатеринбург - Кольцoво, USSS)",
+    "text": "🟢 Сыйрышбашево (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB)\n🟢 Ленинский (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB)\n🟢 Абдуллино (🛩️ Уфа, UWUU)",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6044",
     "events": [
       {
-        "id": "f6a1e6595033d254",
+        "id": "458e88c5a78828b5",
         "action": "REMOVE",
         "name": "Уфа",
         "icao": "UWUU",
@@ -46932,7 +46932,7 @@
         "text": "🟢 🛩️ Уфа, UWUU"
       },
       {
-        "id": "8d8dafff09d99abb",
+        "id": "00420141b5ba8485",
         "action": "REMOVE",
         "name": "Бугульма",
         "icao": "UWKB",
@@ -46944,7 +46944,7 @@
         "text": "🟢 🛩️ Бугульма, UWKB"
       },
       {
-        "id": "ccc9898686749530",
+        "id": "b72c4ddd32f6c8c4",
         "action": "REMOVE",
         "name": "Уфа",
         "icao": "UWUU",
@@ -46956,7 +46956,7 @@
         "text": "🟢 🛩️ Уфа, UWUU"
       },
       {
-        "id": "4a6db8bbf3f667c6",
+        "id": "fcb6e40ffb3caf0e",
         "action": "REMOVE",
         "name": "Бугульма",
         "icao": "UWKB",
@@ -46968,7 +46968,7 @@
         "text": "🟢 🛩️ Бугульма, UWKB"
       },
       {
-        "id": "7541e8ecd6ce623a",
+        "id": "9a75b532ba3187ce",
         "action": "REMOVE",
         "name": "Абдуллино",
         "icao": null,
@@ -46982,26 +46982,6 @@
           {
             "name": "Уфа",
             "icao": "UWUU",
-            "kind": "airport"
-          }
-        ],
-        "inKta": false
-      },
-      {
-        "id": "6633122f6d61fca4",
-        "action": "REMOVE",
-        "name": "Колпаковка",
-        "icao": null,
-        "kind": "city",
-        "type": null,
-        "radiusKm": null,
-        "messageTimestamp": "2026-12-07T09:36:39+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6044",
-        "text": "🟢 Колпаковка (🛩️ Екатеринбург - Кольцoво, USSS)",
-        "affectedAirports": [
-          {
-            "name": "Кольцoво",
-            "icao": "USSS",
             "kind": "airport"
           }
         ],
