@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:46:04.075287+00:00",
+  "updatedAt": "2026-12-07T08:56:21.884523+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -166,6 +166,81 @@
       "lat": 57.341389,
       "lon": 64.4130556,
       "sector": null
+    },
+    {
+      "id": "906361c5d62d018e",
+      "action": "ADD",
+      "name": "Кольцово",
+      "icao": "USSS",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-07T08:54:36+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6038",
+      "text": "🔴🛩️ Екатеринбург - Кольцово, USSS",
+      "inKta": true,
+      "lat": 56.7445764,
+      "lon": 60.8027902
+    },
+    {
+      "id": "84e865ba3c3fb3ec",
+      "action": "ADD",
+      "name": "Рощино",
+      "icao": "USTR",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-07T08:54:56+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6039",
+      "text": "🔴🛩️ Тюмень - Рощино, USTR",
+      "inKta": true,
+      "lat": 57.1799511,
+      "lon": 65.3494166
+    },
+    {
+      "id": "5d5cbb6690f2db43",
+      "action": "ADD",
+      "name": "Кольцoво",
+      "icao": "USSS",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-07T08:55:12+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6040",
+      "text": "🔴🛩️ Екатеринбург - Кольцoво, USSS / 100 км",
+      "inKta": true,
+      "lat": 56.7445764,
+      "lon": 60.8027902
+    },
+    {
+      "id": "b60e68b1f19edf5e",
+      "action": "ADD",
+      "name": "Баландино",
+      "icao": "USCC",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-07T08:55:14+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6041",
+      "text": "🔴🛩️ Челябинск - Баландино, USCC",
+      "inKta": true,
+      "lat": 55.3015326,
+      "lon": 61.5128638
+    },
+    {
+      "id": "4d6407645a78a61c",
+      "action": "ADD",
+      "name": "Ремезов",
+      "icao": "USTJ",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-07T08:56:08+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6042",
+      "text": "🔴🛩️ Тобольск - Ремезов, USTJ / 50 км",
+      "inKta": true,
+      "lat": 58.0597696,
+      "lon": 68.3500985
     }
   ],
   "forecasts": []
