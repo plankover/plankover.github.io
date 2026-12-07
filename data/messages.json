@@ -46514,5 +46514,165 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6035,
+    "timestamp": "2026-12-07T08:00:29+00:00",
+    "text": "🕒 Актуальные ограничения на 11:00 мск\n\n🔴 Березовка (Пермский край) (🛩️ Пермь - Большое Савино, USPP) / 150 км\n🔴 Сыйрышбашево (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB) / 150 км\n🔴 Ленинский (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB) / 170 км \n🔴 Абдуллино (🛩️ Уфа, UWUU) / 150 км\n🔴 Колпаковка (🛩️ Екатеринбург - Кольцoво, USSS) / 150 км\n\n🔴 Сатка / 150 км\n🔴 Бузат / 100 км",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6278477897321685413"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6035",
+    "events": [
+      {
+        "id": "e25dee26b4ab6a9b",
+        "action": "ADD",
+        "name": "Березовка (Пермский край)",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-07T08:00:29+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6035",
+        "text": "🔴 Березовка (Пермский край) (🛩️ Пермь - Большое Савино, USPP) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Большое Савино",
+            "icao": "USPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "da18726710286a79",
+        "action": "ADD",
+        "name": "Сыйрышбашево",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-07T08:00:29+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6035",
+        "text": "🔴 Сыйрышбашево (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Уфа",
+            "icao": "UWUU",
+            "kind": "airport"
+          },
+          {
+            "name": "Бугульма",
+            "icao": "UWKB",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "4f5897e474d791b0",
+        "action": "ADD",
+        "name": "Ленинский",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 170.0,
+        "messageTimestamp": "2026-12-07T08:00:29+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6035",
+        "text": "🔴 Ленинский (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB) / 170 км ",
+        "affectedAirports": [
+          {
+            "name": "Уфа",
+            "icao": "UWUU",
+            "kind": "airport"
+          },
+          {
+            "name": "Бугульма",
+            "icao": "UWKB",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "d2bd8b7608e22758",
+        "action": "ADD",
+        "name": "Абдуллино",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-07T08:00:29+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6035",
+        "text": "🔴 Абдуллино (🛩️ Уфа, UWUU) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Уфа",
+            "icao": "UWUU",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "136e52c22eede3ec",
+        "action": "ADD",
+        "name": "Колпаковка",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-07T08:00:29+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6035",
+        "text": "🔴 Колпаковка (🛩️ Екатеринбург - Кольцoво, USSS) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Кольцoво",
+            "icao": "USSS",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "95ee812deaa7888b",
+        "action": "ADD",
+        "name": "Сатка",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-07T08:00:29+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6035",
+        "text": "🔴 Сатка / 150 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "3fdbb9e1835e7757",
+        "action": "ADD",
+        "name": "Бузат",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-07T08:00:29+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6035",
+        "text": "🔴 Бузат / 100 км",
+        "inKta": false,
+        "snapshot": true
+      }
+    ]
   }
 ]

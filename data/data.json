@@ -1,121 +1,177 @@
 {
-  "updatedAt": "2026-12-07T07:22:28.441051+00:00",
+  "updatedAt": "2026-12-07T08:01:10.410776+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "903a961cf90e87e7",
+      "id": "e25dee26b4ab6a9b",
       "action": "ADD",
-      "name": "Борисоглебск",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-06T17:23:35+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6017",
-      "text": "🔴 а/д Борисоглебск / 50 км",
-      "inKta": false,
-      "lat": 51.3677214,
-      "lon": 42.1756878
-    },
-    {
-      "id": "aedc0be03ff7bbbe",
-      "action": "ADD",
-      "name": "Сердобск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-06T18:37:49+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6019",
-      "text": "🔴 Сердобск / 50 км",
-      "inKta": false,
-      "lat": 52.4559067,
-      "lon": 44.2029162
-    },
-    {
-      "id": "08fd779dcc4ddcb8",
-      "action": "ADD",
-      "name": "Первоцелинный",
+      "name": "Березовка (Пермский край)",
       "icao": null,
       "kind": "city",
       "type": "full",
       "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-06T20:29:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6020",
-      "text": "🔴 Первоцелинный / 150 км",
-      "inKta": false,
-      "lat": 51.625071,
-      "lon": 49.81575
-    },
-    {
-      "id": "6828d10fb123b9f0",
-      "action": "ADD",
-      "name": "Казань",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-06T21:50:40+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6023",
-      "text": "❔🔴 Казань (🛩️ Казань, UWKD)",
+      "messageTimestamp": "2026-12-07T08:00:29+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6035",
+      "text": "🔴 Березовка (Пермский край) (🛩️ Пермь - Большое Савино, USPP) / 150 км",
       "affectedAirports": [
         {
-          "name": "Казань",
-          "icao": "UWKD",
+          "name": "Большое Савино",
+          "icao": "USPP",
           "kind": "airport",
-          "lat": 55.6074098,
-          "lon": 49.2855138
+          "lat": 57.9153712,
+          "lon": 56.0283146
         }
       ],
       "inKta": false,
-      "uncertain": true,
-      "lat": 55.7946485,
-      "lon": 49.1115022
+      "snapshot": true,
+      "lat": 58.9374565,
+      "lon": 54.1167359
     },
     {
-      "id": "08b7ebf739b8f08f",
+      "id": "da18726710286a79",
       "action": "ADD",
-      "name": "Бугульма",
-      "icao": "UWKB",
-      "kind": "airport",
+      "name": "Сыйрышбашево",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-06T23:45:11+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6024",
-      "text": "🔴🛩️ Бугульма, UWKB",
-      "inKta": true,
-      "lat": 54.6375722,
-      "lon": 52.7976418
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-07T08:00:29+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6035",
+      "text": "🔴 Сыйрышбашево (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Уфа",
+          "icao": "UWUU",
+          "kind": "airport",
+          "lat": 54.5543582,
+          "lon": 55.8822099
+        },
+        {
+          "name": "Бугульма",
+          "icao": "UWKB",
+          "kind": "airport",
+          "lat": 54.6375722,
+          "lon": 52.7976418
+        }
+      ],
+      "inKta": false,
+      "snapshot": true,
+      "lat": 55.2102554,
+      "lon": 54.7493542
     },
     {
-      "id": "4ee7708387e22276",
+      "id": "4f5897e474d791b0",
       "action": "ADD",
-      "name": "Уфа",
-      "icao": "UWUU",
-      "kind": "airport",
+      "name": "Ленинский",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-06T23:45:11+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6024",
-      "text": "🔴🛩️ Уфа, UWUU",
-      "inKta": true,
-      "lat": 54.5543582,
-      "lon": 55.8822099
+      "radiusKm": 170.0,
+      "messageTimestamp": "2026-12-07T08:00:29+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6035",
+      "text": "🔴 Ленинский (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB) / 170 км ",
+      "affectedAirports": [
+        {
+          "name": "Уфа",
+          "icao": "UWUU",
+          "kind": "airport",
+          "lat": 54.5543582,
+          "lon": 55.8822099
+        },
+        {
+          "name": "Бугульма",
+          "icao": "UWKB",
+          "kind": "airport",
+          "lat": 54.6375722,
+          "lon": 52.7976418
+        }
+      ],
+      "inKta": false,
+      "snapshot": true,
+      "lat": 56.0736587,
+      "lon": 46.2661214
     },
     {
-      "id": "2835f6721ab2323a",
+      "id": "d2bd8b7608e22758",
       "action": "ADD",
-      "name": "Большое Савино",
-      "icao": "USPP",
-      "kind": "airport",
+      "name": "Абдуллино",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-07T05:58:19+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6030",
-      "text": "🔴🛩️ Пермь - Большое Савино, USPP",
-      "inKta": true,
-      "lat": 57.9153712,
-      "lon": 56.0283146
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-07T08:00:29+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6035",
+      "text": "🔴 Абдуллино (🛩️ Уфа, UWUU) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Уфа",
+          "icao": "UWUU",
+          "kind": "airport",
+          "lat": 54.5543582,
+          "lon": 55.8822099
+        }
+      ],
+      "inKta": false,
+      "snapshot": true,
+      "lat": 53.881107,
+      "lon": 55.660645
+    },
+    {
+      "id": "136e52c22eede3ec",
+      "action": "ADD",
+      "name": "Колпаковка",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-07T08:00:29+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6035",
+      "text": "🔴 Колпаковка (🛩️ Екатеринбург - Кольцoво, USSS) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Кольцoво",
+          "icao": "USSS",
+          "kind": "airport",
+          "lat": 56.7445764,
+          "lon": 60.8027902
+        }
+      ],
+      "inKta": false,
+      "snapshot": true,
+      "lat": 57.4578864,
+      "lon": 58.8130692
+    },
+    {
+      "id": "95ee812deaa7888b",
+      "action": "ADD",
+      "name": "Сатка",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-07T08:00:29+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6035",
+      "text": "🔴 Сатка / 150 км",
+      "inKta": false,
+      "snapshot": true,
+      "lat": 55.0456321,
+      "lon": 58.9745689
+    },
+    {
+      "id": "3fdbb9e1835e7757",
+      "action": "ADD",
+      "name": "Бузат",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-07T08:00:29+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6035",
+      "text": "🔴 Бузат / 100 км",
+      "inKta": false,
+      "snapshot": true,
+      "lat": 53.3050521,
+      "lon": 54.6896917
     }
   ],
   "forecasts": []
