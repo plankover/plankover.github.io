@@ -46373,5 +46373,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6030,
+    "timestamp": "2026-12-07T05:58:19+00:00",
+    "text": "🔴🛩️ Пермь - Большое Савино, USPP",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6030",
+    "events": [
+      {
+        "id": "2835f6721ab2323a",
+        "action": "ADD",
+        "name": "Большое Савино",
+        "icao": "USPP",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-07T05:58:19+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6030",
+        "text": "🔴🛩️ Пермь - Большое Савино, USPP",
+        "inKta": true
+      }
+    ]
   }
 ]
