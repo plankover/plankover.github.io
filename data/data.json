@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:44:23.071603+00:00",
+  "updatedAt": "2026-12-08T13:50:39.359509+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -142,7 +142,7 @@
       "lon": 42.1756878
     },
     {
-      "id": "1905a06c2d29142b",
+      "id": "aa6a75f33cc993e8",
       "action": "ADD",
       "name": "Биринск",
       "icao": null,
@@ -173,7 +173,31 @@
       "lon": 48.6498061
     },
     {
-      "id": "260955e26022e576",
+      "id": "accb83a6d5633197",
+      "action": "ADD",
+      "name": "Самара",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-08T13:30:44+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6070",
+      "text": "🔴 Самара (🛩️ Курумоч, UWWW) / 100 км",
+      "affectedAirports": [
+        {
+          "name": "Курумоч",
+          "icao": "UWWW",
+          "kind": "airport",
+          "lat": 53.5057511,
+          "lon": 50.1569939
+        }
+      ],
+      "inKta": false,
+      "lat": 53.1956255,
+      "lon": 50.1014927
+    },
+    {
+      "id": "e05553b1f174d800",
       "action": "ADD",
       "name": "Чебоксары",
       "icao": "UWKS",
@@ -182,14 +206,13 @@
       "radiusKm": null,
       "messageTimestamp": "2026-12-08T13:43:04+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6071",
-      "text": "❔🔴🛩️ Чебоксары, UWKS ",
+      "text": "🔴🛩️ Чебоксары, UWKS ",
       "inKta": true,
-      "uncertain": true,
       "lat": 56.0880752,
       "lon": 47.3382761
     },
     {
-      "id": "a8b7eaa6b0e1c5f9",
+      "id": "37e7656bab0ca06b",
       "action": "ADD",
       "name": "Казань",
       "icao": "UWKD",
@@ -198,14 +221,13 @@
       "radiusKm": null,
       "messageTimestamp": "2026-12-08T13:43:04+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6071",
-      "text": "❔🔴🛩️ Казань, UWKD",
+      "text": "🔴🛩️ Казань, UWKD",
       "inKta": true,
-      "uncertain": true,
       "lat": 55.6074098,
       "lon": 49.2855138
     },
     {
-      "id": "612b1a95b560b42e",
+      "id": "b83f5c57ab9e701d",
       "action": "ADD",
       "name": "Бегишево",
       "icao": "UWKE",
@@ -214,14 +236,13 @@
       "radiusKm": null,
       "messageTimestamp": "2026-12-08T13:43:04+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6071",
-      "text": "❔🔴🛩️ Нижнекамск - Бегишево, UWKE",
+      "text": "🔴🛩️ Нижнекамск - Бегишево, UWKE",
       "inKta": true,
-      "uncertain": true,
       "lat": 55.5655378,
       "lon": 52.0988028
     },
     {
-      "id": "a8cb3f3490b76ec9",
+      "id": "657c14ad6e1f035e",
       "action": "ADD",
       "name": "Бугульма",
       "icao": "UWKB",
@@ -230,9 +251,8 @@
       "radiusKm": null,
       "messageTimestamp": "2026-12-08T13:43:04+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6071",
-      "text": "❔🔴🛩️ Бугульма, UWKB",
+      "text": "🔴🛩️ Бугульма, UWKB",
       "inKta": true,
-      "uncertain": true,
       "lat": 54.6375722,
       "lon": 52.7976418
     }
