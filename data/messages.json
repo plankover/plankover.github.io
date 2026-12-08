@@ -48841,12 +48841,12 @@
     "chatId": -1003822338715,
     "messageId": 6090,
     "timestamp": "2026-12-08T22:02:20+00:00",
-    "text": "🔴 Биринск (🛩️ Самара - Курумоч, UWWW; 🛩️ Ульяновск - Баратаевка, UWLL) / 150 км\n\n🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км",
+    "text": "🔴 Биринск (🛩️ Самара - Курумоч, UWWW; 🛩️ Ульяновск - Баратаевка, UWLL) / 150 км\n\n🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км\n\n🔴 Пенза (🛩️ Пенза, UWPP) / 50 км\n🔴 Сердобск / 50 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6090",
     "events": [
       {
-        "id": "4a5bf22a07091fc2",
+        "id": "daaf97ca58e6e71f",
         "action": "ADD",
         "name": "Биринск",
         "icao": null,
@@ -48871,7 +48871,7 @@
         "inKta": false
       },
       {
-        "id": "288a0ce98e11120d",
+        "id": "9354157fa46f04a6",
         "action": "ADD",
         "name": "Леляевка",
         "icao": null,
@@ -48893,6 +48893,39 @@
             "kind": "airport"
           }
         ],
+        "inKta": false
+      },
+      {
+        "id": "363f7dbeb892ce45",
+        "action": "ADD",
+        "name": "Пенза",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-08T22:02:20+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6090",
+        "text": "🔴 Пенза (🛩️ Пенза, UWPP) / 50 км",
+        "affectedAirports": [
+          {
+            "name": "Пенза",
+            "icao": "UWPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "afcb53587a5323f7",
+        "action": "ADD",
+        "name": "Сердобск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-08T22:02:20+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6090",
+        "text": "🔴 Сердобск / 50 км",
         "inKta": false
       }
     ]
