@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T09:49:08.249Z",
+  "updatedAt": "2026-12-08T14:19:30.912Z",
   "items": [
     {
       "id": "96a7d5cc-b432-47a2-900e-22da10e19519",
@@ -228,6 +228,23 @@
         "id": "4d3cb2eda28053b2",
         "icao": "USTJ",
         "name": "Ремезов"
+      }
+    },
+    {
+      "id": "2ec026fa-5050-4015-9646-00e5a61eec47",
+      "action": "update",
+      "target": {
+        "id": "4dfae4c49fe227cc",
+        "icao": null,
+        "name": "Александровка (Самарская область)"
+      },
+      "patch": {
+        "name": "Александровка (Самарская область)",
+        "type": "full",
+        "lat": 52.656,
+        "lon": 50.55,
+        "radiusKm": 150,
+        "sector": null
       }
     }
   ]
