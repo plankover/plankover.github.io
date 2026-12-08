@@ -48257,5 +48257,30 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6077"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6078,
+    "timestamp": "2026-12-08T16:09:02+00:00",
+    "text": "⚠️ В ближайшее время возможен ряд ограничений.\nАналогично предыдущим",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6275948470821987795"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6078",
+    "events": [
+      {
+        "id": "115e06e2409da26a",
+        "action": "FORECAST",
+        "label": "Оперативный",
+        "messageTimestamp": "2026-12-08T16:09:02+00:00",
+        "text": "⚠️ В ближайшее время возможен ряд ограничений.\nАналогично предыдущим",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6078"
+      }
+    ]
   }
 ]
