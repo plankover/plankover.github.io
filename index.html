@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101722">
   <title>План «Ковер» — онлайн-карта ограничений воздушного пространства</title>
-  <meta name="description" content="План «Ковер» — интерактивная онлайн-карта временных ограничений воздушного пространства России. Актуальные события, аэропорты, полные и жёлтые ограничения, данные Telegram-канала.">
+  <meta name="description" content="План «Ковер» — интерактивная онлайн-карта временных ограничений воздушного пространства России. Актуальные события, аэропорты, ограничения воздушного пространства, данные Telegram-канала.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="google-site-verification" content="F17n96BPaJ9m-t-Ofgb6vUE9OJkgr5ood2j-Nji8GrI">
   <link rel="canonical" href="https://plankover.github.io/">
@@ -410,7 +410,7 @@
       <section class="map-help" id="map-help" hidden aria-label="Условные обозначения">
         <div class="map-help-head"><span>Как читать карту</span><button id="map-help-close" aria-label="Закрыть">×</button></div>
         <p><strong class="help-red">Красный</strong> - полные ограничения.</p>
-        <p><strong class="help-yellow">Жёлтый</strong> — ограничение с частичным закрытием аэропорта или без уточнения сектора.</p>
+        <p><strong class="help-yellow">Жёлтый</strong> — действует ограничение, не обозначенное как полное закрытие.</p>
         <p><strong style="color:#9299a3">Серый со штриховкой</strong> - предположительная зона; пунктирный контур означает, что не подтверждено само ограничение, отсутствие контура - что не подтверждён радиус.</p>
         <p>Значок самолета показывает аэропорт, упомянутый в ограничении. При близком расположении аэропорты объединяются в группы - приблизьте карту, чтобы увидеть их отдельно.</p>
         <p>Время публикации указано по исходному сообщению, если оно доступно.</p>
@@ -731,7 +731,7 @@
       ? '<span style="color:#c1c6ce">❔ Предположительное ограничение</span>'
       : hasFull
         ? '<span style="color:#ff858d">🔴 Полное ограничение</span>'
-        : '<span style="color:#ffd277">🟡 Частичное ограничение</span>';
+        : '<span style="color:#ffd277">🟡 Частично работает</span>';
 
     let html = `<div class="popup-title">✈ ${airportName}</div>`;
     html += `<div style="padding:7px 9px;border:1px solid #344357;border-radius:8px;background:#101722;margin:7px 0 10px">${statusLabel}</div>`;
@@ -743,7 +743,7 @@
       const restrictionStatus = item.uncertain === true || item.radiusUncertain === true
         ? '<span style="color:#c1c6ce">❔ Предположительное</span>'
         : isPartial(item)
-          ? '<span style="color:#ffd277">🟡 Частичное</span>'
+          ? '<span style="color:#ffd277">🟡 Жёлтый статус</span>'
           : '<span style="color:#ff858d">🔴 Полное</span>';
       const relation = entry.role === "kta"
         ? "Собственное ограничение аэропорта"
