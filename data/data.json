@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:52:22.708176+00:00",
+  "updatedAt": "2026-12-08T03:04:22.670299+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -76,6 +76,21 @@
       "inKta": true,
       "lat": 55.6074098,
       "lon": 49.2855138
+    },
+    {
+      "id": "5087bfc346110fb2",
+      "action": "ADD",
+      "name": "Уфа",
+      "icao": "UWUU",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-08T03:03:23+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6063",
+      "text": "🔴🛩️ Уфа, UWUU",
+      "inKta": true,
+      "lat": 54.5543582,
+      "lon": 55.8822099
     }
   ],
   "forecasts": []
