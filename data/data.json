@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:08:26.280912+00:00",
+  "updatedAt": "2026-12-08T22:20:44.063749+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -275,6 +275,30 @@
       "inKta": false,
       "lat": 52.4559067,
       "lon": 44.2029162
+    },
+    {
+      "id": "cf54fc0f9b00726a",
+      "action": "ADD",
+      "name": "Александровка (Большеглушицкий район, Самарская область)",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-08T22:18:39+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6091",
+      "text": "🔴 Александровка (Большеглушицкий район, Самарская область) (🛩️ Курумоч, UWWW) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Курумоч",
+          "icao": "UWWW",
+          "kind": "airport",
+          "lat": 53.5057511,
+          "lon": 50.1569939
+        }
+      ],
+      "inKta": false,
+      "lat": 52.608246,
+      "lon": 50.6027415
     },
     {
       "name": "Волгоград - Гумрак",

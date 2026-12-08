@@ -48929,5 +48929,35 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6091,
+    "timestamp": "2026-12-08T22:18:39+00:00",
+    "text": "🔴 Александровка (Большеглушицкий район, Самарская область) (🛩️ Курумоч, UWWW) / 150 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6091",
+    "events": [
+      {
+        "id": "cf54fc0f9b00726a",
+        "action": "ADD",
+        "name": "Александровка (Большеглушицкий район, Самарская область)",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-08T22:18:39+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6091",
+        "text": "🔴 Александровка (Большеглушицкий район, Самарская область) (🛩️ Курумоч, UWWW) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Курумоч",
+            "icao": "UWWW",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]
