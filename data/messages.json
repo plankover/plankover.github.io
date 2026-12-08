@@ -47957,61 +47957,59 @@
     "chatId": -1003822338715,
     "messageId": 6071,
     "timestamp": "2026-12-08T13:43:04+00:00",
-    "text": "🔴🛩️ Чебоксары, UWKS \n🔴🛩️ Казань, UWKD\n🔴🛩️ Нижнекамск - Бегишево, UWKE\n🔴🛩️ Бугульма, UWKB\n\nУточняем",
+    "text": "🔴 Новошешминск (🛩️ Казань, UWKD; 🛩️ Нижнекамск - Бегишево, UWKE; 🛩️ Бугульма, UWKB) / 150 км\n🔴 Чебоксары (🛩️ Чебоксары , UWKS) / 50 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6071",
     "events": [
       {
-        "id": "e05553b1f174d800",
+        "id": "81ca56923abdb693",
+        "action": "ADD",
+        "name": "Новошешминск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-08T13:43:04+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6071",
+        "text": "🔴 Новошешминск (🛩️ Казань, UWKD; 🛩️ Нижнекамск - Бегишево, UWKE; 🛩️ Бугульма, UWKB) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Казань",
+            "icao": "UWKD",
+            "kind": "airport"
+          },
+          {
+            "name": "Бегишево",
+            "icao": "UWKE",
+            "kind": "airport"
+          },
+          {
+            "name": "Бугульма",
+            "icao": "UWKB",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "c99b1f2690508f25",
         "action": "ADD",
         "name": "Чебоксары",
-        "icao": "UWKS",
-        "kind": "airport",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 50.0,
         "messageTimestamp": "2026-12-08T13:43:04+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6071",
-        "text": "🔴🛩️ Чебоксары, UWKS ",
-        "inKta": true
-      },
-      {
-        "id": "37e7656bab0ca06b",
-        "action": "ADD",
-        "name": "Казань",
-        "icao": "UWKD",
-        "kind": "airport",
-        "type": "full",
-        "radiusKm": null,
-        "messageTimestamp": "2026-12-08T13:43:04+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6071",
-        "text": "🔴🛩️ Казань, UWKD",
-        "inKta": true
-      },
-      {
-        "id": "b83f5c57ab9e701d",
-        "action": "ADD",
-        "name": "Бегишево",
-        "icao": "UWKE",
-        "kind": "airport",
-        "type": "full",
-        "radiusKm": null,
-        "messageTimestamp": "2026-12-08T13:43:04+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6071",
-        "text": "🔴🛩️ Нижнекамск - Бегишево, UWKE",
-        "inKta": true
-      },
-      {
-        "id": "657c14ad6e1f035e",
-        "action": "ADD",
-        "name": "Бугульма",
-        "icao": "UWKB",
-        "kind": "airport",
-        "type": "full",
-        "radiusKm": null,
-        "messageTimestamp": "2026-12-08T13:43:04+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6071",
-        "text": "🔴🛩️ Бугульма, UWKB",
-        "inKta": true
+        "text": "🔴 Чебоксары (🛩️ Чебоксары , UWKS) / 50 км",
+        "affectedAirports": [
+          {
+            "name": "Чебоксары",
+            "icao": "UWKS",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       }
     ]
   }
