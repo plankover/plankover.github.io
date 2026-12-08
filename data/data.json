@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:42:40.281453+00:00",
+  "updatedAt": "2026-12-08T22:02:29.253829+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -174,6 +174,68 @@
       "snapshot": true,
       "lat": 51.625071,
       "lon": 49.81575
+    },
+    {
+      "id": "4a5bf22a07091fc2",
+      "action": "ADD",
+      "name": "Биринск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-08T22:02:20+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6090",
+      "text": "🔴 Биринск (🛩️ Самара - Курумоч, UWWW; 🛩️ Ульяновск - Баратаевка, UWLL) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Курумоч",
+          "icao": "UWWW",
+          "kind": "airport",
+          "lat": 53.5057511,
+          "lon": 50.1569939
+        },
+        {
+          "name": "Баратаевка",
+          "icao": "UWLL",
+          "kind": "airport",
+          "lat": 54.2690213,
+          "lon": 48.2248287
+        }
+      ],
+      "inKta": false,
+      "lat": 53.5798818,
+      "lon": 48.6498061
+    },
+    {
+      "id": "288a0ce98e11120d",
+      "action": "ADD",
+      "name": "Леляевка",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-08T22:02:20+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6090",
+      "text": "🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        },
+        {
+          "name": "Пенза",
+          "icao": "UWPP",
+          "kind": "airport",
+          "lat": 53.110734,
+          "lon": 45.023455
+        }
+      ],
+      "inKta": false,
+      "lat": 52.392879,
+      "lon": 45.885208
     },
     {
       "name": "Волгоград - Гумрак",
