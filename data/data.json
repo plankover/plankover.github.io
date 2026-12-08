@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:10:37.516238+00:00",
+  "updatedAt": "2026-12-08T00:46:24.163364+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -91,6 +91,21 @@
       "inKta": true,
       "lat": 56.0880752,
       "lon": 47.3382761
+    },
+    {
+      "id": "a8be273847d83972",
+      "action": "ADD",
+      "name": "Бугульма",
+      "icao": "UWKB",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-08T00:44:52+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6057",
+      "text": "🔴🛩️ Бугульма, UWKB",
+      "inKta": true,
+      "lat": 54.6375722,
+      "lon": 52.7976418
     }
   ],
   "forecasts": []

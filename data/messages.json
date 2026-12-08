@@ -47485,5 +47485,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6057,
+    "timestamp": "2026-12-08T00:44:52+00:00",
+    "text": "🔴🛩️ Бугульма, UWKB",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6057",
+    "events": [
+      {
+        "id": "a8be273847d83972",
+        "action": "ADD",
+        "name": "Бугульма",
+        "icao": "UWKB",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-08T00:44:52+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6057",
+        "text": "🔴🛩️ Бугульма, UWKB",
+        "inKta": true
+      }
+    ]
   }
 ]
