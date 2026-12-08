@@ -1444,6 +1444,17 @@
         ctx.restore();
       }
 
+      function drawClippedArea(points, style) {
+        const clipped = clipPointsToRussia(points);
+        if (!clipped.available) {
+          drawArea(points, style);
+          return;
+        }
+        for (const ring of getClippedOuterRings(clipped.feature)) {
+          drawArea(ring.map(point => [point[1], point[0]]), style);
+        }
+      }
+
       function drawRestriction(item) {
         const polygonPoints = getPolygonPoints(item);
         const coords = getCoords(item);
@@ -1457,7 +1468,7 @@
         const radius = getRadius(item);
 
         if (polygonPoints) {
-          drawArea(polygonPoints, {
+          drawClippedArea(polygonPoints, {
             color,
             fillOpacity: uncertain ? 0.28 : 0.16,
             strokeOpacity: 0.9,
@@ -1469,7 +1480,7 @@
           const points = sectorPoints(
             coords[0], coords[1], sector.radius, sector.start, sector.end
           );
-          drawArea(points, {
+          drawClippedArea(points, {
             color,
             fillOpacity: uncertain ? 0.28 : 0.2,
             strokeOpacity: uncertainRadius ? 0 : 0.9,
@@ -1493,10 +1504,11 @@
             hatched: uncertainRadius
           });
         } else {
+          if (!isPointInsideRussia(coords)) return;
           drawPoint(coords, uncertain);
         }
 
-        if (uncertainRadius) drawCenterDot(coords);
+        if (uncertainRadius && isPointInsideRussia(coords)) drawCenterDot(coords);
       }
 
       function roundedRect(x, y, width, height, radius) {
