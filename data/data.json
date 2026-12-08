@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:16:21.579210+00:00",
+  "updatedAt": "2026-12-08T14:19:44.230760+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -292,7 +292,7 @@
       "icao": null,
       "kind": "city",
       "type": "full",
-      "radiusKm": 150.0,
+      "radiusKm": 150,
       "messageTimestamp": "2026-12-08T14:03:28+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6073",
       "text": "🔴 Александровка (Самарская область) (🛩️ Самара - Курумоч, UWWW) / 150 км ",
@@ -306,8 +306,9 @@
         }
       ],
       "inKta": false,
-      "lat": 53.1673553,
-      "lon": 49.1209026
+      "lat": 52.656,
+      "lon": 50.55,
+      "sector": null
     },
     {
       "id": "5faefc0857f9651c",
