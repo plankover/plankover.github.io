@@ -48401,22 +48401,29 @@
     "chatId": -1003822338715,
     "messageId": 6082,
     "timestamp": "2026-12-08T18:29:28+00:00",
-    "text": "🔴🛩️ Геленджик, URKG",
+    "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6082",
     "events": [
       {
-        "id": "733c77663d98a51a",
+        "id": "cf5e84f4a9083018",
         "action": "ADD",
-        "name": "Геленджик",
-        "icao": "URKG",
-        "kind": "airport",
+        "name": "Новороссийск",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 30.0,
         "messageTimestamp": "2026-12-08T18:29:28+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6082",
-        "text": "🔴🛩️ Геленджик, URKG",
-        "inKta": true
+        "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
+        "affectedAirports": [
+          {
+            "name": "Геленджик",
+            "icao": "URKG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       }
     ]
   }
