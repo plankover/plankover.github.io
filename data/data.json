@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:32:27.472454+00:00",
+  "updatedAt": "2026-12-08T14:38:22.534205+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -341,16 +341,16 @@
       "lon": 49.3399536
     },
     {
-      "id": "141feddd6eabc54b",
+      "id": "7192474ca0204c64",
       "action": "ADD",
       "name": "Уфа",
       "icao": null,
       "kind": "city",
       "type": "full",
-      "radiusKm": 50.0,
+      "radiusKm": 100.0,
       "messageTimestamp": "2026-12-08T14:20:42+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6076",
-      "text": "🔴 Уфа (🛩️ Уфа, UWUU) / 50 км",
+      "text": "🔴 Уфа (🛩️ Уфа, UWUU) / 100 км",
       "affectedAirports": [
         {
           "name": "Уфа",
@@ -365,7 +365,7 @@
       "lon": 55.947499
     },
     {
-      "id": "da732d11d436378a",
+      "id": "d91439de5cf245b9",
       "action": "ADD",
       "name": "Стерлитамак",
       "icao": null,
