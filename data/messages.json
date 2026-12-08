@@ -47659,5 +47659,41 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6064,
+    "timestamp": "2026-12-08T03:05:57+00:00",
+    "text": "🟢🛩️ Казань, UWKD\n🟢🛩️ Самара - Курумоч, UWWW",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6064",
+    "events": [
+      {
+        "id": "a483cab41829283f",
+        "action": "REMOVE",
+        "name": "Казань",
+        "icao": "UWKD",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-08T03:05:57+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6064",
+        "text": "🟢🛩️ Казань, UWKD",
+        "inKta": true
+      },
+      {
+        "id": "0530a12a3082d39a",
+        "action": "REMOVE",
+        "name": "Курумоч",
+        "icao": "UWWW",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-08T03:05:57+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6064",
+        "text": "🟢🛩️ Самара - Курумоч, UWWW",
+        "inKta": true
+      }
+    ]
   }
 ]

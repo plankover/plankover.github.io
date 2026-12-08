@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T03:04:22.670299+00:00",
+  "updatedAt": "2026-12-08T03:06:31.065052+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -16,21 +16,6 @@
       "inKta": false,
       "lat": 53.708878,
       "lon": 40.062984
-    },
-    {
-      "id": "67fe370f2c6eae26",
-      "action": "ADD",
-      "name": "Курумоч",
-      "icao": "UWWW",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-08T00:10:06+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6056",
-      "text": "🔴🛩️ Самара - Курумоч, UWWW",
-      "inKta": true,
-      "lat": 53.5057511,
-      "lon": 50.1569939
     },
     {
       "id": "a8be273847d83972",
@@ -61,21 +46,6 @@
       "inKta": true,
       "lat": 55.5655378,
       "lon": 52.0988028
-    },
-    {
-      "id": "ce93b5d014b9e9cf",
-      "action": "ADD",
-      "name": "Казань",
-      "icao": "UWKD",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-08T01:30:03+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6060",
-      "text": "🔴🛩️ Казань, UWKD",
-      "inKta": true,
-      "lat": 55.6074098,
-      "lon": 49.2855138
     },
     {
       "id": "5087bfc346110fb2",
