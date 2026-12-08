@@ -354,28 +354,12 @@
       <div class="sidebar-head">
         <div class="section-title">
           <span>Ограничения</span>
-          <span class="count" id="total-count">0 событий</span>
-        </div>
-        <div class="stats">
-          <div class="stat">
-            <div class="stat-num red" id="full-count">0</div>
-            <div class="stat-label">Полные</div>
-          </div>
-          <div class="stat">
-            <div class="stat-num yellow" id="partial-count">0</div>
-            <div class="stat-label">Прочие</div>
-          </div>
+          <span class="count red" id="total-count">сейчас — 0</span>
         </div>
       </div>
 
       <div class="search-wrap">
         <input class="search" id="search" type="search" placeholder="⌕  Поиск города или аэропорта…" autocomplete="off">
-      </div>
-
-      <div class="filters">
-        <button class="filter active" data-filter="all">Все</button>
-        <button class="filter" data-filter="full">🔴 Полные</button>
-        <button class="filter" data-filter="partial">Прочие</button>
       </div>
 
       <div id="forecast-panel" hidden style="padding:10px 12px;border-bottom:1px solid #263448;background:#172231">
@@ -476,7 +460,6 @@
   }).addTo(map);
   let allItems = [];
   let allForecasts = [];
-  let activeFilter = "all";
   let selectedId = null;
   let hasAutoFitRestrictions = false;
 
@@ -941,9 +924,6 @@
   function filteredItems() {
     const query = $("search").value.trim().toLocaleLowerCase("ru");
     return allItems.filter(item => {
-      const partial = isPartial(item);
-      if (activeFilter === "full" && partial) return false;
-      if (activeFilter === "partial" && !partial) return false;
       const haystack = [getName(item), item.icao, item.city, item.region]
         .filter(Boolean).join(" ").toLocaleLowerCase("ru");
       return !query || haystack.includes(query);
@@ -1035,11 +1015,7 @@
     const airplaneGroups = new Map();
     allItems.forEach(item => drawItem(item, airplaneGroups));
     airplaneGroups.forEach(drawAirplaneMarker);
-    const full = allItems.filter(item => !isPartial(item)).length;
-    const partial = allItems.filter(isPartial).length;
-    $("full-count").textContent = full;
-    $("partial-count").textContent = partial;
-    $("total-count").textContent = `${allItems.length} ${plural(allItems.length, "событие", "события", "событий")}`;
+    $("total-count").textContent = `сейчас — ${allItems.length}`;
     renderList();
     renderForecasts();
   }
@@ -1667,13 +1643,6 @@
   map.on("click", () => { $("map-help").hidden = true; });
 
   $("search").addEventListener("input", renderList);
-  document.querySelectorAll(".filter").forEach(button => {
-    button.addEventListener("click", () => {
-      activeFilter = button.dataset.filter;
-      document.querySelectorAll(".filter").forEach(b => b.classList.toggle("active", b === button));
-      renderList();
-    });
-  });
   $("refresh-btn").addEventListener("click", loadData);
   $("export-btn").addEventListener("click", async () => {
     const options = await chooseScreenshotOptions();
