@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:02:23.694767+00:00",
+  "updatedAt": "2026-12-08T14:04:22.706392+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -272,6 +272,69 @@
       "inKta": true,
       "lat": 51.7957696,
       "lon": 55.455575
+    },
+    {
+      "id": "27fd73d2503bfd4f",
+      "action": "ADD",
+      "name": "Ульяновск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-08T14:03:28+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6073",
+      "text": "🔴 Ульяновск (🛩️ Баратаевка, UWLL) / 100 км",
+      "affectedAirports": [
+        {
+          "name": "Баратаевка",
+          "icao": "UWLL",
+          "kind": "airport",
+          "lat": 54.2690213,
+          "lon": 48.2248287
+        }
+      ],
+      "inKta": false,
+      "lat": 54.3150278,
+      "lon": 48.403373
+    },
+    {
+      "id": "82e4914113a2f181",
+      "action": "ADD",
+      "name": "Пенза",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-08T14:03:28+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6073",
+      "text": "🔴 Пенза (🛩️ Пенза, UWPP) / 50 км",
+      "affectedAirports": [
+        {
+          "name": "Пенза",
+          "icao": "UWPP",
+          "kind": "airport",
+          "lat": 53.110734,
+          "lon": 45.023455
+        }
+      ],
+      "inKta": false,
+      "lat": 53.1953477,
+      "lon": 45.0190437
+    },
+    {
+      "id": "97f4dc8e6fdf3fda",
+      "action": "ADD",
+      "name": "Сердобск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-08T14:03:28+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6073",
+      "text": "🔴 Сердобск / 50 км",
+      "inKta": false,
+      "lat": 52.4559067,
+      "lon": 44.2029162
     }
   ],
   "forecasts": [
