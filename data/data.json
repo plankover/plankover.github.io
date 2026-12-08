@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:38:46.202878+00:00",
+  "updatedAt": "2026-12-08T21:42:40.281453+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -185,6 +185,7 @@
       "radiusKm": 50,
       "id": "8fab7698-55b4-4506-9cf3-1d2085411200",
       "sourceUrl": null,
+      "inKta": true,
       "lat": 48.7833547,
       "lon": 44.3472901
     }
