@@ -417,12 +417,15 @@
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@turf/turf@7.2.0/turf.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script>
 (() => {
   "use strict";
 
   const DATA_URL = "./data/data.json";
+  let russiaBoundary = null;
+  let russiaBoundaryPromise = null;
   const HOUR = 60 * 60 * 1000;
   const STALE_AFTER = 3 * HOUR;
   const ARCHIVE_AFTER = 24 * HOUR;
@@ -554,6 +557,62 @@
     });
     if (points.some(point => !point) || points.length < 4) return null;
     return points;
+  }
+
+  async function loadRussiaBoundary() {
+    if (!russiaBoundaryPromise) {
+      russiaBoundaryPromise = (async () => {
+        if (!window.turf) return;
+        try {
+          const response = await fetch("./data/russia-boundary.geojson", { cache: "force-cache" });
+          if (!response.ok) throw new Error("HTTP " + response.status);
+          const data = await response.json();
+          russiaBoundary = data.features?.[0] || null;
+          if (!russiaBoundary) throw new Error("Russia polygon is missing");
+        } catch (error) {
+          console.warn("Граница России не загружена; отображение зон осталось без обрезки.", error);
+        }
+      })();
+    }
+    await russiaBoundaryPromise;
+  }
+
+  // Returns an intersected GeoJSON feature. If clipping tools/data are unavailable,
+  // the caller keeps the original geometry so the map never disappears.
+  function clipPointsToRussia(points) {
+    if (!window.turf || !russiaBoundary || !Array.isArray(points) || points.length < 3) {
+      return { available: false, feature: null };
+    }
+    try {
+      const ring = points.map(point => [Number(point[1]), Number(point[0])]);
+      if (ring.length && (ring[0][0] !== ring[ring.length - 1][0] || ring[0][1] !== ring[ring.length - 1][1])) {
+        ring.push([...ring[0]]);
+      }
+      const polygon = turf.polygon([ring]);
+      const feature = turf.intersect(turf.featureCollection([polygon, russiaBoundary]));
+      return { available: true, feature };
+    } catch (error) {
+      console.warn("Не удалось обрезать геометрию ограничения:", error);
+      return { available: false, feature: null };
+    }
+  }
+
+  function isPointInsideRussia(coords) {
+    if (!window.turf || !russiaBoundary || !coords) return true;
+    try {
+      return turf.booleanPointInPolygon([coords[1], coords[0]], russiaBoundary);
+    } catch (_) {
+      return true;
+    }
+  }
+
+  function getClippedOuterRings(feature) {
+    if (!feature?.geometry) return [];
+    const geometry = feature.geometry;
+    const polygons = geometry.type === "Polygon"
+      ? [geometry.coordinates]
+      : geometry.type === "MultiPolygon" ? geometry.coordinates : [];
+    return polygons.map(polygon => polygon[0] || []).filter(ring => ring.length >= 4);
   }
 
   function getCoords(item) {
@@ -891,29 +950,35 @@
     }
 
     let shape;
-    if (polygonPoints) {
-      shape = L.polygon(polygonPoints, {
-        color, weight: 2,
-        dashArray: uncertainRestriction ? "7 6" : null,
-        opacity: .9, fillColor: fill,
-        fillOpacity: uncertainRestriction ? .28 : .16
-      });
-    } else if (sector) {
-      shape = L.polygon(sectorPoints(coords[0], coords[1], sector.radius, sector.start, sector.end), {
-        color, weight: uncertainRadius ? 0 : 2,
-        dashArray: uncertainRestriction ? "7 6" : null,
-        opacity: uncertainRadius ? 0 : .9, fillColor: fill, fillOpacity: uncertainRestriction ? .28 : .2
-      });
-    } else if (radius) {
-      shape = L.circle(coords, {
-        radius: radius * 1000, color, weight: uncertainRadius ? 0 : 2,
-        dashArray: uncertainRestriction ? "7 6" : null,
-        opacity: uncertainRadius ? 0 : .9,
-        fillColor: fill, fillOpacity: uncertainRestriction ? .28 : .12
-      });
+    const restrictionPoints = polygonPoints ||
+      (sector ? sectorPoints(coords[0], coords[1], sector.radius, sector.start, sector.end) :
+        radius ? sectorPoints(coords[0], coords[1], radius, 0, 360).slice(1, -1) : null);
+    if (restrictionPoints) {
+      const clipped = clipPointsToRussia(restrictionPoints);
+      if (clipped.available) {
+        if (!clipped.feature) return;
+        shape = L.geoJSON(clipped.feature, {
+          style: {
+            color, weight: uncertainRadius && !polygonPoints ? 0 : 2,
+            dashArray: uncertainRestriction ? "7 6" : null,
+            opacity: uncertainRadius && !polygonPoints ? 0 : .9,
+            fillColor: fill,
+            fillOpacity: uncertainRestriction ? .28 : (sector ? .2 : radius && !polygonPoints ? .12 : .16)
+          }
+        });
+      } else {
+        shape = L.polygon(restrictionPoints, {
+          color, weight: uncertainRadius && !polygonPoints ? 0 : 2,
+          dashArray: uncertainRestriction ? "7 6" : null,
+          opacity: uncertainRadius && !polygonPoints ? 0 : .9,
+          fillColor: fill,
+          fillOpacity: uncertainRestriction ? .28 : (sector ? .2 : radius && !polygonPoints ? .12 : .16)
+        });
+      }
     } else {
-      // Uncertain airport restrictions are represented by the airport icon;
-      // do not draw an extra grey dot underneath it.
+      // Point-only restrictions outside Russia are not drawn; airport markers
+      // remain independent and are still rendered from the airport groups.
+      if (!isPointInsideRussia(coords)) return;
       shape = L.circleMarker(coords, {
         radius: uncertainRestriction ? 1 : 12,
         color: uncertainRestriction ? "#9299a3" : "#233449",
@@ -1571,6 +1636,7 @@
     }
   }
   async function loadData() {
+    await loadRussiaBoundary();
     $("refresh-btn").textContent = "↻ Загружаем…";
     $("refresh-btn").disabled = true;
     try {
