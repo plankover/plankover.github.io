@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T21:37:43.413Z",
+  "updatedAt": "2026-12-08T21:38:35.342Z",
   "items": [
     {
       "id": "96a7d5cc-b432-47a2-900e-22da10e19519",
@@ -254,6 +254,19 @@
         "id": "36d5f0b7d7c415f4",
         "icao": "URWW",
         "name": "Гумрак"
+      }
+    },
+    {
+      "id": "8fab7698-55b4-4506-9cf3-1d2085411200",
+      "action": "add",
+      "event": {
+        "name": "Волгоград - Гумрак",
+        "type": "full",
+        "kind": "airport",
+        "icao": "URWW",
+        "source": "admin",
+        "messageTimestamp": "2026-12-08T21:38:34.701Z",
+        "radiusKm": 50
       }
     }
   ]
