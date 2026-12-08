@@ -47723,35 +47723,16 @@
     "chatId": -1003822338715,
     "messageId": 6066,
     "timestamp": "2026-12-08T04:05:02+00:00",
-    "text": "🟢🛩️ Бугульма, UWKB\n🟢🛩️ Уфа, UWUU",
+    "text": "🟢🛩️ Бугульма, UWKB\n🟢🛩️ Уфа, UWUU\n\n✅ Ранее объявленные",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6066",
     "events": [
       {
-        "id": "afe919610198711d",
-        "action": "REMOVE",
-        "name": "Бугульма",
-        "icao": "UWKB",
-        "kind": "airport",
-        "type": null,
-        "radiusKm": null,
+        "id": "3637d1f4603fcd69",
+        "action": "CLEAR",
         "messageTimestamp": "2026-12-08T04:05:02+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6066",
-        "text": "🟢🛩️ Бугульма, UWKB",
-        "inKta": true
-      },
-      {
-        "id": "6ea45668a3ba56c4",
-        "action": "REMOVE",
-        "name": "Уфа",
-        "icao": "UWUU",
-        "kind": "airport",
-        "type": null,
-        "radiusKm": null,
-        "messageTimestamp": "2026-12-08T04:05:02+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6066",
-        "text": "🟢🛩️ Уфа, UWUU",
-        "inKta": true
+        "text": "🟢🛩️ Бугульма, UWKB\n🟢🛩️ Уфа, UWUU\n\n✅ Ранее объявленные",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6066"
       }
     ]
   }

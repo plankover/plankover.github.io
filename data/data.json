@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-08T04:06:22.401833+00:00",
+  "updatedAt": "2026-12-08T08:54:23.167181+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [
-    {
-      "id": "2f65e4ed41a25720",
-      "action": "ADD",
-      "name": "Ряжск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-07T21:43:50+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6053",
-      "text": "🔴 Ряжск / 50 км",
-      "inKta": false,
-      "lat": 53.708878,
-      "lon": 40.062984
-    }
-  ],
+  "restrictions": [],
   "forecasts": []
 }
