@@ -48202,21 +48202,21 @@
     "chatId": -1003822338715,
     "messageId": 6076,
     "timestamp": "2026-12-08T14:20:42+00:00",
-    "text": "🔴 Уфа (🛩️ Уфа, UWUU)",
+    "text": "🔴 Уфа (🛩️ Уфа, UWUU) / 50 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6076",
     "events": [
       {
-        "id": "47ed69843e001b3e",
+        "id": "c86c5b1f6030f4d7",
         "action": "ADD",
         "name": "Уфа",
         "icao": null,
         "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 50.0,
         "messageTimestamp": "2026-12-08T14:20:42+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6076",
-        "text": "🔴 Уфа (🛩️ Уфа, UWUU)",
+        "text": "🔴 Уфа (🛩️ Уфа, UWUU) / 50 км",
         "affectedAirports": [
           {
             "name": "Уфа",
