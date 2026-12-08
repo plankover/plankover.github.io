@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:12:25.164788+00:00",
+  "updatedAt": "2026-12-08T14:14:25.966457+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -214,22 +214,31 @@
       "lon": 47.2480999
     },
     {
-      "id": "890a1d5a51a835d4",
+      "id": "f695589505866e8a",
       "action": "ADD",
       "name": "Оренбург",
-      "icao": "UWOO",
-      "kind": "airport",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 150.0,
       "messageTimestamp": "2026-12-08T14:02:14+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6072",
-      "text": "🔴🛩️ Оренбург, UWOO",
-      "inKta": true,
-      "lat": 51.7957696,
-      "lon": 55.455575
+      "text": "🔴 Оренбург (🛩️ Оренбург, UWOO) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Оренбург",
+          "icao": "UWOO",
+          "kind": "airport",
+          "lat": 51.7957696,
+          "lon": 55.455575
+        }
+      ],
+      "inKta": false,
+      "lat": 51.7671248,
+      "lon": 55.0978517
     },
     {
-      "id": "27fd73d2503bfd4f",
+      "id": "402562cde60bf1be",
       "action": "ADD",
       "name": "Ульяновск",
       "icao": null,
@@ -253,7 +262,7 @@
       "lon": 48.403373
     },
     {
-      "id": "82e4914113a2f181",
+      "id": "4a52a137ff03fbe5",
       "action": "ADD",
       "name": "Пенза",
       "icao": null,
@@ -277,7 +286,31 @@
       "lon": 45.0190437
     },
     {
-      "id": "97f4dc8e6fdf3fda",
+      "id": "4dfae4c49fe227cc",
+      "action": "ADD",
+      "name": "Александровка (Самарская область)",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-08T14:03:28+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6073",
+      "text": "🔴 Александровка (Самарская область) (🛩️ Самара - Курумоч, UWWW) / 150 км ",
+      "affectedAirports": [
+        {
+          "name": "Курумоч",
+          "icao": "UWWW",
+          "kind": "airport",
+          "lat": 53.5057511,
+          "lon": 50.1569939
+        }
+      ],
+      "inKta": false,
+      "lat": 53.1673553,
+      "lon": 49.1209026
+    },
+    {
+      "id": "5faefc0857f9651c",
       "action": "ADD",
       "name": "Сердобск",
       "icao": null,

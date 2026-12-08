@@ -48017,22 +48017,29 @@
     "chatId": -1003822338715,
     "messageId": 6072,
     "timestamp": "2026-12-08T14:02:14+00:00",
-    "text": "🔴🛩️ Оренбург, UWOO",
+    "text": "🔴 Оренбург (🛩️ Оренбург, UWOO) / 150 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6072",
     "events": [
       {
-        "id": "890a1d5a51a835d4",
+        "id": "f695589505866e8a",
         "action": "ADD",
         "name": "Оренбург",
-        "icao": "UWOO",
-        "kind": "airport",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 150.0,
         "messageTimestamp": "2026-12-08T14:02:14+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6072",
-        "text": "🔴🛩️ Оренбург, UWOO",
-        "inKta": true
+        "text": "🔴 Оренбург (🛩️ Оренбург, UWOO) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Оренбург",
+            "icao": "UWOO",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       }
     ]
   },
@@ -48040,12 +48047,12 @@
     "chatId": -1003822338715,
     "messageId": 6073,
     "timestamp": "2026-12-08T14:03:28+00:00",
-    "text": "🔴 Ульяновск (🛩️ Баратаевка, UWLL) / 100 км\n🔴 Пенза (🛩️ Пенза, UWPP) / 50 км\n🔴 Сердобск / 50 км",
+    "text": "🔴 Ульяновск (🛩️ Баратаевка, UWLL) / 100 км\n🔴 Пенза (🛩️ Пенза, UWPP) / 50 км\n🔴 Александровка (Самарская область) (🛩️ Самара - Курумоч, UWWW) / 150 км \n\n🔴 Сердобск / 50 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6073",
     "events": [
       {
-        "id": "27fd73d2503bfd4f",
+        "id": "402562cde60bf1be",
         "action": "ADD",
         "name": "Ульяновск",
         "icao": null,
@@ -48065,7 +48072,7 @@
         "inKta": false
       },
       {
-        "id": "82e4914113a2f181",
+        "id": "4a52a137ff03fbe5",
         "action": "ADD",
         "name": "Пенза",
         "icao": null,
@@ -48085,7 +48092,27 @@
         "inKta": false
       },
       {
-        "id": "97f4dc8e6fdf3fda",
+        "id": "4dfae4c49fe227cc",
+        "action": "ADD",
+        "name": "Александровка (Самарская область)",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-08T14:03:28+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6073",
+        "text": "🔴 Александровка (Самарская область) (🛩️ Самара - Курумоч, UWWW) / 150 км ",
+        "affectedAirports": [
+          {
+            "name": "Курумоч",
+            "icao": "UWWW",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "5faefc0857f9651c",
         "action": "ADD",
         "name": "Сердобск",
         "icao": null,
