@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101722">
   <title>План «Ковер» — онлайн-карта ограничений воздушного пространства</title>
-  <meta name="description" content="План «Ковер» — интерактивная онлайн-карта временных ограничений воздушного пространства России. Актуальные события, аэропорты, полные и частичные ограничения, данные Telegram-канала.">
+  <meta name="description" content="План «Ковер» — интерактивная онлайн-карта временных ограничений воздушного пространства России. Актуальные события, аэропорты, полные и жёлтые ограничения, данные Telegram-канала.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="google-site-verification" content="F17n96BPaJ9m-t-Ofgb6vUE9OJkgr5ood2j-Nji8GrI">
   <link rel="canonical" href="https://plankover.github.io/">
@@ -363,7 +363,7 @@
           </div>
           <div class="stat">
             <div class="stat-num yellow" id="partial-count">0</div>
-            <div class="stat-label">Частичные</div>
+            <div class="stat-label">Жёлтые</div>
           </div>
         </div>
       </div>
@@ -375,7 +375,7 @@
       <div class="filters">
         <button class="filter active" data-filter="all">Все</button>
         <button class="filter" data-filter="full">🔴 Полные</button>
-        <button class="filter" data-filter="partial">🟡 Частичные</button>
+        <button class="filter" data-filter="partial">🟡 Жёлтые</button>
       </div>
 
       <div id="forecast-panel" hidden style="padding:10px 12px;border-bottom:1px solid #263448;background:#172231">
@@ -410,7 +410,7 @@
       <section class="map-help" id="map-help" hidden aria-label="Условные обозначения">
         <div class="map-help-head"><span>Как читать карту</span><button id="map-help-close" aria-label="Закрыть">×</button></div>
         <p><strong class="help-red">Красный</strong> - полные ограничения.</p>
-        <p><strong class="help-yellow">Желтый</strong> - частичные ограничения.</p>
+        <p><strong class="help-yellow">Жёлтый</strong> — ограничение с частичным закрытием аэропорта или без уточнения сектора.</p>
         <p><strong style="color:#9299a3">Серый со штриховкой</strong> - предположительная зона; пунктирный контур означает, что не подтверждено само ограничение, отсутствие контура - что не подтверждён радиус.</p>
         <p>Значок самолета показывает аэропорт, упомянутый в ограничении. При близком расположении аэропорты объединяются в группы - приблизьте карту, чтобы увидеть их отдельно.</p>
         <p>Время публикации указано по исходному сообщению, если оно доступно.</p>
@@ -622,7 +622,7 @@
     const polygon = getPolygonPoints(item);
     const radiusText = radius ? `${esc(radius)} км` : "Радиус не указан";
     let html = `<div class="popup-title">${esc(getName(item))}</div>`;
-    html += `<div>${item.uncertain || item.radiusUncertain ? "❔ Предположительное ограничение" : (isPartial(item) ? "🟡 Частичные ограничения" : "🔴 Полные ограничения")}</div>`;
+    html += `<div>${item.uncertain || item.radiusUncertain ? "❔ Предположительное ограничение" : (isPartial(item) ? "🟡 Жёлтый статус" : "🔴 Полный статус")}</div>`;
     html += polygon
       ? `<div class="popup-muted">Границы КОВР заданы координатами (${polygon.length - 1} вершин)</div>`
       : `<div class="popup-muted">Радиус: ${radiusText}</div>`;
@@ -1015,7 +1015,7 @@
           </div>
         </div>
         <div class="item-bottom">
-          <span class="tag ${item.uncertain ? "stale" : (partial ? "partial" : "")}">${item.uncertain ? "ПРЕДПОЛОЖИТЕЛЬНОЕ" : (partial ? "ЧАСТИЧНЫЕ" : "ПОЛНЫЕ")}</span>
+          <span class="tag ${item.uncertain ? "stale" : (partial ? "partial" : "")}">${item.uncertain ? "ПРЕДПОЛОЖИТЕЛЬНОЕ" : (partial ? "ЖЁЛТЫЕ" : "ПОЛНЫЕ")}</span>
           <span class="age">${status.age === null ? "Время неизвестно" : esc(ageLabel(status.age))}</span>
         </div>
         <div class="item-meta" style="margin-top:9px">
