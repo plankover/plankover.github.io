@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:26:23.615147+00:00",
+  "updatedAt": "2026-12-08T23:52:23.963327+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -274,6 +274,21 @@
       "inKta": false,
       "lat": 52.608246,
       "lon": 50.6027415
+    },
+    {
+      "id": "24912c1f91ee64e8",
+      "action": "ADD",
+      "name": "Оренбург",
+      "icao": "UWOO",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-08T23:51:41+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6093",
+      "text": "🔴🛩️ Оренбург, UWOO",
+      "inKta": true,
+      "lat": 51.7957696,
+      "lon": 55.455575
     },
     {
       "name": "Волгоград - Гумрак",
