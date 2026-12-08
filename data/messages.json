@@ -48365,21 +48365,57 @@
     "chatId": -1003822338715,
     "messageId": 6081,
     "timestamp": "2026-12-08T18:00:58+00:00",
-    "text": "🔴🛩️ Краснодар - Пашковский, URKK",
+    "text": "🔴🛩️ Краснодар - Пашковский, URKK / 20 км\n🔴 Афипский / 20 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6081",
     "events": [
       {
-        "id": "a7abef3036321506",
+        "id": "01f5aa407956821b",
         "action": "ADD",
         "name": "Пашковский",
         "icao": "URKK",
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 20.0,
         "messageTimestamp": "2026-12-08T18:00:58+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6081",
-        "text": "🔴🛩️ Краснодар - Пашковский, URKK",
+        "text": "🔴🛩️ Краснодар - Пашковский, URKK / 20 км",
+        "inKta": true
+      },
+      {
+        "id": "80b85c51930cf87a",
+        "action": "ADD",
+        "name": "Афипский",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 20.0,
+        "messageTimestamp": "2026-12-08T18:00:58+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6081",
+        "text": "🔴 Афипский / 20 км",
+        "inKta": false
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6082,
+    "timestamp": "2026-12-08T18:29:28+00:00",
+    "text": "🔴🛩️ Геленджик, URKG",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6082",
+    "events": [
+      {
+        "id": "733c77663d98a51a",
+        "action": "ADD",
+        "name": "Геленджик",
+        "icao": "URKG",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-08T18:29:28+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6082",
+        "text": "🔴🛩️ Геленджик, URKG",
         "inKta": true
       }
     ]
