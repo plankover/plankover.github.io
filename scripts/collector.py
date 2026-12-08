@@ -288,6 +288,10 @@ def apply_admin_overrides(public, cache):
             event["id"] = str(item.get("id") or event.get("id") or hashlib.sha256(canonical(event).encode()).hexdigest()[:16])
             event["source"] = "admin"
             event["sourceUrl"] = None
+            # Directly added airports must use the same airplane-marker path
+            # as airport restrictions parsed from Telegram.
+            if event.get("kind") == "airport":
+                event["inKta"] = True
             if not (isinstance(event.get("lat"), (int, float)) and isinstance(event.get("lon"), (int, float))):
                 event = resolve_event_coords(event, cache)
             result = [existing for existing in result if not matches(existing, {"id": event["id"]})]
