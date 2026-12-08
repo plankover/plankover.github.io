@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T21:34:03.492304+00:00",
+  "updatedAt": "2026-12-08T21:36:25.202141+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "e8a18ad6b7843121",
+      "id": "3f487996baffa7a1",
       "action": "ADD",
       "name": "Гумрак",
       "icao": "URWW",
@@ -19,7 +19,7 @@
       "lon": 44.3472901
     },
     {
-      "id": "87dc4430048fb27e",
+      "id": "11c700173a0e560c",
       "action": "ADD",
       "name": "Новоселовка",
       "icao": null,
@@ -51,7 +51,7 @@
       "lon": 44.2678
     },
     {
-      "id": "7bff312d155b4aa3",
+      "id": "4805f8daab39d642",
       "action": "ADD",
       "name": "Медведица",
       "icao": null,
@@ -76,7 +76,7 @@
       "lon": 44.8182885
     },
     {
-      "id": "db9dec7cd58f7298",
+      "id": "931e38c479f3f5c1",
       "action": "ADD",
       "name": "Энгельс-2",
       "icao": null,
@@ -101,7 +101,7 @@
       "lon": 46.2072401
     },
     {
-      "id": "edccf65cd593d5c0",
+      "id": "0acdb438b62ba521",
       "action": "ADD",
       "name": "Старая Полтавка",
       "icao": null,
@@ -126,7 +126,7 @@
       "lon": 46.480801
     },
     {
-      "id": "44ff3cb94f6a5465",
+      "id": "60ef3d8f53efb3ec",
       "action": "ADD",
       "name": "Тамбов",
       "icao": null,
@@ -151,7 +151,32 @@
       "lon": 41.3773864
     },
     {
-      "id": "9690d91b2f5a1a13",
+      "id": "66c1174799a94b43",
+      "action": "ADD",
+      "name": "Новороссийск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 30.0,
+      "messageTimestamp": "2026-12-08T21:20:16+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6087",
+      "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
+      "affectedAirports": [
+        {
+          "name": "Геленджик",
+          "icao": "URKG",
+          "kind": "airport",
+          "lat": 44.58209,
+          "lon": 38.01248
+        }
+      ],
+      "inKta": false,
+      "snapshot": true,
+      "lat": 44.7239578,
+      "lon": 37.7690711
+    },
+    {
+      "id": "bf9431b293abaf2d",
       "action": "ADD",
       "name": "Первоцелинный",
       "icao": null,
