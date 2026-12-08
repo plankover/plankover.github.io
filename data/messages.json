@@ -47932,5 +47932,71 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6071,
+    "timestamp": "2026-12-08T13:43:04+00:00",
+    "text": "❔🔴🛩️ Чебоксары, UWKS \n❔🔴🛩️ Казань, UWKD\n❔🔴🛩️ Нижнекамск - Бегишево, UWKE\n❔🔴🛩️ Бугульма, UWKB\n\nУточняем",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6071",
+    "events": [
+      {
+        "id": "260955e26022e576",
+        "action": "ADD",
+        "name": "Чебоксары",
+        "icao": "UWKS",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-08T13:43:04+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6071",
+        "text": "❔🔴🛩️ Чебоксары, UWKS ",
+        "inKta": true,
+        "uncertain": true
+      },
+      {
+        "id": "a8b7eaa6b0e1c5f9",
+        "action": "ADD",
+        "name": "Казань",
+        "icao": "UWKD",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-08T13:43:04+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6071",
+        "text": "❔🔴🛩️ Казань, UWKD",
+        "inKta": true,
+        "uncertain": true
+      },
+      {
+        "id": "612b1a95b560b42e",
+        "action": "ADD",
+        "name": "Бегишево",
+        "icao": "UWKE",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-08T13:43:04+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6071",
+        "text": "❔🔴🛩️ Нижнекамск - Бегишево, UWKE",
+        "inKta": true,
+        "uncertain": true
+      },
+      {
+        "id": "a8cb3f3490b76ec9",
+        "action": "ADD",
+        "name": "Бугульма",
+        "icao": "UWKB",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-08T13:43:04+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6071",
+        "text": "❔🔴🛩️ Бугульма, UWKB",
+        "inKta": true,
+        "uncertain": true
+      }
+    ]
   }
 ]

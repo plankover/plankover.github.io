@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:32:34.014888+00:00",
+  "updatedAt": "2026-12-08T13:44:23.071603+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -171,6 +171,70 @@
       "inKta": false,
       "lat": 53.5798818,
       "lon": 48.6498061
+    },
+    {
+      "id": "260955e26022e576",
+      "action": "ADD",
+      "name": "Чебоксары",
+      "icao": "UWKS",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-08T13:43:04+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6071",
+      "text": "❔🔴🛩️ Чебоксары, UWKS ",
+      "inKta": true,
+      "uncertain": true,
+      "lat": 56.0880752,
+      "lon": 47.3382761
+    },
+    {
+      "id": "a8b7eaa6b0e1c5f9",
+      "action": "ADD",
+      "name": "Казань",
+      "icao": "UWKD",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-08T13:43:04+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6071",
+      "text": "❔🔴🛩️ Казань, UWKD",
+      "inKta": true,
+      "uncertain": true,
+      "lat": 55.6074098,
+      "lon": 49.2855138
+    },
+    {
+      "id": "612b1a95b560b42e",
+      "action": "ADD",
+      "name": "Бегишево",
+      "icao": "UWKE",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-08T13:43:04+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6071",
+      "text": "❔🔴🛩️ Нижнекамск - Бегишево, UWKE",
+      "inKta": true,
+      "uncertain": true,
+      "lat": 55.5655378,
+      "lon": 52.0988028
+    },
+    {
+      "id": "a8cb3f3490b76ec9",
+      "action": "ADD",
+      "name": "Бугульма",
+      "icao": "UWKB",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-08T13:43:04+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6071",
+      "text": "❔🔴🛩️ Бугульма, UWKB",
+      "inKta": true,
+      "uncertain": true,
+      "lat": 54.6375722,
+      "lon": 52.7976418
     }
   ],
   "forecasts": [
