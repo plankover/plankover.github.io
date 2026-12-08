@@ -48317,5 +48317,39 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6080,
+    "timestamp": "2026-12-08T16:23:11+00:00",
+    "text": "Не подтвердилось, извиняемся\n\n🟢 Новоселовка (🛩️ Пенза, UWPP; 🛩️ Саратов - Гагарин, UWSG)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6080",
+    "events": [
+      {
+        "id": "362479c8a6d1ed83",
+        "action": "REMOVE",
+        "name": "Пенза",
+        "icao": "UWPP",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-08T16:23:11+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6080",
+        "text": "🟢 🛩️ Пенза, UWPP"
+      },
+      {
+        "id": "cda306d9c342edec",
+        "action": "REMOVE",
+        "name": "Гагарин",
+        "icao": "UWSG",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-08T16:23:11+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6080",
+        "text": "🟢 🛩️ Саратов - Гагарин, UWSG"
+      }
+    ]
   }
 ]
