@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:30:54.703205+00:00",
+  "updatedAt": "2026-12-08T13:32:34.014888+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -48,7 +48,7 @@
       "lon": 39.0274629
     },
     {
-      "id": "ca9e3905631d3c78",
+      "id": "6a978b7c805a314e",
       "action": "ADD",
       "name": "Новоселовка",
       "icao": null,
@@ -79,7 +79,55 @@
       "lon": 44.2678
     },
     {
-      "id": "b53ff2946716211a",
+      "id": "d302486867159dcf",
+      "action": "ADD",
+      "name": "Медведица",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-08T13:19:15+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6069",
+      "text": "🔴 Медведица (🛩️ Саратов - Гагарин, UWSG) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        }
+      ],
+      "inKta": false,
+      "lat": 51.079559,
+      "lon": 44.8182885
+    },
+    {
+      "id": "e546517bfb8dde0a",
+      "action": "ADD",
+      "name": "Энгельс-2",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-08T13:19:15+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6069",
+      "text": "🔴 а/д Энгельс-2 (🛩️ Саратов - Гагарин, UWSG) / 100 км",
+      "affectedAirports": [
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        }
+      ],
+      "inKta": false,
+      "lat": 51.4809114,
+      "lon": 46.2072401
+    },
+    {
+      "id": "32cb56d79d2a580a",
       "action": "ADD",
       "name": "Борисоглебск",
       "icao": null,
