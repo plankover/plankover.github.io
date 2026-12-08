@@ -48012,5 +48012,28 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6072,
+    "timestamp": "2026-12-08T14:02:14+00:00",
+    "text": "🔴🛩️ Оренбург, UWOO",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6072",
+    "events": [
+      {
+        "id": "890a1d5a51a835d4",
+        "action": "ADD",
+        "name": "Оренбург",
+        "icao": "UWOO",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-08T14:02:14+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6072",
+        "text": "🔴🛩️ Оренбург, UWOO",
+        "inKta": true
+      }
+    ]
   }
 ]

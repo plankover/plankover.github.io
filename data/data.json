@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:54:28.199060+00:00",
+  "updatedAt": "2026-12-08T14:02:23.694767+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -257,6 +257,21 @@
       "inKta": false,
       "lat": 56.1399598,
       "lon": 47.2480999
+    },
+    {
+      "id": "890a1d5a51a835d4",
+      "action": "ADD",
+      "name": "Оренбург",
+      "icao": "UWOO",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-08T14:02:14+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6072",
+      "text": "🔴🛩️ Оренбург, UWOO",
+      "inKta": true,
+      "lat": 51.7957696,
+      "lon": 55.455575
     }
   ],
   "forecasts": [
