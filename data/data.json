@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:16:22.241007+00:00",
+  "updatedAt": "2026-12-08T01:30:48.390180+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -91,6 +91,21 @@
       "inKta": true,
       "lat": 55.5655378,
       "lon": 52.0988028
+    },
+    {
+      "id": "ce93b5d014b9e9cf",
+      "action": "ADD",
+      "name": "Казань",
+      "icao": "UWKD",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-08T01:30:03+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6060",
+      "text": "🔴🛩️ Казань, UWKD",
+      "inKta": true,
+      "lat": 55.6074098,
+      "lon": 49.2855138
     }
   ],
   "forecasts": []
