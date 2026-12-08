@@ -1,22 +1,7 @@
 {
-  "updatedAt": "2026-12-08T19:14:23.107498+00:00",
+  "updatedAt": "2026-12-08T19:16:25.516221+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "80b85c51930cf87a",
-      "action": "ADD",
-      "name": "Афипский",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 20.0,
-      "messageTimestamp": "2026-12-08T18:00:58+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6081",
-      "text": "🔴 Афипский / 20 км",
-      "inKta": false,
-      "lat": 44.9040435,
-      "lon": 38.8426821
-    },
     {
       "id": "cf5e84f4a9083018",
       "action": "ADD",
@@ -40,6 +25,37 @@
       "inKta": false,
       "lat": 44.7239578,
       "lon": 37.7690711
+    },
+    {
+      "id": "a31c2ac1472be301",
+      "action": "ADD",
+      "name": "Новоселовка",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-08T19:14:56+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6085",
+      "text": "🔴 Новоселовка (🛩️ Пенза, UWPP; 🛩️ Саратов - Гагарин, UWSG) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Пенза",
+          "icao": "UWPP",
+          "kind": "airport",
+          "lat": 53.110734,
+          "lon": 45.023455
+        },
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        }
+      ],
+      "inKta": false,
+      "lat": 51.9489,
+      "lon": 44.2678
     }
   ],
   "forecasts": []
