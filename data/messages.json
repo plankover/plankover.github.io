@@ -48267,18 +48267,27 @@
       {
         "offset": 0,
         "length": 2,
+        "type": "strikethrough"
+      },
+      {
+        "offset": 0,
+        "length": 2,
         "type": "custom_emoji",
         "custom_emoji_id": "6275948470821987795"
+      },
+      {
+        "offset": 2,
+        "length": 66,
+        "type": "strikethrough"
       }
     ],
     "sourceUrl": "https://t.me/PlanKoverTDay/6078",
     "events": [
       {
-        "id": "115e06e2409da26a",
-        "action": "FORECAST",
-        "label": "Оперативный",
+        "id": "55f3b8c6b5c45416",
+        "action": "UNKNOWN",
         "messageTimestamp": "2026-12-08T16:09:02+00:00",
-        "text": "⚠️ В ближайшее время возможен ряд ограничений.\nАналогично предыдущим",
+        "text": "",
         "sourceUrl": "https://t.me/PlanKoverTDay/6078"
       }
     ]
