@@ -1,41 +1,33 @@
 {
-  "updatedAt": "2026-12-08T20:16:25.450093+00:00",
+  "updatedAt": "2026-12-08T21:20:40.393987+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "cf5e84f4a9083018",
+      "id": "e8a18ad6b7843121",
       "action": "ADD",
-      "name": "Новороссийск",
-      "icao": null,
-      "kind": "city",
+      "name": "Гумрак",
+      "icao": "URWW",
+      "kind": "airport",
       "type": "full",
-      "radiusKm": 30.0,
-      "messageTimestamp": "2026-12-08T18:29:28+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6082",
-      "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
-      "affectedAirports": [
-        {
-          "name": "Геленджик",
-          "icao": "URKG",
-          "kind": "airport",
-          "lat": 44.58209,
-          "lon": 38.01248
-        }
-      ],
-      "inKta": false,
-      "lat": 44.7239578,
-      "lon": 37.7690711
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-08T21:20:16+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6087",
+      "text": "🔴🛩️ Волгоград - Гумрак, URWW / 50 км ",
+      "inKta": true,
+      "snapshot": true,
+      "lat": 48.7833547,
+      "lon": 44.3472901
     },
     {
-      "id": "a31c2ac1472be301",
+      "id": "87dc4430048fb27e",
       "action": "ADD",
       "name": "Новоселовка",
       "icao": null,
       "kind": "city",
       "type": "full",
       "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-08T19:14:56+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6085",
+      "messageTimestamp": "2026-12-08T21:20:16+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6087",
       "text": "🔴 Новоселовка (🛩️ Пенза, UWPP; 🛩️ Саратов - Гагарин, UWSG) / 150 км",
       "affectedAirports": [
         {
@@ -54,23 +46,125 @@
         }
       ],
       "inKta": false,
+      "snapshot": true,
       "lat": 51.9489,
       "lon": 44.2678
     },
     {
-      "id": "cdacc096ba212cf9",
+      "id": "7bff312d155b4aa3",
       "action": "ADD",
-      "name": "Донское",
-      "icao": "UUOT",
+      "name": "Медведица",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-08T21:20:16+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6087",
+      "text": "🔴 Медведица (🛩️ Саратов - Гагарин, UWSG) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        }
+      ],
+      "inKta": false,
+      "snapshot": true,
+      "lat": 51.079559,
+      "lon": 44.8182885
+    },
+    {
+      "id": "db9dec7cd58f7298",
+      "action": "ADD",
+      "name": "Энгельс-2",
+      "icao": null,
       "kind": "airport",
       "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-08T20:16:09+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6086",
-      "text": "🔴🛩️ Тамбов - Донское, UUOT",
-      "inKta": true,
-      "lat": 52.8060125,
-      "lon": 41.4845129
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-08T21:20:16+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6087",
+      "text": "🔴 а/д Энгельс-2 (🛩️ Саратов - Гагарин, UWSG) / 100 км",
+      "affectedAirports": [
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        }
+      ],
+      "inKta": false,
+      "snapshot": true,
+      "lat": 51.4809114,
+      "lon": 46.2072401
+    },
+    {
+      "id": "edccf65cd593d5c0",
+      "action": "ADD",
+      "name": "Старая Полтавка",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-08T21:20:16+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6087",
+      "text": "🔴 Старая Полтавка (🛩️ Саратов - Гагарин, UWSG) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        }
+      ],
+      "inKta": false,
+      "snapshot": true,
+      "lat": 50.475101,
+      "lon": 46.480801
+    },
+    {
+      "id": "44ff3cb94f6a5465",
+      "action": "ADD",
+      "name": "Тамбов",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-08T21:20:16+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6087",
+      "text": "🔴 а/д Тамбов (🛩️ Донское, UUOT) / 50 км ",
+      "affectedAirports": [
+        {
+          "name": "Донское",
+          "icao": "UUOT",
+          "kind": "airport",
+          "lat": 52.8060125,
+          "lon": 41.4845129
+        }
+      ],
+      "inKta": false,
+      "snapshot": true,
+      "lat": 52.7040093,
+      "lon": 41.3773864
+    },
+    {
+      "id": "9690d91b2f5a1a13",
+      "action": "ADD",
+      "name": "Первоцелинный",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-08T21:20:16+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6087",
+      "text": "🔴 Первоцелинный / 150 км",
+      "inKta": false,
+      "snapshot": true,
+      "lat": 51.625071,
+      "lon": 49.81575
     }
   ],
   "forecasts": []
