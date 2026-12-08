@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T14:19:30.912Z",
+  "updatedAt": "2026-12-08T21:37:43.413Z",
   "items": [
     {
       "id": "96a7d5cc-b432-47a2-900e-22da10e19519",
@@ -245,6 +245,15 @@
         "lon": 50.55,
         "radiusKm": 150,
         "sector": null
+      }
+    },
+    {
+      "id": "c7879e93-ad25-4fe8-befd-1c069375e1a6",
+      "action": "remove",
+      "target": {
+        "id": "36d5f0b7d7c415f4",
+        "icao": "URWW",
+        "name": "Гумрак"
       }
     }
   ]
