@@ -1,22 +1,7 @@
 {
-  "updatedAt": "2026-12-09T11:56:21.909635+00:00",
+  "updatedAt": "2026-12-09T12:50:41.118182+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "49681b9491340c2d",
-      "action": "ADD",
-      "name": "Гагарин",
-      "icao": "UWSG",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-09T11:26:58+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6103",
-      "text": "🔴🛩️ Саратов - Гагарин, UWSG",
-      "inKta": true,
-      "lat": 51.7139093,
-      "lon": 46.1672319
-    },
     {
       "name": "Волгоград - Гумрак",
       "type": "full",
