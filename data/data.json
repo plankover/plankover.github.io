@@ -1,38 +1,7 @@
 {
-  "updatedAt": "2026-12-09T06:01:09.893152+00:00",
+  "updatedAt": "2026-12-09T09:30:53.442368+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "bf9431b293abaf2d",
-      "action": "ADD",
-      "name": "Первоцелинный",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-08T21:20:16+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6087",
-      "text": "🔴 Первоцелинный / 150 км",
-      "inKta": false,
-      "snapshot": true,
-      "lat": 51.625071,
-      "lon": 49.81575
-    },
-    {
-      "id": "afcb53587a5323f7",
-      "action": "ADD",
-      "name": "Сердобск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-08T22:02:20+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6090",
-      "text": "🔴 Сердобск / 50 км",
-      "inKta": false,
-      "lat": 52.4559067,
-      "lon": 44.2029162
-    },
     {
       "name": "Волгоград - Гумрак",
       "type": "full",

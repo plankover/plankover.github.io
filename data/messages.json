@@ -49197,61 +49197,16 @@
     "chatId": -1003822338715,
     "messageId": 6101,
     "timestamp": "2026-12-09T05:59:39+00:00",
-    "text": "🟢🛩️ Бугульма, UWKB\n🟢🛩️ Уфа, UWUU\n🟢🛩️ Оренбург - Большое Савино, UWOO\n🟢🛩️ Орск, UWSO",
+    "text": "🟢🛩️ Бугульма, UWKB\n🟢🛩️ Уфа, UWUU\n🟢🛩️ Оренбург, UWOO\n🟢🛩️ Орск, UWSO\n\n✅ Ранее объявленные",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6101",
     "events": [
       {
-        "id": "e498ce816208e28b",
-        "action": "REMOVE",
-        "name": "Бугульма",
-        "icao": "UWKB",
-        "kind": "airport",
-        "type": null,
-        "radiusKm": null,
+        "id": "7f54c6ea117d2bc4",
+        "action": "CLEAR",
         "messageTimestamp": "2026-12-09T05:59:39+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6101",
-        "text": "🟢🛩️ Бугульма, UWKB",
-        "inKta": true
-      },
-      {
-        "id": "7a39b7ab55bd1403",
-        "action": "REMOVE",
-        "name": "Уфа",
-        "icao": "UWUU",
-        "kind": "airport",
-        "type": null,
-        "radiusKm": null,
-        "messageTimestamp": "2026-12-09T05:59:39+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6101",
-        "text": "🟢🛩️ Уфа, UWUU",
-        "inKta": true
-      },
-      {
-        "id": "b0d491ed4ffa39bd",
-        "action": "REMOVE",
-        "name": "Большое Савино",
-        "icao": "UWOO",
-        "kind": "airport",
-        "type": null,
-        "radiusKm": null,
-        "messageTimestamp": "2026-12-09T05:59:39+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6101",
-        "text": "🟢🛩️ Оренбург - Большое Савино, UWOO",
-        "inKta": true
-      },
-      {
-        "id": "f8e8b76b2b4eba35",
-        "action": "REMOVE",
-        "name": "Орск",
-        "icao": "UWSO",
-        "kind": "airport",
-        "type": null,
-        "radiusKm": null,
-        "messageTimestamp": "2026-12-09T05:59:39+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6101",
-        "text": "🟢🛩️ Орск, UWSO",
-        "inKta": true
+        "text": "🟢🛩️ Бугульма, UWKB\n🟢🛩️ Уфа, UWUU\n🟢🛩️ Оренбург, UWOO\n🟢🛩️ Орск, UWSO\n\n✅ Ранее объявленные",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6101"
       }
     ]
   }
