@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:28:25.137883+00:00",
+  "updatedAt": "2026-12-09T03:42:21.547121+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -19,37 +19,6 @@
       "lon": 49.81575
     },
     {
-      "id": "daaf97ca58e6e71f",
-      "action": "ADD",
-      "name": "Биринск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-08T22:02:20+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6090",
-      "text": "🔴 Биринск (🛩️ Самара - Курумоч, UWWW; 🛩️ Ульяновск - Баратаевка, UWLL) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Курумоч",
-          "icao": "UWWW",
-          "kind": "airport",
-          "lat": 53.5057511,
-          "lon": 50.1569939
-        },
-        {
-          "name": "Баратаевка",
-          "icao": "UWLL",
-          "kind": "airport",
-          "lat": 54.2690213,
-          "lon": 48.2248287
-        }
-      ],
-      "inKta": false,
-      "lat": 53.5798818,
-      "lon": 48.6498061
-    },
-    {
       "id": "afcb53587a5323f7",
       "action": "ADD",
       "name": "Сердобск",
@@ -65,30 +34,6 @@
       "lon": 44.2029162
     },
     {
-      "id": "cf54fc0f9b00726a",
-      "action": "ADD",
-      "name": "Александровка (Большеглушицкий район, Самарская область)",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-08T22:18:39+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6091",
-      "text": "🔴 Александровка (Большеглушицкий район, Самарская область) (🛩️ Курумоч, UWWW) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Курумоч",
-          "icao": "UWWW",
-          "kind": "airport",
-          "lat": 53.5057511,
-          "lon": 50.1569939
-        }
-      ],
-      "inKta": false,
-      "lat": 52.608246,
-      "lon": 50.6027415
-    },
-    {
       "id": "24912c1f91ee64e8",
       "action": "ADD",
       "name": "Оренбург",
@@ -102,21 +47,6 @@
       "inKta": true,
       "lat": 51.7957696,
       "lon": 55.455575
-    },
-    {
-      "id": "45ad7e610f0aa850",
-      "action": "ADD",
-      "name": "Орск",
-      "icao": "UWWW",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-09T00:21:16+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6095",
-      "text": "🔴🛩️ Орск, UWWW",
-      "inKta": true,
-      "lat": 53.5057511,
-      "lon": 50.1569939
     },
     {
       "id": "7b4b920a4a7f0fc8",
