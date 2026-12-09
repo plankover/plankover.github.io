@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T11:28:22.975625+00:00",
+  "updatedAt": "2026-12-09T11:56:21.909635+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "38ff372edb5ce1bd",
+      "id": "49681b9491340c2d",
       "action": "ADD",
       "name": "Гагарин",
       "icao": "UWSG",
