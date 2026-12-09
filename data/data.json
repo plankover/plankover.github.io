@@ -1,22 +1,7 @@
 {
-  "updatedAt": "2026-12-09T19:26:22.344127+00:00",
+  "updatedAt": "2026-12-09T20:02:23.386006+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "c2e6a9dd51d5d42f",
-      "action": "ADD",
-      "name": "Пашковский",
-      "icao": "URKK",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-09T19:25:37+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6105",
-      "text": "🔴🛩️ Краснодар - Пашковский, URKK",
-      "inKta": true,
-      "lat": 45.033714,
-      "lon": 39.1814429
-    },
     {
       "name": "Волгоград - Гумрак",
       "type": "full",
