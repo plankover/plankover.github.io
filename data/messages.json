@@ -49378,22 +49378,52 @@
     "chatId": -1003822338715,
     "messageId": 6107,
     "timestamp": "2026-12-09T21:36:46+00:00",
-    "text": "🔴 Невинномыск / 20 км",
+    "text": "🔴 Невинномысск / 20 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6107",
     "events": [
       {
-        "id": "2f9f066c67fac2c6",
+        "id": "ffdccc578cc79bd8",
         "action": "ADD",
-        "name": "Невинномыск",
+        "name": "Невинномысск",
         "icao": null,
         "kind": "city",
         "type": "full",
         "radiusKm": 20.0,
         "messageTimestamp": "2026-12-09T21:36:46+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6107",
-        "text": "🔴 Невинномыск / 20 км",
+        "text": "🔴 Невинномысск / 20 км",
         "inKta": false
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6108,
+    "timestamp": "2026-12-09T21:58:22+00:00",
+    "text": "🔴 Афипский / 20 км\nКОВЕР АФИПСКИЙ R=20 КМ АЭР. КРАСНОДАР (ПАШКОВСКИЙ) ЗАКРЫТЫ МАРШРУТЫ SID И STAR",
+    "entities": [
+      {
+        "offset": 20,
+        "length": 78,
+        "type": "blockquote"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6108",
+    "events": [
+      {
+        "id": "d0da36d83fc39c65",
+        "action": "ADD",
+        "name": "Афипский",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 20.0,
+        "messageTimestamp": "2026-12-09T21:58:22+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6108",
+        "text": "🔴 Афипский / 20 км",
+        "inKta": false,
+        "notamText": "КОВЕР АФИПСКИЙ R=20 КМ АЭР. КРАСНОДАР (ПАШКОВСКИЙ) ЗАКРЫТЫ МАРШРУТЫ SID И STAR"
       }
     ]
   }
