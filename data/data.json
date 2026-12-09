@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:52:23.963327+00:00",
+  "updatedAt": "2026-12-09T00:22:24.476382+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -108,31 +108,6 @@
       "snapshot": true,
       "lat": 50.475101,
       "lon": 46.480801
-    },
-    {
-      "id": "66c1174799a94b43",
-      "action": "ADD",
-      "name": "Новороссийск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 30.0,
-      "messageTimestamp": "2026-12-08T21:20:16+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6087",
-      "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
-      "affectedAirports": [
-        {
-          "name": "Геленджик",
-          "icao": "URKG",
-          "kind": "airport",
-          "lat": 44.58209,
-          "lon": 38.01248
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 44.7239578,
-      "lon": 37.7690711
     },
     {
       "id": "bf9431b293abaf2d",
@@ -289,6 +264,21 @@
       "inKta": true,
       "lat": 51.7957696,
       "lon": 55.455575
+    },
+    {
+      "id": "45ad7e610f0aa850",
+      "action": "ADD",
+      "name": "Орск",
+      "icao": "UWWW",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-09T00:21:16+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6095",
+      "text": "🔴🛩️ Орск, UWWW",
+      "inKta": true,
+      "lat": 53.5057511,
+      "lon": 50.1569939
     },
     {
       "name": "Волгоград - Гумрак",

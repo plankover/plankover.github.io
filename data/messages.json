@@ -49005,5 +49005,51 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6094,
+    "timestamp": "2026-12-09T00:21:05+00:00",
+    "text": "🟢🛩️ Геленджик, URKG",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6094",
+    "events": [
+      {
+        "id": "bfded561705b6cac",
+        "action": "REMOVE",
+        "name": "Геленджик",
+        "icao": "URKG",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-09T00:21:05+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6094",
+        "text": "🟢🛩️ Геленджик, URKG",
+        "inKta": true
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6095,
+    "timestamp": "2026-12-09T00:21:16+00:00",
+    "text": "🔴🛩️ Орск, UWWW",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6095",
+    "events": [
+      {
+        "id": "45ad7e610f0aa850",
+        "action": "ADD",
+        "name": "Орск",
+        "icao": "UWWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-09T00:21:16+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6095",
+        "text": "🔴🛩️ Орск, UWWW",
+        "inKta": true
+      }
+    ]
   }
 ]
