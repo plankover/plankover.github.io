@@ -49426,5 +49426,28 @@
         "notamText": "КОВЕР АФИПСКИЙ R=20 КМ АЭР. КРАСНОДАР (ПАШКОВСКИЙ) ЗАКРЫТЫ МАРШРУТЫ SID И STAR"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6109,
+    "timestamp": "2026-12-09T22:30:58+00:00",
+    "text": "🟢 Афипский",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6109",
+    "events": [
+      {
+        "id": "b7bfd0be5bd683c4",
+        "action": "REMOVE",
+        "name": "Афипский",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-09T22:30:58+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6109",
+        "text": "🟢 Афипский",
+        "inKta": false
+      }
+    ]
   }
 ]

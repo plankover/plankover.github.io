@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:58:32.805049+00:00",
+  "updatedAt": "2026-12-09T22:32:27.006758+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -16,22 +16,6 @@
       "inKta": false,
       "lat": 44.6245814,
       "lon": 41.9475941
-    },
-    {
-      "id": "d0da36d83fc39c65",
-      "action": "ADD",
-      "name": "Афипский",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 20.0,
-      "messageTimestamp": "2026-12-09T21:58:22+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6108",
-      "text": "🔴 Афипский / 20 км",
-      "inKta": false,
-      "notamText": "КОВЕР АФИПСКИЙ R=20 КМ АЭР. КРАСНОДАР (ПАШКОВСКИЙ) ЗАКРЫТЫ МАРШРУТЫ SID И STAR",
-      "lat": 44.9040435,
-      "lon": 38.8426821
     },
     {
       "name": "Волгоград - Гумрак",
