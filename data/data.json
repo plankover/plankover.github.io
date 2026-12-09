@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:42:21.547121+00:00",
+  "updatedAt": "2026-12-09T06:01:09.893152+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -32,51 +32,6 @@
       "inKta": false,
       "lat": 52.4559067,
       "lon": 44.2029162
-    },
-    {
-      "id": "24912c1f91ee64e8",
-      "action": "ADD",
-      "name": "Оренбург",
-      "icao": "UWOO",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-08T23:51:41+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6093",
-      "text": "🔴🛩️ Оренбург, UWOO",
-      "inKta": true,
-      "lat": 51.7957696,
-      "lon": 55.455575
-    },
-    {
-      "id": "7b4b920a4a7f0fc8",
-      "action": "ADD",
-      "name": "Бугульма",
-      "icao": "UWKB",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-09T01:02:58+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6096",
-      "text": "🔴🛩️ Бугульма, UWKB",
-      "inKta": true,
-      "lat": 54.6375722,
-      "lon": 52.7976418
-    },
-    {
-      "id": "6e95b13809fa2be6",
-      "action": "ADD",
-      "name": "Уфа",
-      "icao": "UWUU",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-09T01:02:58+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6096",
-      "text": "🔴🛩️ Уфа, UWUU",
-      "inKta": true,
-      "lat": 54.5543582,
-      "lon": 55.8822099
     },
     {
       "name": "Волгоград - Гумрак",
