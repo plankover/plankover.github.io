@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:22:24.476382+00:00",
+  "updatedAt": "2026-12-09T01:04:23.799394+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -279,6 +279,36 @@
       "inKta": true,
       "lat": 53.5057511,
       "lon": 50.1569939
+    },
+    {
+      "id": "7b4b920a4a7f0fc8",
+      "action": "ADD",
+      "name": "Бугульма",
+      "icao": "UWKB",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-09T01:02:58+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6096",
+      "text": "🔴🛩️ Бугульма, UWKB",
+      "inKta": true,
+      "lat": 54.6375722,
+      "lon": 52.7976418
+    },
+    {
+      "id": "6e95b13809fa2be6",
+      "action": "ADD",
+      "name": "Уфа",
+      "icao": "UWUU",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-09T01:02:58+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6096",
+      "text": "🔴🛩️ Уфа, UWUU",
+      "inKta": true,
+      "lat": 54.5543582,
+      "lon": 55.8822099
     },
     {
       "name": "Волгоград - Гумрак",
