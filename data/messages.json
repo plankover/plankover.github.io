@@ -49904,5 +49904,30 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6125,
+    "timestamp": "2026-12-10T23:03:49+00:00",
+    "text": "⚠️ Волна ограничений по ЦФО возможна из-за ракетной опасности",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6275948470821987795"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6125",
+    "events": [
+      {
+        "id": "eadc36bddd373484",
+        "action": "FORECAST",
+        "label": "Оперативный",
+        "messageTimestamp": "2026-12-10T23:03:49+00:00",
+        "text": "⚠️ Волна ограничений по ЦФО возможна из-за ракетной опасности",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6125"
+      }
+    ]
   }
 ]
