@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:48:23.694092+00:00",
+  "updatedAt": "2026-12-10T21:58:23.460924+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -100,6 +100,21 @@
       "inKta": false,
       "lat": 55.553306,
       "lon": 34.9968416
+    },
+    {
+      "id": "19f89353b82aef0d",
+      "action": "ADD",
+      "name": "Великие Луки",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-10T21:57:41+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6122",
+      "text": "🔴 Великие Луки / 100 км",
+      "inKta": false,
+      "lat": 56.342361,
+      "lon": 30.527922
     }
   ],
   "forecasts": []
