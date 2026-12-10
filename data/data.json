@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:46:21.952670+00:00",
+  "updatedAt": "2026-12-10T10:47:28.767991+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -93,32 +93,18 @@
       "icao": "UUWW",
       "kind": "airport",
       "type": "partial",
-      "radiusKm": 100,
+      "radiusKm": 100.0,
       "messageTimestamp": "2026-12-10T10:38:25+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6115",
       "text": "🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-270)",
       "sector": {
-        "radiusKm": 100,
+        "radiusKm": 100.0,
         "startAzimuth": 150,
-        "endAzimuth": 350
+        "endAzimuth": 270
       },
       "inKta": true,
       "lat": 55.5995278,
       "lon": 37.2735752
-    },
-    {
-      "name": "Волгоград - Гумрак",
-      "type": "full",
-      "kind": "airport",
-      "icao": "URWW",
-      "source": "admin",
-      "messageTimestamp": "2026-12-08T21:38:34.701Z",
-      "radiusKm": 50,
-      "id": "8fab7698-55b4-4506-9cf3-1d2085411200",
-      "sourceUrl": null,
-      "inKta": true,
-      "lat": 48.7833547,
-      "lon": 44.3472901
     }
   ],
   "forecasts": [
