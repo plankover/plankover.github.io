@@ -49929,5 +49929,54 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6125"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6126,
+    "timestamp": "2026-12-10T23:05:42+00:00",
+    "text": "🔴 а/д Старая Русса / 100 км\n🔴 Кириши / 70 км\n🔴 Конаково / 50 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6126",
+    "events": [
+      {
+        "id": "9aee49bd62cb60e8",
+        "action": "ADD",
+        "name": "Старая Русса",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-10T23:05:42+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6126",
+        "text": "🔴 а/д Старая Русса / 100 км",
+        "inKta": false
+      },
+      {
+        "id": "6b9fd3f922ad53dd",
+        "action": "ADD",
+        "name": "Кириши",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-10T23:05:42+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6126",
+        "text": "🔴 Кириши / 70 км",
+        "inKta": false
+      },
+      {
+        "id": "d7730f6941d56497",
+        "action": "ADD",
+        "name": "Конаково",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-10T23:05:42+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6126",
+        "text": "🔴 Конаково / 50 км",
+        "inKta": false
+      }
+    ]
   }
 ]
