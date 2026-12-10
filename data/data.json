@@ -1,22 +1,7 @@
 {
-  "updatedAt": "2026-12-09T22:32:27.006758+00:00",
+  "updatedAt": "2026-12-10T08:50:37.974590+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "ffdccc578cc79bd8",
-      "action": "ADD",
-      "name": "Невинномысск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 20.0,
-      "messageTimestamp": "2026-12-09T21:36:46+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6107",
-      "text": "🔴 Невинномысск / 20 км",
-      "inKta": false,
-      "lat": 44.6245814,
-      "lon": 41.9475941
-    },
     {
       "name": "Волгоград - Гумрак",
       "type": "full",

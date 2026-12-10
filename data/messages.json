@@ -49431,22 +49431,16 @@
     "chatId": -1003822338715,
     "messageId": 6109,
     "timestamp": "2026-12-09T22:30:58+00:00",
-    "text": "🟢 Афипский",
+    "text": "🟢 Афипский\n\n✅ Ранее объявленные",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6109",
     "events": [
       {
-        "id": "b7bfd0be5bd683c4",
-        "action": "REMOVE",
-        "name": "Афипский",
-        "icao": null,
-        "kind": "city",
-        "type": null,
-        "radiusKm": null,
+        "id": "dd67d71acf391646",
+        "action": "CLEAR",
         "messageTimestamp": "2026-12-09T22:30:58+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6109",
-        "text": "🟢 Афипский",
-        "inKta": false
+        "text": "🟢 Афипский\n\n✅ Ранее объявленные",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6109"
       }
     ]
   }
