@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:10:41.218925+00:00",
+  "updatedAt": "2026-12-10T23:18:34.461653+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -197,49 +197,59 @@
       "lon": 36.779
     },
     {
-      "id": "2a8f9ad597fb6cca",
+      "id": "cee6a13b6150acc7",
       "action": "ADD",
-      "name": "Пенза",
-      "icao": "UWPP",
-      "kind": "airport",
+      "name": "Новоселовка",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 150.0,
       "messageTimestamp": "2026-12-10T23:10:13+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6127",
-      "text": "🔴🛩️ Пенза, UWPP",
-      "inKta": true,
-      "lat": 53.110734,
-      "lon": 45.023455
+      "text": "🔴 Новоселовка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        },
+        {
+          "name": "Пенза",
+          "icao": "UWPP",
+          "kind": "airport",
+          "lat": 53.110734,
+          "lon": 45.023455
+        }
+      ],
+      "inKta": false,
+      "lat": 51.9489,
+      "lon": 44.2678
     },
     {
-      "id": "6903e8bcf17d14ba",
+      "id": "006e5f53cab3ff04",
       "action": "ADD",
-      "name": "Псков",
-      "icao": "ULOO",
+      "name": "Веретье",
+      "icao": null,
       "kind": "airport",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 100.0,
       "messageTimestamp": "2026-12-10T23:10:13+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6127",
-      "text": "🔴🛩️ Псков, ULOO",
-      "inKta": true,
-      "lat": 57.7594629,
-      "lon": 29.5587337
-    },
-    {
-      "id": "9d90cf301a3abc52",
-      "action": "ADD",
-      "name": "Гагарин",
-      "icao": "UWSG",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-10T23:10:13+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6127",
-      "text": "🔴🛩️ Саратов - Гагарин, UWSG",
-      "inKta": true,
-      "lat": 51.7139093,
-      "lon": 46.1672319
+      "text": "🔴 а/д Веретье (🛩️ Псков, ULOO) / 100 км",
+      "affectedAirports": [
+        {
+          "name": "Псков",
+          "icao": "ULOO",
+          "kind": "airport",
+          "lat": 57.7594629,
+          "lon": 29.5587337
+        }
+      ],
+      "inKta": false,
+      "lat": 57.2994574,
+      "lon": 28.4383396
     }
   ],
   "forecasts": [
