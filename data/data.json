@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-10T08:50:37.974590+00:00",
+  "updatedAt": "2026-12-10T10:22:23.799544+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
+    {
+      "id": "000755c1f6954092",
+      "action": "ADD",
+      "name": "Центральный, Ростов на-Дону",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 40.0,
+      "messageTimestamp": "2026-12-10T10:21:32+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6111",
+      "text": "🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 40 км",
+      "affectedAirports": [
+        {
+          "name": "Платов",
+          "icao": "URRP",
+          "kind": "airport",
+          "lat": 47.4879227,
+          "lon": 39.9295997
+        }
+      ],
+      "inKta": false,
+      "lat": 47.2223323,
+      "lon": 39.7096214
+    },
     {
       "name": "Волгоград - Гумрак",
       "type": "full",
@@ -17,5 +41,12 @@
       "lon": 44.3472901
     }
   ],
-  "forecasts": []
+  "forecasts": [
+    {
+      "label": "Оперативный",
+      "timestamp": "2026-12-10T10:15:51+00:00",
+      "text": "⚠️ Волна ракетных опасностей по регионам России. Готовность к ограничениям от юга до Москвы",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6110"
+    }
+  ]
 }
