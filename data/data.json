@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:04:25.104620+00:00",
+  "updatedAt": "2026-12-10T20:04:23.030134+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -27,7 +27,7 @@
       "lon": 37.7690711
     },
     {
-      "id": "46691c9bd6d9b7d6",
+      "id": "c68a903de1d01229",
       "action": "ADD",
       "name": "Грабцево",
       "icao": "UUBC",
@@ -42,7 +42,7 @@
       "lon": 36.3697725
     },
     {
-      "id": "24ba326707039a63",
+      "id": "a333b8dfc29649da",
       "action": "ADD",
       "name": "Клоково, Тула",
       "icao": null,
@@ -55,6 +55,21 @@
       "inKta": false,
       "lat": 54.2418249,
       "lon": 37.6000197
+    },
+    {
+      "id": "a74bbcc2e5dfe0cc",
+      "action": "ADD",
+      "name": "Дягилево, Рязань",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-10T19:03:07+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6119",
+      "text": "🔴 а/д Дягилево, Рязань / 70 км",
+      "inKta": false,
+      "lat": 54.6571958,
+      "lon": 39.6308884
     }
   ],
   "forecasts": []
