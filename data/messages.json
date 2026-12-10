@@ -49886,21 +49886,26 @@
     "chatId": -1003822338715,
     "messageId": 6124,
     "timestamp": "2026-12-10T23:02:19+00:00",
-    "text": "🟡🛩️ Москва - Внуково, UUWW",
+    "text": "🟡🛩️ Москва - Внуково, UUWW / 100 км (азимуты 150-300)",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6124",
     "events": [
       {
-        "id": "c0b19b360ae89cee",
+        "id": "efc6e8428e0becb5",
         "action": "ADD",
         "name": "Внуково",
         "icao": "UUWW",
         "kind": "airport",
         "type": "partial",
-        "radiusKm": null,
+        "radiusKm": 100.0,
         "messageTimestamp": "2026-12-10T23:02:19+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6124",
-        "text": "🟡🛩️ Москва - Внуково, UUWW",
+        "text": "🟡🛩️ Москва - Внуково, UUWW / 100 км (азимуты 150-300)",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 150,
+          "endAzimuth": 300
+        },
         "inKta": true
       }
     ]
