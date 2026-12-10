@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:36:25.636022+00:00",
+  "updatedAt": "2026-12-10T21:48:23.694092+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -85,6 +85,21 @@
       "inKta": false,
       "lat": 54.823085,
       "lon": 32.0231288
+    },
+    {
+      "id": "56724586a873db13",
+      "action": "ADD",
+      "name": "Гагарин",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-10T21:48:04+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6121",
+      "text": "🔴 Гагарин / 70 км",
+      "inKta": false,
+      "lat": 55.553306,
+      "lon": 34.9968416
     }
   ],
   "forecasts": []
