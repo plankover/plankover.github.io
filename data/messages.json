@@ -50071,12 +50071,12 @@
     "chatId": -1003822338715,
     "messageId": 6129,
     "timestamp": "2026-12-10T23:50:47+00:00",
-    "text": "🔴 а/д Энгельс-2 (🛩️ Саратов - Гагарин, UWSG) / 50 км\n🔴 Пенза (🛩️ Пенза, UWPP) / 50 км",
+    "text": "🔴 а/д Энгельс-2 (🛩️ Саратов - Гагарин, UWSG) / 50 км\n🔴 Пенза (🛩️ Пенза, UWPP) / 50 км\n🔴 а/д Смуравьёво / 100 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6129",
     "events": [
       {
-        "id": "b2793025d0f8fd38",
+        "id": "fb9a41d97e8f9e03",
         "action": "ADD",
         "name": "Энгельс-2",
         "icao": null,
@@ -50096,7 +50096,7 @@
         "inKta": false
       },
       {
-        "id": "de66e75aeaa9065f",
+        "id": "b8f153e4c6ac3dc2",
         "action": "ADD",
         "name": "Пенза",
         "icao": null,
@@ -50113,6 +50113,19 @@
             "kind": "airport"
           }
         ],
+        "inKta": false
+      },
+      {
+        "id": "891278d306d2fa1f",
+        "action": "ADD",
+        "name": "Смуравьёво",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-10T23:50:47+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6129",
+        "text": "🔴 а/д Смуравьёво / 100 км",
         "inKta": false
       }
     ]
