@@ -49695,5 +49695,35 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6117"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6118,
+    "timestamp": "2026-12-10T17:39:27+00:00",
+    "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6118",
+    "events": [
+      {
+        "id": "5ad64ef121b747e5",
+        "action": "ADD",
+        "name": "Новороссийск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-10T17:39:27+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6118",
+        "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
+        "affectedAirports": [
+          {
+            "name": "Геленджик",
+            "icao": "URKG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]
