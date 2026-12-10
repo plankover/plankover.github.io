@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:58:23.460924+00:00",
+  "updatedAt": "2026-12-10T22:12:30.159824+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -102,7 +102,7 @@
       "lon": 34.9968416
     },
     {
-      "id": "19f89353b82aef0d",
+      "id": "f8981c121cdc11fd",
       "action": "ADD",
       "name": "Великие Луки",
       "icao": null,
@@ -115,6 +115,21 @@
       "inKta": false,
       "lat": 56.342361,
       "lon": 30.527922
+    },
+    {
+      "id": "cb749e514f8a18da",
+      "action": "ADD",
+      "name": "Валдай",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-10T21:57:41+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6122",
+      "text": "🔴 Валдай / 100 км",
+      "inKta": false,
+      "lat": 57.9791414,
+      "lon": 33.2537994
     }
   ],
   "forecasts": []

@@ -49825,12 +49825,12 @@
     "chatId": -1003822338715,
     "messageId": 6122,
     "timestamp": "2026-12-10T21:57:41+00:00",
-    "text": "🔴 Великие Луки / 100 км",
+    "text": "🔴 Великие Луки / 100 км\n🔴 Валдай / 100 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6122",
     "events": [
       {
-        "id": "19f89353b82aef0d",
+        "id": "f8981c121cdc11fd",
         "action": "ADD",
         "name": "Великие Луки",
         "icao": null,
@@ -49840,6 +49840,19 @@
         "messageTimestamp": "2026-12-10T21:57:41+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6122",
         "text": "🔴 Великие Луки / 100 км",
+        "inKta": false
+      },
+      {
+        "id": "cb749e514f8a18da",
+        "action": "ADD",
+        "name": "Валдай",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-10T21:57:41+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6122",
+        "text": "🔴 Валдай / 100 км",
         "inKta": false
       }
     ]
