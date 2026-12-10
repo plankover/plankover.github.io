@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:40:40.589889+00:00",
+  "updatedAt": "2026-12-10T10:44:22.106805+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -27,7 +27,7 @@
       "lon": 39.7096214
     },
     {
-      "id": "ecfd6a3c2eea7254",
+      "id": "28d13de32b948d84",
       "action": "ADD",
       "name": "Грабцево",
       "icao": "UUBC",
@@ -42,7 +42,7 @@
       "lon": 36.3697725
     },
     {
-      "id": "a4cb076ff60197d7",
+      "id": "8f9d6a917b1c586e",
       "action": "ADD",
       "name": "Клоково, Тула",
       "icao": null,
@@ -57,7 +57,7 @@
       "lon": 37.6000197
     },
     {
-      "id": "bc7a7eb4eeecbca0",
+      "id": "ab8da3aba7c863c6",
       "action": "ADD",
       "name": "Дягилево, Рязань",
       "icao": null,
@@ -66,9 +66,8 @@
       "radiusKm": 70.0,
       "messageTimestamp": "2026-12-10T10:28:56+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6112",
-      "text": "❔🔴 а/д Дягилево, Рязань / 70 км",
+      "text": "🔴 а/д Дягилево, Рязань / 70 км",
       "inKta": false,
-      "uncertain": true,
       "lat": 54.6571958,
       "lon": 39.6308884
     },
