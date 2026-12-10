@@ -49678,5 +49678,22 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6117,
+    "timestamp": "2026-12-10T11:14:35+00:00",
+    "text": "✅ Ранее объявленные",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6117",
+    "events": [
+      {
+        "id": "6231ef7be06ba7b7",
+        "action": "CLEAR",
+        "messageTimestamp": "2026-12-10T11:14:35+00:00",
+        "text": "✅ Ранее объявленные",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6117"
+      }
+    ]
   }
 ]
