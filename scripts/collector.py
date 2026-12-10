@@ -298,6 +298,53 @@ def apply_admin_overrides(public, cache):
             result.append(event)
     return result
 
+def prune_admin_overrides(events):
+    """Drop manual overrides when Telegram explicitly cancels their target."""
+    if not events:
+        return
+    path = DATA / "admin-overrides.json"
+    overrides = read(path, {"version": 1, "items": []})
+    items = overrides.get("items", []) if isinstance(overrides, dict) else []
+    if any(event.get("action") == "CLEAR" for event in events if isinstance(event, dict)):
+        remaining = []
+    else:
+        removals = []
+        for event in events:
+            if not isinstance(event, dict) or event.get("action") != "REMOVE":
+                continue
+            targets = event.get("targets") or ([event] if event.get("name") or event.get("icao") else [])
+            removals.extend(target for target in targets if isinstance(target, dict))
+        if not removals:
+            return
+
+        def norm(value):
+            return re.sub(r"[^а-яa-z0-9]", "", str(value or "").casefold())
+
+        def same_target(candidate, target):
+            if not isinstance(candidate, dict):
+                return False
+            if target.get("icao") and str(candidate.get("icao") or "").upper() == str(target["icao"]).upper():
+                return True
+            if target.get("name") and norm(candidate.get("name")) == norm(target.get("name")):
+                return True
+            return False
+
+        def override_matches(item, target):
+            return (
+                same_target(item.get("target"), target)
+                or same_target(item.get("event"), target)
+            )
+
+        remaining = [
+            item for item in items
+            if not any(override_matches(item, target) for target in removals)
+        ]
+    if len(remaining) != len(items):
+        overrides["items"] = remaining
+        overrides["updatedAt"] = now()
+        write(path, overrides)
+
+
 def main():
     if not TOKEN:raise RuntimeError("Не задан TELEGRAM_BOT_TOKEN в GitHub Secrets.")
     chat=api("getChat",{"chat_id":CHANNEL}); chat_id=chat["id"]
@@ -306,16 +353,19 @@ def main():
     original_history_json=canonical(history)
     index={(r.get("chatId"),r.get("messageId")):i for i,r in enumerate(history) if r.get("messageId") is not None}
     processed=0
+    incoming_events=[]
     for m in updates:
         if m.get("chat",{}).get("id")!=chat_id:continue
         mid=m.get("message_id"); stamp=datetime.fromtimestamp(m["date"],timezone.utc).isoformat() if isinstance(m.get("date"),(int,float)) else now()
         text=m.get("text") or m.get("caption") or ""
         entities=m.get("entities") or m.get("caption_entities") or []
         rec={"chatId":chat_id,"messageId":mid,"timestamp":stamp,"text":text,"entities":entities,"sourceUrl":message_url(m),"events":parse_message(text,stamp,message_url(m),entities)}
+        incoming_events.extend(rec["events"])
         k=(chat_id,mid)
         if k in index:history[index[k]]=rec
         else:history.append(rec)
         processed+=1
+    prune_admin_overrides(incoming_events)
     # Deduplicate message edits already present in the legacy archive.
     # Keep the last archived version for each Telegram message ID; duplicate
     # edited copies otherwise replay stale content as if it were a new event.
