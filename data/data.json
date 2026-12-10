@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:44:22.106805+00:00",
+  "updatedAt": "2026-12-10T10:46:21.952670+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -87,7 +87,7 @@
       "lon": 36.3697725
     },
     {
-      "id": "333a7ae87de06885",
+      "id": "2cf081ddb89c7326",
       "action": "ADD",
       "name": "Внуково",
       "icao": "UUWW",
@@ -96,15 +96,15 @@
       "radiusKm": 100,
       "messageTimestamp": "2026-12-10T10:38:25+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6115",
-      "text": "🟡🛩️ Внуково, UUWW",
-      "inKta": true,
-      "lat": 55.5995278,
-      "lon": 37.2735752,
+      "text": "🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-270)",
       "sector": {
         "radiusKm": 100,
         "startAzimuth": 150,
         "endAzimuth": 350
-      }
+      },
+      "inKta": true,
+      "lat": 55.5995278,
+      "lon": 37.2735752
     },
     {
       "name": "Волгоград - Гумрак",
