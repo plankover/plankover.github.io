@@ -49443,5 +49443,45 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6109"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6110,
+    "timestamp": "2026-12-10T10:15:51+00:00",
+    "text": "⚠️ Волна ракетных опасностей по регионам России. Готовность к ограничениям от юга до Москвы",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6275948470821987795"
+      },
+      {
+        "offset": 9,
+        "length": 19,
+        "type": "italic"
+      },
+      {
+        "offset": 78,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 85,
+        "length": 6,
+        "type": "bold"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6110",
+    "events": [
+      {
+        "id": "073c27638df80541",
+        "action": "FORECAST",
+        "label": "Оперативный",
+        "messageTimestamp": "2026-12-10T10:15:51+00:00",
+        "text": "⚠️ Волна ракетных опасностей по регионам России. Готовность к ограничениям от юга до Москвы",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6110"
+      }
+    ]
   }
 ]
