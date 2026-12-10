@@ -49881,5 +49881,28 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6123"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6124,
+    "timestamp": "2026-12-10T23:02:19+00:00",
+    "text": "🟡🛩️ Москва - Внуково, UUWW",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6124",
+    "events": [
+      {
+        "id": "c0b19b360ae89cee",
+        "action": "ADD",
+        "name": "Внуково",
+        "icao": "UUWW",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-10T23:02:19+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6124",
+        "text": "🟡🛩️ Москва - Внуково, UUWW",
+        "inKta": true
+      }
+    ]
   }
 ]
