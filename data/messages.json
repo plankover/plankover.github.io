@@ -49856,5 +49856,30 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6123,
+    "timestamp": "2026-12-10T22:37:38+00:00",
+    "text": "📌 Пулково, Псков и сами регионы - особое внимание по ограничениям сегодня.",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6276313895229466513"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6123",
+    "events": [
+      {
+        "id": "65360dfc0fa82683",
+        "action": "ADD",
+        "messageTimestamp": "2026-12-10T22:37:38+00:00",
+        "text": "📌 Пулково, Псков и сами регионы - особое внимание по ограничениям сегодня.",
+        "unresolved": true,
+        "sourceUrl": "https://t.me/PlanKoverTDay/6123"
+      }
+    ]
   }
 ]
