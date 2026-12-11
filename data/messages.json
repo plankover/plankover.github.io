@@ -51149,5 +51149,35 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6158,
+    "timestamp": "2026-12-11T18:24:13+00:00",
+    "text": "🟢🛩️ Раменское - Жуковский, UUBW (🛩️ Домодедово, UUDD)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6158",
+    "events": [
+      {
+        "id": "8fd324a7dfd4c233",
+        "action": "REMOVE",
+        "name": "Жуковский",
+        "icao": "UUBW",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-11T18:24:13+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6158",
+        "text": "🟢🛩️ Раменское - Жуковский, UUBW (🛩️ Домодедово, UUDD)",
+        "affectedAirports": [
+          {
+            "name": "Домодедово",
+            "icao": "UUDD",
+            "kind": "airport"
+          }
+        ],
+        "inKta": true
+      }
+    ]
   }
 ]
