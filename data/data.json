@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:44:25.310547+00:00",
+  "updatedAt": "2026-12-11T14:46:23.958919+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -159,6 +159,51 @@
       "inKta": true,
       "lat": 55.9760876,
       "lon": 37.4238008
+    },
+    {
+      "id": "5f96188f55405ef6",
+      "action": "ADD",
+      "name": "Москва",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-11T14:45:46+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6149",
+      "text": "🔴 Москва (🛩️ Шереметьево, UUEE; 🛩️ Внуково, UUWW; 🛩️ Домодедово, UUDD; 🛩️ Раменское - Жуковский, UUBW) / 100 км",
+      "affectedAirports": [
+        {
+          "name": "Шереметьево",
+          "icao": "UUEE",
+          "kind": "airport",
+          "lat": 55.9760876,
+          "lon": 37.4238008
+        },
+        {
+          "name": "Внуково",
+          "icao": "UUWW",
+          "kind": "airport",
+          "lat": 55.5995278,
+          "lon": 37.2735752
+        },
+        {
+          "name": "Домодедово",
+          "icao": "UUDD",
+          "kind": "airport",
+          "lat": 55.4087122,
+          "lon": 37.9094307
+        },
+        {
+          "name": "Жуковский",
+          "icao": "UUBW",
+          "kind": "airport",
+          "lat": 55.5496554,
+          "lon": 38.1547897
+        }
+      ],
+      "inKta": false,
+      "lat": 55.7522,
+      "lon": 37.6156
     }
   ],
   "forecasts": []

@@ -50683,5 +50683,50 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6149,
+    "timestamp": "2026-12-11T14:45:46+00:00",
+    "text": "🔴 Москва (🛩️ Шереметьево, UUEE; 🛩️ Внуково, UUWW; 🛩️ Домодедово, UUDD; 🛩️ Раменское - Жуковский, UUBW) / 100 км\n\nОчень массовая комбинированная атака на Москву. Судя по всему, ограничения надолго.",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6149",
+    "events": [
+      {
+        "id": "5f96188f55405ef6",
+        "action": "ADD",
+        "name": "Москва",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-11T14:45:46+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6149",
+        "text": "🔴 Москва (🛩️ Шереметьево, UUEE; 🛩️ Внуково, UUWW; 🛩️ Домодедово, UUDD; 🛩️ Раменское - Жуковский, UUBW) / 100 км",
+        "affectedAirports": [
+          {
+            "name": "Шереметьево",
+            "icao": "UUEE",
+            "kind": "airport"
+          },
+          {
+            "name": "Внуково",
+            "icao": "UUWW",
+            "kind": "airport"
+          },
+          {
+            "name": "Домодедово",
+            "icao": "UUDD",
+            "kind": "airport"
+          },
+          {
+            "name": "Жуковский",
+            "icao": "UUBW",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]
