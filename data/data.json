@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:02:23.206887+00:00",
+  "updatedAt": "2026-12-11T00:04:33.184110+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -328,6 +328,21 @@
       "inKta": true,
       "lat": 57.5604597,
       "lon": 40.1579512
+    },
+    {
+      "id": "0854f0daa63945e2",
+      "action": "ADD",
+      "name": "Пулково",
+      "icao": "ULLI",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-11T00:03:35+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6131",
+      "text": "🟡🛩️ Санкт-Петербург - Пулково, ULLI",
+      "inKta": true,
+      "lat": 59.8016986,
+      "lon": 30.2676011
     }
   ],
   "forecasts": [
