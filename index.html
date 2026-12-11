@@ -1254,9 +1254,32 @@
       });
       tileLayer.addTo(exportMap);
 
-      // Wait for the final viewport's tiles, with a finite fallback for a
+      // Esri's dark reference tiles add city/town labels over the dark base.
+      // Keep them as a separate layer so the basemap remains readable in exports.
+      let referenceLayer = null;
+      let referenceLoad = Promise.resolve();
+      if (exportIsDark) {
+        referenceLayer = L.tileLayer(
+          "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
+          {
+            maxZoom: 18,
+            crossOrigin: true,
+            zIndex: 2,
+            attribution: "Esri, HERE, Garmin, &copy; OpenStreetMap contributors"
+          }
+        );
+        referenceLoad = new Promise(resolve => {
+          referenceLayer.once("load", resolve);
+        });
+        referenceLayer.addTo(exportMap);
+      }
+
+      // Wait for both base and reference tiles, with a finite fallback for a
       // slow or partially unavailable tile server.
-      await Promise.race([tileLoad, wait(12000)]);
+      await Promise.race([
+        Promise.all([tileLoad, referenceLoad]),
+        wait(12000)
+      ]);
       await new Promise(resolve => requestAnimationFrame(() =>
         requestAnimationFrame(resolve)
       ));
