@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:40:38.696737+00:00",
+  "updatedAt": "2026-12-11T18:18:24.093294+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -185,6 +185,21 @@
       "inKta": false,
       "lat": 57.9791414,
       "lon": 33.2537994
+    },
+    {
+      "id": "30b7f7ccae16d7dd",
+      "action": "ADD",
+      "name": "Старая Русса",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-11T18:16:58+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6157",
+      "text": "🔴 а/д Старая Русса / 100 км",
+      "inKta": false,
+      "lat": 57.9601551,
+      "lon": 31.3840079
     }
   ],
   "forecasts": []
