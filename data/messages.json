@@ -51309,5 +51309,28 @@
         "notamText": "КОВЕР ИВАНОВО ЮЖНЫЙ"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6161,
+    "timestamp": "2026-12-11T19:53:45+00:00",
+    "text": "🔴🛩️ Ярославль - Туношна, UUDL / 50 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6161",
+    "events": [
+      {
+        "id": "5f90ebb4e6b11edc",
+        "action": "ADD",
+        "name": "Туношна",
+        "icao": "UUDL",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-11T19:53:45+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6161",
+        "text": "🔴🛩️ Ярославль - Туношна, UUDL / 50 км",
+        "inKta": true
+      }
+    ]
   }
 ]
