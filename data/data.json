@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:00:59.585256+00:00",
+  "updatedAt": "2026-12-11T04:48:22.150685+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -123,30 +123,6 @@
       "lon": 36.779
     },
     {
-      "id": "006e5f53cab3ff04",
-      "action": "ADD",
-      "name": "Веретье",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-10T23:10:13+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6127",
-      "text": "🔴 а/д Веретье (🛩️ Псков, ULOO) / 100 км",
-      "affectedAirports": [
-        {
-          "name": "Псков",
-          "icao": "ULOO",
-          "kind": "airport",
-          "lat": 57.7594629,
-          "lon": 29.5587337
-        }
-      ],
-      "inKta": false,
-      "lat": 57.2994574,
-      "lon": 28.4383396
-    },
-    {
       "id": "891278d306d2fa1f",
       "action": "ADD",
       "name": "Смуравьёво",
@@ -160,26 +136,6 @@
       "inKta": false,
       "lat": 58.8118022,
       "lon": 28.0145069
-    },
-    {
-      "id": "37e3096d36d98015",
-      "action": "ADD",
-      "name": "Пулково",
-      "icao": "ULLI",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-11T00:50:48+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6132",
-      "text": "🔄🟡🛩️ Санкт-Петербург - Пулково, ULLI / 100 км (азимуты 110-260)",
-      "sector": {
-        "radiusKm": 100.0,
-        "startAzimuth": 110,
-        "endAzimuth": 260
-      },
-      "inKta": true,
-      "lat": 59.8016986,
-      "lon": 30.2676011
     }
   ],
   "forecasts": [
