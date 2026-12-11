@@ -50408,22 +50408,29 @@
     "chatId": -1003822338715,
     "messageId": 6140,
     "timestamp": "2026-12-11T09:41:28+00:00",
-    "text": "🔴🛩️ Калуга - Грабцево, UUBC",
-    "entities": [],
+    "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км\nКОВЕР КАЛУГА 70",
+    "entities": [
+      {
+        "offset": 38,
+        "length": 15,
+        "type": "blockquote"
+      }
+    ],
     "sourceUrl": "https://t.me/PlanKoverTDay/6140",
     "events": [
       {
-        "id": "7838d59ddb0d1b7c",
+        "id": "1bb1c8b322d709e4",
         "action": "ADD",
         "name": "Грабцево",
         "icao": "UUBC",
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 70.0,
         "messageTimestamp": "2026-12-11T09:41:28+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6140",
-        "text": "🔴🛩️ Калуга - Грабцево, UUBC",
-        "inKta": true
+        "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
+        "inKta": true,
+        "notamText": "КОВЕР КАЛУГА 70"
       }
     ]
   }
