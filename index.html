@@ -1238,14 +1238,14 @@
       const exportIsDark = activeBasemap === "dark";
       const tileLayer = L.tileLayer(
         exportIsDark
-          ? "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
+          ? "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}"
           : "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
         {
           maxZoom: 18,
-          subdomains: exportIsDark ? "abcd" : "abc",
+          subdomains: "abc",
           crossOrigin: true,
           attribution: exportIsDark
-            ? '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+            ? '&copy; Esri, HERE, Garmin, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
             : '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
         }
       );
