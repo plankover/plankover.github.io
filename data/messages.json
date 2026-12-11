@@ -50592,5 +50592,54 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6145"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6146,
+    "timestamp": "2026-12-11T14:16:27+00:00",
+    "text": "🔴🛩️ Внуково, UUWW\n🔴🛩️ Домодедово, UUDD\n🔴🛩️ Раменское - Жуковский, UUBW",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6146",
+    "events": [
+      {
+        "id": "afd2bab20595ca9e",
+        "action": "ADD",
+        "name": "Внуково",
+        "icao": "UUWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-11T14:16:27+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6146",
+        "text": "🔴🛩️ Внуково, UUWW",
+        "inKta": true
+      },
+      {
+        "id": "4ac451824ecfd97b",
+        "action": "ADD",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-11T14:16:27+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6146",
+        "text": "🔴🛩️ Домодедово, UUDD",
+        "inKta": true
+      },
+      {
+        "id": "0eff8e58a86904e2",
+        "action": "ADD",
+        "name": "Жуковский",
+        "icao": "UUBW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-11T14:16:27+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6146",
+        "text": "🔴🛩️ Раменское - Жуковский, UUBW",
+        "inKta": true
+      }
+    ]
   }
 ]
