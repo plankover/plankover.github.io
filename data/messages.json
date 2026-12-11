@@ -50303,5 +50303,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6136,
+    "timestamp": "2026-12-11T04:00:39+00:00",
+    "text": "🟢🛩️ Ярославль - Туношна, UUDL",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6136",
+    "events": [
+      {
+        "id": "97c12acd25b4cf5a",
+        "action": "REMOVE",
+        "name": "Туношна",
+        "icao": "UUDL",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-11T04:00:39+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6136",
+        "text": "🟢🛩️ Ярославль - Туношна, UUDL",
+        "inKta": true
+      }
+    ]
   }
 ]
