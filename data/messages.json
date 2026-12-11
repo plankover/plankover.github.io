@@ -51202,12 +51202,12 @@
     "chatId": -1003822338715,
     "messageId": 6159,
     "timestamp": "2026-12-11T18:41:15+00:00",
-    "text": "🔴 Дзержинск (🟡🛩️ Нижний Новгород - Стригино, UWGG) / 20 км \n🔴 а/д Саваслейка / 50 км\n🔴 Кстово / 20 км\n\n🔴 Кириши / 70 км\nПулково - внимание по ограничениям",
+    "text": "🔴 Дзержинск (🟡🛩️ Нижний Новгород - Стригино, UWGG) / 20 км \n🔴 а/д Саваслейка / 50 км\n🔴 Кстово / 20 км\n🔴 Мордвины / 40 км \n\n🔴 Кириши / 70 км\nПулково - внимание по ограничениям",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6159",
     "events": [
       {
-        "id": "42a90f43e6b1cf54",
+        "id": "566427c67fd0b230",
         "action": "ADD",
         "name": "Дзержинск",
         "icao": null,
@@ -51227,7 +51227,7 @@
         "inKta": false
       },
       {
-        "id": "10752e980fef24ce",
+        "id": "13ad65649ef2d9ac",
         "action": "ADD",
         "name": "Саваслейка",
         "icao": null,
@@ -51240,7 +51240,7 @@
         "inKta": false
       },
       {
-        "id": "d776c2698c50a11c",
+        "id": "4124e595078e6ec3",
         "action": "ADD",
         "name": "Кстово",
         "icao": null,
@@ -51253,7 +51253,20 @@
         "inKta": false
       },
       {
-        "id": "e11310592c94c24b",
+        "id": "f89e146d8c4c79ea",
+        "action": "ADD",
+        "name": "Мордвины",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 40.0,
+        "messageTimestamp": "2026-12-11T18:41:15+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6159",
+        "text": "🔴 Мордвины / 40 км ",
+        "inKta": false
+      },
+      {
+        "id": "49326f5f8a238f73",
         "action": "ADD",
         "name": "Кириши",
         "icao": null,
