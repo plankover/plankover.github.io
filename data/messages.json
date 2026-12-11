@@ -51010,5 +51010,54 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6153"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6154,
+    "timestamp": "2026-12-11T17:13:27+00:00",
+    "text": "🔴🛩️ Домодедово, UUDD\n🔴🛩️ Раменское - Жуковский, UUBW\n\n🔴 Валдай / 100 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6154",
+    "events": [
+      {
+        "id": "015a38134df1362e",
+        "action": "ADD",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-11T17:13:27+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6154",
+        "text": "🔴🛩️ Домодедово, UUDD",
+        "inKta": true
+      },
+      {
+        "id": "c67f7e85291e3812",
+        "action": "ADD",
+        "name": "Жуковский",
+        "icao": "UUBW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-11T17:13:27+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6154",
+        "text": "🔴🛩️ Раменское - Жуковский, UUBW",
+        "inKta": true
+      },
+      {
+        "id": "a034c15b119ce0f5",
+        "action": "ADD",
+        "name": "Валдай",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-11T17:13:27+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6154",
+        "text": "🔴 Валдай / 100 км",
+        "inKta": false
+      }
+    ]
   }
 ]
