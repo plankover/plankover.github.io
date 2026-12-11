@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:16:22.296232+00:00",
+  "updatedAt": "2026-12-11T17:22:25.246655+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -133,37 +133,46 @@
       "lon": 39.6201571
     },
     {
-      "id": "015a38134df1362e",
-      "action": "ADD",
-      "name": "Домодедово",
-      "icao": "UUDD",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-11T17:13:27+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6154",
-      "text": "🔴🛩️ Домодедово, UUDD",
-      "inKta": true,
-      "lat": 55.4087122,
-      "lon": 37.9094307
-    },
-    {
-      "id": "c67f7e85291e3812",
+      "id": "2b2cf09ebad14b2d",
       "action": "ADD",
       "name": "Жуковский",
       "icao": "UUBW",
       "kind": "airport",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 30.0,
       "messageTimestamp": "2026-12-11T17:13:27+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6154",
-      "text": "🔴🛩️ Раменское - Жуковский, UUBW",
+      "text": "🔴🛩️ Раменское - Жуковский, UUBW (🛩️ Домодедово, UUDD) / 30 км",
+      "affectedAirports": [
+        {
+          "name": "Домодедово",
+          "icao": "UUDD",
+          "kind": "airport",
+          "lat": 55.4087122,
+          "lon": 37.9094307
+        }
+      ],
       "inKta": true,
       "lat": 55.5496554,
       "lon": 38.1547897
     },
     {
-      "id": "a034c15b119ce0f5",
+      "id": "e148549143f1158a",
+      "action": "ADD",
+      "name": "Северный, Смоленск",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-11T17:13:27+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6154",
+      "text": "🔴 а/д Северный, Смоленск / 50 км",
+      "inKta": false,
+      "lat": 54.823085,
+      "lon": 32.0231288
+    },
+    {
+      "id": "e0bf8bd83e77a4b9",
       "action": "ADD",
       "name": "Валдай",
       "icao": null,
