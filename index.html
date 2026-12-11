@@ -1241,6 +1241,12 @@
           attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
         }
       );
+      // Match the exact light/dark basemap selected on the live map.
+      // The live dark theme is a CSS filter over the same OSM raster tiles.
+      if (activeBasemap === "dark") {
+        exportMap.getPane("tilePane").style.filter =
+          "invert(1) hue-rotate(180deg) brightness(.82) contrast(.92) saturate(.72)";
+      }
       const tileLoad = new Promise(resolve => {
         tileLayer.once("load", resolve);
       });
