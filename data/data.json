@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T22:04:30.146310+00:00",
+  "updatedAt": "2026-12-11T22:50:37.434189+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -61,26 +61,6 @@
       "inKta": false,
       "lat": 54.6571958,
       "lon": 39.6308884
-    },
-    {
-      "id": "858f4097fae8b419",
-      "action": "ADD",
-      "name": "Внуково",
-      "icao": "UUWW",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-11T15:28:13+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6151",
-      "text": "🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-300) ",
-      "sector": {
-        "radiusKm": 100.0,
-        "startAzimuth": 150,
-        "endAzimuth": 300
-      },
-      "inKta": true,
-      "lat": 55.5995278,
-      "lon": 37.2735752
     },
     {
       "id": "1c3c14d448206675",
@@ -261,14 +241,42 @@
       "inKta": true,
       "lat": 57.5604597,
       "lon": 40.1579512
+    },
+    {
+      "id": "86e887ffc3c28477",
+      "action": "ADD",
+      "name": "Внуково",
+      "icao": "UUWW",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-11T22:49:28+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6164",
+      "text": "🔄🟡🛩️ Москва - Внуково, UUWW / 100 км (азимуты 150-350)",
+      "sector": {
+        "radiusKm": 100.0,
+        "startAzimuth": 150,
+        "endAzimuth": 350
+      },
+      "inKta": true,
+      "lat": 55.5995278,
+      "lon": 37.2735752
+    },
+    {
+      "id": "072adfc97b376713",
+      "action": "ADD",
+      "name": "Стригино",
+      "icao": "UWGG",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-11T22:50:32+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6165",
+      "text": "🔴🛩️ Нижний Новгород - Стригино, UWGG / 70 км",
+      "inKta": true,
+      "lat": 56.2295198,
+      "lon": 43.7840064
     }
   ],
-  "forecasts": [
-    {
-      "label": "Оперативный",
-      "timestamp": "2026-12-11T22:01:48+00:00",
-      "text": "⚠️ Москва - внимание по ограничениям. Ракетная опасность.\n\nТакже готовность и другие регионы. Много реактивных целей",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6162"
-    }
-  ]
+  "forecasts": []
 }
