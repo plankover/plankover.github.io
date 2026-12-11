@@ -50735,5 +50735,98 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6150,
+    "timestamp": "2026-12-11T14:54:37+00:00",
+    "text": "🟢 Москва (🛩️ Шереметьево, UUEE; 🛩️ Внуково, UUWW; 🛩️ Домодедово, UUDD; 🛩️ Раменское - Жуковский, UUBW) / 100 км\n\nСохраняется:\n\n🔴 Москва (🛩️ Внуково, UUWW; 🛩️ Домодедово, UUDD; 🛩️ Раменское - Жуковский, UUBW) / 150 км (азимуты 090-270)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6150",
+    "events": [
+      {
+        "id": "99609fce0d6d6209",
+        "action": "REMOVE",
+        "name": "Шереметьево",
+        "icao": "UUEE",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-11T14:54:37+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6150",
+        "text": "🟢 🛩️ Шереметьево, UUEE"
+      },
+      {
+        "id": "a4cedfd76eaac9d6",
+        "action": "REMOVE",
+        "name": "Внуково",
+        "icao": "UUWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-11T14:54:37+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6150",
+        "text": "🟢 🛩️ Внуково, UUWW"
+      },
+      {
+        "id": "2a415bbad68de0ae",
+        "action": "REMOVE",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-11T14:54:37+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6150",
+        "text": "🟢 🛩️ Домодедово, UUDD"
+      },
+      {
+        "id": "99ce6d7dbcb1663c",
+        "action": "REMOVE",
+        "name": "Жуковский",
+        "icao": "UUBW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-11T14:54:37+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6150",
+        "text": "🟢 🛩️ Раменское - Жуковский, UUBW"
+      },
+      {
+        "id": "d6b3791bc6b8c9ab",
+        "action": "ADD",
+        "name": "Москва",
+        "icao": null,
+        "kind": "city",
+        "type": "partial",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-11T14:54:37+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6150",
+        "text": "🔴 Москва (🛩️ Внуково, UUWW; 🛩️ Домодедово, UUDD; 🛩️ Раменское - Жуковский, UUBW) / 150 км (азимуты 090-270)",
+        "sector": {
+          "radiusKm": 150.0,
+          "startAzimuth": 90,
+          "endAzimuth": 270
+        },
+        "affectedAirports": [
+          {
+            "name": "Внуково",
+            "icao": "UUWW",
+            "kind": "airport"
+          },
+          {
+            "name": "Домодедово",
+            "icao": "UUDD",
+            "kind": "airport"
+          },
+          {
+            "name": "Жуковский",
+            "icao": "UUBW",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]
