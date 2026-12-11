@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:52:24.413569+00:00",
+  "updatedAt": "2026-12-11T01:52:29.350437+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -87,21 +87,6 @@
       "lon": 32.0231288
     },
     {
-      "id": "56724586a873db13",
-      "action": "ADD",
-      "name": "Гагарин",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-10T21:48:04+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6121",
-      "text": "🔴 Гагарин / 70 км",
-      "inKta": false,
-      "lat": 55.553306,
-      "lon": 34.9968416
-    },
-    {
       "id": "f8981c121cdc11fd",
       "action": "ADD",
       "name": "Великие Луки",
@@ -177,37 +162,6 @@
       "lon": 36.779
     },
     {
-      "id": "cee6a13b6150acc7",
-      "action": "ADD",
-      "name": "Новоселовка",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-10T23:10:13+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6127",
-      "text": "🔴 Новоселовка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Гагарин",
-          "icao": "UWSG",
-          "kind": "airport",
-          "lat": 51.7139093,
-          "lon": 46.1672319
-        },
-        {
-          "name": "Пенза",
-          "icao": "UWPP",
-          "kind": "airport",
-          "lat": 53.110734,
-          "lon": 45.023455
-        }
-      ],
-      "inKta": false,
-      "lat": 51.9489,
-      "lon": 44.2678
-    },
-    {
       "id": "006e5f53cab3ff04",
       "action": "ADD",
       "name": "Веретье",
@@ -250,54 +204,6 @@
       "inKta": true,
       "lat": 55.5995278,
       "lon": 37.2735752
-    },
-    {
-      "id": "fb9a41d97e8f9e03",
-      "action": "ADD",
-      "name": "Энгельс-2",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-10T23:50:47+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6129",
-      "text": "🔴 а/д Энгельс-2 (🛩️ Саратов - Гагарин, UWSG) / 50 км",
-      "affectedAirports": [
-        {
-          "name": "Гагарин",
-          "icao": "UWSG",
-          "kind": "airport",
-          "lat": 51.7139093,
-          "lon": 46.1672319
-        }
-      ],
-      "inKta": false,
-      "lat": 51.4809114,
-      "lon": 46.2072401
-    },
-    {
-      "id": "b8f153e4c6ac3dc2",
-      "action": "ADD",
-      "name": "Пенза",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-10T23:50:47+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6129",
-      "text": "🔴 Пенза (🛩️ Пенза, UWPP) / 50 км",
-      "affectedAirports": [
-        {
-          "name": "Пенза",
-          "icao": "UWPP",
-          "kind": "airport",
-          "lat": 53.110734,
-          "lon": 45.023455
-        }
-      ],
-      "inKta": false,
-      "lat": 53.1953477,
-      "lon": 45.0190437
     },
     {
       "id": "891278d306d2fa1f",
