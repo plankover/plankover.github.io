@@ -51332,5 +51332,30 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6162,
+    "timestamp": "2026-12-11T22:01:48+00:00",
+    "text": "⚠️ Москва - внимание по ограничениям. Ракетная опасность.",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6275948470821987795"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6162",
+    "events": [
+      {
+        "id": "f5faebb8018e4809",
+        "action": "FORECAST",
+        "label": "Оперативный",
+        "messageTimestamp": "2026-12-11T22:01:48+00:00",
+        "text": "⚠️ Москва - внимание по ограничениям. Ракетная опасность.",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6162"
+      }
+    ]
   }
 ]
