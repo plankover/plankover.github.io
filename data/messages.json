@@ -50331,16 +50331,46 @@
     "chatId": -1003822338715,
     "messageId": 6137,
     "timestamp": "2026-12-11T04:47:53+00:00",
-    "text": "🟢🛩️ Псков, ULPK\n🟢🛩️ Санкт-Петербург - Пулково, ULLI\n\n✅ Ранее объявленные",
+    "text": "🟢🛩️ Псков, ULOO \n🟢🛩️ Санкт-Петербург - Пулково, ULLI\n\n✅ Ранее объявленные",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6137",
     "events": [
       {
-        "id": "3ce629bea910a85d",
+        "id": "8d9b27dac0202085",
         "action": "CLEAR",
         "messageTimestamp": "2026-12-11T04:47:53+00:00",
-        "text": "🟢🛩️ Псков, ULPK\n🟢🛩️ Санкт-Петербург - Пулково, ULLI\n\n✅ Ранее объявленные",
+        "text": "🟢🛩️ Псков, ULOO \n🟢🛩️ Санкт-Петербург - Пулково, ULLI\n\n✅ Ранее объявленные",
         "sourceUrl": "https://t.me/PlanKoverTDay/6137"
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6138,
+    "timestamp": "2026-12-11T08:27:52+00:00",
+    "text": "🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 60 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6138",
+    "events": [
+      {
+        "id": "30b3131b016c00b2",
+        "action": "ADD",
+        "name": "Центральный, Ростов на-Дону",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 60.0,
+        "messageTimestamp": "2026-12-11T08:27:52+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6138",
+        "text": "🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 60 км",
+        "affectedAirports": [
+          {
+            "name": "Платов",
+            "icao": "URRP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       }
     ]
   }
