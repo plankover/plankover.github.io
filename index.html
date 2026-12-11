@@ -680,14 +680,19 @@
   }
 
   function airportStatusEntries(group) {
-    // A restriction published directly for the airport takes precedence over
-    // an airport mention inside a regional restriction. Otherwise a regional
-    // message can incorrectly hide a newer, explicit airport status.
+    // A full (red) restriction always wins over a partial (yellow) one,
+    // regardless of whether it is direct for the airport or regional.
+    // This prevents a yellow airport marker from masking an active red zone.
+    const fullEntries = group.entries.filter(entry => !airportEntryIsPartial(entry));
+    if (fullEntries.length) return fullEntries;
+
+    // If no red restriction applies, a direct airport status takes precedence
+    // over a regional mention of that airport.
     const ownEntries = group.entries.filter(entry => entry.role === "kta");
     if (ownEntries.length) return ownEntries;
 
-    // If the airport is only listed in a regional restriction, use its explicit
-    // per-airport marker when present; otherwise inherit the regional status.
+    // Otherwise use an explicit per-airport marker from a regional restriction,
+    // falling back to the regional status itself.
     const affectedEntries = group.entries.filter(entry => entry.role === "affected");
     if (affectedEntries.length) {
       const explicitEntries = affectedEntries.filter(entry =>
