@@ -50267,5 +50267,41 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6135,
+    "timestamp": "2026-12-11T03:36:28+00:00",
+    "text": "🟢🛩️ Москва - Внуково, UUWW\n🟢🛩️ Калуга - Грабцево, UUBC",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6135",
+    "events": [
+      {
+        "id": "7844037729843fc3",
+        "action": "REMOVE",
+        "name": "Внуково",
+        "icao": "UUWW",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-11T03:36:28+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6135",
+        "text": "🟢🛩️ Москва - Внуково, UUWW",
+        "inKta": true
+      },
+      {
+        "id": "33d10793a3b04414",
+        "action": "REMOVE",
+        "name": "Грабцево",
+        "icao": "UUBC",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-11T03:36:28+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6135",
+        "text": "🟢🛩️ Калуга - Грабцево, UUBC",
+        "inKta": true
+      }
+    ]
   }
 ]
