@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:28:31.982564+00:00",
+  "updatedAt": "2026-12-11T13:42:25.494272+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -31,6 +31,61 @@
       "inKta": false,
       "lat": 54.2418249,
       "lon": 37.6000197
+    },
+    {
+      "id": "efc40a6440742f2d",
+      "action": "ADD",
+      "name": "Внуково",
+      "icao": "UUWW",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-11T13:40:47+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6143",
+      "text": "🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-300) ",
+      "sector": {
+        "radiusKm": 100.0,
+        "startAzimuth": 150,
+        "endAzimuth": 300
+      },
+      "inKta": true,
+      "lat": 55.5995278,
+      "lon": 37.2735752
+    },
+    {
+      "id": "6ff83f2d1cefde62",
+      "action": "ADD",
+      "name": "Домодедово",
+      "icao": "UUDD",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-11T13:40:47+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6143",
+      "text": "🟡🛩️ Домодедово, UUDD / 100 км (азимуты 090-270)",
+      "sector": {
+        "radiusKm": 100.0,
+        "startAzimuth": 90,
+        "endAzimuth": 270
+      },
+      "inKta": true,
+      "lat": 55.4087122,
+      "lon": 37.9094307
+    },
+    {
+      "id": "3733188bf2e6d7fc",
+      "action": "ADD",
+      "name": "Михайлов",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-11T13:40:47+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6143",
+      "text": "🔴 Михайлов / 70 км",
+      "inKta": false,
+      "lat": 54.2301856,
+      "lon": 39.0274629
     }
   ],
   "forecasts": []
