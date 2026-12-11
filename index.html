@@ -1162,7 +1162,7 @@
       exportElement.style.cssText = [
         "position:fixed", "left:0", "top:0",
         "width:1400px", "height:900px", "z-index:99999",
-        "opacity:0", "pointer-events:none", "background:#d8e0e8", "overflow:hidden"
+        "opacity:0", "pointer-events:none", "background:" + (activeBasemap === "dark" ? "#101820" : "#d8e0e8"), "overflow:hidden"
       ].join(";");
       document.body.appendChild(exportElement);
 
@@ -1233,20 +1233,22 @@
         }
       }
 
+      // Use native dark raster tiles for exports: html2canvas does not
+      // reliably preserve CSS filters applied to Leaflet tile panes.
+      const exportIsDark = activeBasemap === "dark";
       const tileLayer = L.tileLayer(
-        "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+        exportIsDark
+          ? "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
+          : "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
         {
           maxZoom: 18,
+          subdomains: exportIsDark ? "abcd" : "abc",
           crossOrigin: true,
-          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+          attribution: exportIsDark
+            ? '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+            : '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
         }
       );
-      // Match the exact light/dark basemap selected on the live map.
-      // The live dark theme is a CSS filter over the same OSM raster tiles.
-      if (activeBasemap === "dark") {
-        exportMap.getPane("tilePane").style.filter =
-          "invert(1) hue-rotate(180deg) brightness(.82) contrast(.92) saturate(.72)";
-      }
       const tileLoad = new Promise(resolve => {
         tileLayer.once("load", resolve);
       });
@@ -1537,7 +1539,7 @@
       const screenshot = await html2canvas(exportElement, {
         useCORS: true,
         allowTaint: false,
-        backgroundColor: "#d8e0e8",
+        backgroundColor: activeBasemap === "dark" ? "#101820" : "#d8e0e8",
         scale: 1.5,
         logging: false,
         width: 1400,
