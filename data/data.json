@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:46:23.958919+00:00",
+  "updatedAt": "2026-12-11T14:48:22.232730+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -161,7 +161,7 @@
       "lon": 37.4238008
     },
     {
-      "id": "5f96188f55405ef6",
+      "id": "c11d866c1f3c68e8",
       "action": "ADD",
       "name": "Москва",
       "icao": null,
