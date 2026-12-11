@@ -418,6 +418,8 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="scripts/topojson-client.min.js"></script>
+<script src="data/regions.topojson.js"></script>
 <script>
 (() => {
   "use strict";
@@ -430,6 +432,23 @@
   // Keep desktop scrolling inside the restriction feed; leave Leaflet wheel zoom enabled on the map.
   // Canvas keeps restriction circles/sectors aligned with map tiles in html2canvas exports.
   const map = L.map("map", { zoomControl: false, preferCanvas: false, zoomSnap: 0.5 }).setView([55.75, 55.5], 4);
+
+  // Trial overlay: crisp green federal-subject boundaries on the live map.
+  // Keep the layer non-interactive and below restriction overlays/markers.
+  map.createPane("regionBoundariesPane");
+  map.getPane("regionBoundariesPane").style.zIndex = 390;
+  const regionBoundaryFeatures = topojson.feature(window.RU_TOPO, window.RU_TOPO.objects.ru89);
+  const regionBoundariesLayer = L.geoJSON(regionBoundaryFeatures, {
+    pane: "regionBoundariesPane",
+    interactive: false,
+    style: {
+      color: "#35d68a",
+      weight: 2,
+      opacity: 0.9,
+      fill: false,
+      fillOpacity: 0
+    }
+  }).addTo(map);
   L.DomEvent.disableScrollPropagation(document.getElementById("restriction-list"));
   // Keep required map data attribution, but remove Leaflet promotional prefix/link.
   map.attributionControl.setPrefix(false);
