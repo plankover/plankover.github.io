@@ -51096,5 +51096,35 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6156,
+    "timestamp": "2026-12-11T17:40:00+00:00",
+    "text": "🟢 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP)\n—\nВозможны небольшие задержки с оповещениями, интернет плохо работает :(",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6156",
+    "events": [
+      {
+        "id": "f3271c0165ff185c",
+        "action": "REMOVE",
+        "name": "Центральный, Ростов на-Дону",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-11T17:40:00+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6156",
+        "text": "🟢 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP)",
+        "affectedAirports": [
+          {
+            "name": "Платов",
+            "icao": "URRP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]
