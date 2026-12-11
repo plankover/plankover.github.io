@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:18:23.496292+00:00",
+  "updatedAt": "2026-12-11T14:26:05.322941+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -88,18 +88,18 @@
       "lon": 39.0274629
     },
     {
-      "id": "3c4a951fb41e737f",
+      "id": "8eb422f93d926b5a",
       "action": "ADD",
       "name": "Москва",
       "icao": null,
       "kind": "city",
       "type": "partial",
-      "radiusKm": 100.0,
+      "radiusKm": 150.0,
       "messageTimestamp": "2026-12-11T14:16:27+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6146",
-      "text": "🔴 Москва (🛩️ Внуково, UUWW; 🛩️ Домодедово, UUDD; 🛩️ Раменское - Жуковский, UUBW) / 100 км (азимуты 090-270)",
+      "text": "🔴 Москва (🛩️ Внуково, UUWW; 🛩️ Домодедово, UUDD; 🛩️ Раменское - Жуковский, UUBW) / 150 км (азимуты 090-270)",
       "sector": {
-        "radiusKm": 100.0,
+        "radiusKm": 150.0,
         "startAzimuth": 90,
         "endAzimuth": 270
       },
