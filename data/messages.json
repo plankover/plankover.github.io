@@ -50433,5 +50433,28 @@
         "notamText": "КОВЕР КАЛУГА 70"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6141,
+    "timestamp": "2026-12-11T10:36:57+00:00",
+    "text": "🟢🛩️ Калуга - Грабцево, UUBC",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6141",
+    "events": [
+      {
+        "id": "bd7e6978bcc6d5a2",
+        "action": "REMOVE",
+        "name": "Грабцево",
+        "icao": "UUBC",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-11T10:36:57+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6141",
+        "text": "🟢🛩️ Калуга - Грабцево, UUBC",
+        "inKta": true
+      }
+    ]
   }
 ]
