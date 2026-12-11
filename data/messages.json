@@ -51337,7 +51337,7 @@
     "chatId": -1003822338715,
     "messageId": 6162,
     "timestamp": "2026-12-11T22:01:48+00:00",
-    "text": "⚠️ Москва - внимание по ограничениям. Ракетная опасность.",
+    "text": "⚠️ Москва - внимание по ограничениям. Ракетная опасность.\n\nТакже готовность и другие регионы. Много реактивных целей",
     "entities": [
       {
         "offset": 0,
@@ -51349,12 +51349,48 @@
     "sourceUrl": "https://t.me/PlanKoverTDay/6162",
     "events": [
       {
-        "id": "f5faebb8018e4809",
+        "id": "5bcf89c0a048ec63",
         "action": "FORECAST",
         "label": "Оперативный",
         "messageTimestamp": "2026-12-11T22:01:48+00:00",
-        "text": "⚠️ Москва - внимание по ограничениям. Ракетная опасность.",
+        "text": "⚠️ Москва - внимание по ограничениям. Ракетная опасность.\n\nТакже готовность и другие регионы. Много реактивных целей",
         "sourceUrl": "https://t.me/PlanKoverTDay/6162"
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6163,
+    "timestamp": "2026-12-11T22:03:35+00:00",
+    "text": "🟢 а/д Старая Русса\n🟢 Кириши\n\nПулково - ограничений не будет",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6163",
+    "events": [
+      {
+        "id": "0f4f75549aa86123",
+        "action": "REMOVE",
+        "name": "Старая Русса",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-11T22:03:35+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6163",
+        "text": "🟢 а/д Старая Русса",
+        "inKta": false
+      },
+      {
+        "id": "3d7b1dba0e4a8794",
+        "action": "REMOVE",
+        "name": "Кириши",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-11T22:03:35+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6163",
+        "text": "🟢 Кириши",
+        "inKta": false
       }
     ]
   }
