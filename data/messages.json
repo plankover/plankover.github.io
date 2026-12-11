@@ -51279,5 +51279,28 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6160,
+    "timestamp": "2026-12-11T19:01:37+00:00",
+    "text": "🔴🛩️ Иваново - Южный, UUBI",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6160",
+    "events": [
+      {
+        "id": "d117a105c8f67ace",
+        "action": "ADD",
+        "name": "Южный",
+        "icao": "UUBI",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-11T19:01:37+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6160",
+        "text": "🔴🛩️ Иваново - Южный, UUBI",
+        "inKta": true
+      }
+    ]
   }
 ]

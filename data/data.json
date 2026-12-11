@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T18:54:26.943766+00:00",
+  "updatedAt": "2026-12-11T19:02:23.108046+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -260,6 +260,21 @@
       "inKta": false,
       "lat": 59.450325,
       "lon": 32.010578
+    },
+    {
+      "id": "d117a105c8f67ace",
+      "action": "ADD",
+      "name": "Южный",
+      "icao": "UUBI",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-11T19:01:37+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6160",
+      "text": "🔴🛩️ Иваново - Южный, UUBI",
+      "inKta": true,
+      "lat": 56.941138,
+      "lon": 40.9389727
     }
   ],
   "forecasts": []
