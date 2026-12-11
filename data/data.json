@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:54:25.347400+00:00",
+  "updatedAt": "2026-12-11T00:02:23.206887+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -313,6 +313,21 @@
       "inKta": false,
       "lat": 58.8118022,
       "lon": 28.0145069
+    },
+    {
+      "id": "0216d342ab1e07ee",
+      "action": "ADD",
+      "name": "Туношна",
+      "icao": "UUDL",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-11T00:01:58+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6130",
+      "text": "🔴🛩️ Ярославль - Туношна, UUDL",
+      "inKta": true,
+      "lat": 57.5604597,
+      "lon": 40.1579512
     }
   ],
   "forecasts": [
