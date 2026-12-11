@@ -1198,6 +1198,24 @@
         markerZoomAnimation: false
       });
 
+      // Match the live map's green federal-subject boundary overlay in exports.
+      exportMap.createPane("regionBoundariesPane");
+      exportMap.getPane("regionBoundariesPane").style.zIndex = 390;
+      L.geoJSON(
+        topojson.feature(window.RU_TOPO, window.RU_TOPO.objects.ru89),
+        {
+          pane: "regionBoundariesPane",
+          interactive: false,
+          style: {
+            color: "#35d68a",
+            weight: 2,
+            opacity: 0.9,
+            fill: false,
+            fillOpacity: 0
+          }
+        }
+      ).addTo(exportMap);
+
       const exportSize = exportMap.getSize();
       if (exportSize.x !== 1400 || exportSize.y !== 900) {
         throw new Error("Неверный размер карты экспорта: " +
