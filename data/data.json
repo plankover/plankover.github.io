@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:56:22.919459+00:00",
+  "updatedAt": "2026-12-11T15:28:23.091916+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -63,47 +63,44 @@
       "lon": 39.6308884
     },
     {
-      "id": "d6b3791bc6b8c9ab",
+      "id": "858f4097fae8b419",
       "action": "ADD",
-      "name": "Москва",
-      "icao": null,
-      "kind": "city",
+      "name": "Внуково",
+      "icao": "UUWW",
+      "kind": "airport",
       "type": "partial",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-11T14:54:37+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6150",
-      "text": "🔴 Москва (🛩️ Внуково, UUWW; 🛩️ Домодедово, UUDD; 🛩️ Раменское - Жуковский, UUBW) / 150 км (азимуты 090-270)",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-11T15:28:13+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6151",
+      "text": "🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-300) ",
       "sector": {
-        "radiusKm": 150.0,
+        "radiusKm": 100.0,
+        "startAzimuth": 150,
+        "endAzimuth": 300
+      },
+      "inKta": true,
+      "lat": 55.5995278,
+      "lon": 37.2735752
+    },
+    {
+      "id": "5a9ece657355b5f1",
+      "action": "ADD",
+      "name": "Домодедово",
+      "icao": "UUDD",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-11T15:28:13+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6151",
+      "text": "🟡🛩️ Домодедово, UUDD / 100 км (азимуты 090-270)",
+      "sector": {
+        "radiusKm": 100.0,
         "startAzimuth": 90,
         "endAzimuth": 270
       },
-      "affectedAirports": [
-        {
-          "name": "Внуково",
-          "icao": "UUWW",
-          "kind": "airport",
-          "lat": 55.5995278,
-          "lon": 37.2735752
-        },
-        {
-          "name": "Домодедово",
-          "icao": "UUDD",
-          "kind": "airport",
-          "lat": 55.4087122,
-          "lon": 37.9094307
-        },
-        {
-          "name": "Жуковский",
-          "icao": "UUBW",
-          "kind": "airport",
-          "lat": 55.5496554,
-          "lon": 38.1547897
-        }
-      ],
-      "inKta": false,
-      "lat": 55.7522,
-      "lon": 37.6156
+      "inKta": true,
+      "lat": 55.4087122,
+      "lon": 37.9094307
     }
   ],
   "forecasts": []

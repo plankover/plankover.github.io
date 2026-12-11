@@ -50828,5 +50828,87 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6151,
+    "timestamp": "2026-12-11T15:28:13+00:00",
+    "text": "🟢 Москва (🛩️ Внуково, UUWW; 🛩️ Домодедово, UUDD; 🛩️ Раменское - Жуковский, UUBW) / 150 км (азимуты 090-270)\n\nСохраняется:\n\n🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-300) \n🟡🛩️ Домодедово, UUDD / 100 км (азимуты 090-270)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6151",
+    "events": [
+      {
+        "id": "4b81e8f34809048b",
+        "action": "REMOVE",
+        "name": "Внуково",
+        "icao": "UUWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-11T15:28:13+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6151",
+        "text": "🟢 🛩️ Внуково, UUWW"
+      },
+      {
+        "id": "e32128f3bd9cb149",
+        "action": "REMOVE",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-11T15:28:13+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6151",
+        "text": "🟢 🛩️ Домодедово, UUDD"
+      },
+      {
+        "id": "775e0786178ffac3",
+        "action": "REMOVE",
+        "name": "Жуковский",
+        "icao": "UUBW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-11T15:28:13+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6151",
+        "text": "🟢 🛩️ Раменское - Жуковский, UUBW"
+      },
+      {
+        "id": "858f4097fae8b419",
+        "action": "ADD",
+        "name": "Внуково",
+        "icao": "UUWW",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-11T15:28:13+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6151",
+        "text": "🟡🛩️ Внуково, UUWW / 100 км (азимуты 150-300) ",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 150,
+          "endAzimuth": 300
+        },
+        "inKta": true
+      },
+      {
+        "id": "5a9ece657355b5f1",
+        "action": "ADD",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-11T15:28:13+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6151",
+        "text": "🟡🛩️ Домодедово, UUDD / 100 км (азимуты 090-270)",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 90,
+          "endAzimuth": 270
+        },
+        "inKta": true
+      }
+    ]
   }
 ]
