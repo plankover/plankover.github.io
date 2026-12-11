@@ -1254,13 +1254,13 @@
       });
       tileLayer.addTo(exportMap);
 
-      // Esri's dark reference tiles add city/town labels over the dark base.
-      // Keep them as a separate layer so the basemap remains readable in exports.
+      // Esri's boundaries-and-places reference layer adds administrative boundaries
+      // and place labels over the dark base without changing the restriction overlay.
       let referenceLayer = null;
       let referenceLoad = Promise.resolve();
       if (exportIsDark) {
         referenceLayer = L.tileLayer(
-          "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
+          "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",
           {
             maxZoom: 18,
             crossOrigin: true,
