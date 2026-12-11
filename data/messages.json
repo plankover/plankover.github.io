@@ -50134,21 +50134,21 @@
     "chatId": -1003822338715,
     "messageId": 6130,
     "timestamp": "2026-12-11T00:01:58+00:00",
-    "text": "🔴🛩️ Ярославль - Туношна, UUDL",
+    "text": "🔴🛩️ Ярославль - Туношна, UUDL / 50 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6130",
     "events": [
       {
-        "id": "0216d342ab1e07ee",
+        "id": "5e7d78b76e428eca",
         "action": "ADD",
         "name": "Туношна",
         "icao": "UUDL",
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 50.0,
         "messageTimestamp": "2026-12-11T00:01:58+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6130",
-        "text": "🔴🛩️ Ярославль - Туношна, UUDL",
+        "text": "🔴🛩️ Ярославль - Туношна, UUDL / 50 км",
         "inKta": true
       }
     ]
@@ -50157,21 +50157,26 @@
     "chatId": -1003822338715,
     "messageId": 6131,
     "timestamp": "2026-12-11T00:03:35+00:00",
-    "text": "🟡🛩️ Санкт-Петербург - Пулково, ULLI",
+    "text": "🟡🛩️ Санкт-Петербург - Пулково, ULLI / 100 км (азимуты 110-000)",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6131",
     "events": [
       {
-        "id": "0854f0daa63945e2",
+        "id": "6790540ef6e47411",
         "action": "ADD",
         "name": "Пулково",
         "icao": "ULLI",
         "kind": "airport",
         "type": "partial",
-        "radiusKm": null,
+        "radiusKm": 100.0,
         "messageTimestamp": "2026-12-11T00:03:35+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6131",
-        "text": "🟡🛩️ Санкт-Петербург - Пулково, ULLI",
+        "text": "🟡🛩️ Санкт-Петербург - Пулково, ULLI / 100 км (азимуты 110-000)",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 110,
+          "endAzimuth": 0
+        },
         "inKta": true
       }
     ]
