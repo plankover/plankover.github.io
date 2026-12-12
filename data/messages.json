@@ -51547,22 +51547,36 @@
     "chatId": -1003822338715,
     "messageId": 6169,
     "timestamp": "2026-12-12T10:01:15+00:00",
-    "text": "🔴🛩️ Геленджик, URKG",
-    "entities": [],
+    "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км\nКОВЕР НОВОРОССИЙСК АЭР. ГЕЛЕНДЖИК ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС.",
+    "entities": [
+      {
+        "offset": 46,
+        "length": 62,
+        "type": "blockquote"
+      }
+    ],
     "sourceUrl": "https://t.me/PlanKoverTDay/6169",
     "events": [
       {
-        "id": "3c3f799e8450da07",
+        "id": "aab5a2fa1f73136b",
         "action": "ADD",
-        "name": "Геленджик",
-        "icao": "URKG",
-        "kind": "airport",
+        "name": "Новороссийск",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 30.0,
         "messageTimestamp": "2026-12-12T10:01:15+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6169",
-        "text": "🔴🛩️ Геленджик, URKG",
-        "inKta": true
+        "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
+        "affectedAirports": [
+          {
+            "name": "Геленджик",
+            "icao": "URKG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "notamText": "КОВЕР НОВОРОССИЙСК АЭР. ГЕЛЕНДЖИК ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС."
       }
     ]
   }
