@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:02:20.669360+00:00",
+  "updatedAt": "2026-12-12T01:10:35.677836+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -123,30 +123,6 @@
       "lon": 33.2537994
     },
     {
-      "id": "566427c67fd0b230",
-      "action": "ADD",
-      "name": "Дзержинск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 20.0,
-      "messageTimestamp": "2026-12-11T18:41:15+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6159",
-      "text": "🔴 Дзержинск (🟡🛩️ Нижний Новгород - Стригино, UWGG) / 20 км ",
-      "affectedAirports": [
-        {
-          "name": "Стригино",
-          "icao": "UWGG",
-          "kind": "airport",
-          "lat": 56.2295198,
-          "lon": 43.7840064
-        }
-      ],
-      "inKta": false,
-      "lat": 56.2382157,
-      "lon": 43.4617405
-    },
-    {
       "id": "13ad65649ef2d9ac",
       "action": "ADD",
       "name": "Саваслейка",
@@ -192,22 +168,6 @@
       "lon": 41.4156192
     },
     {
-      "id": "07bb28f2b2ae4b0d",
-      "action": "ADD",
-      "name": "Южный",
-      "icao": "UUBI",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-11T19:01:37+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6160",
-      "text": "🔴🛩️ Иваново - Южный, UUBI / 50 км",
-      "inKta": true,
-      "notamText": "КОВЕР ИВАНОВО ЮЖНЫЙ",
-      "lat": 56.941138,
-      "lon": 40.9389727
-    },
-    {
       "id": "5f90ebb4e6b11edc",
       "action": "ADD",
       "name": "Туношна",
@@ -221,21 +181,6 @@
       "inKta": true,
       "lat": 57.5604597,
       "lon": 40.1579512
-    },
-    {
-      "id": "072adfc97b376713",
-      "action": "ADD",
-      "name": "Стригино",
-      "icao": "UWGG",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-11T22:50:32+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6165",
-      "text": "🔴🛩️ Нижний Новгород - Стригино, UWGG / 70 км",
-      "inKta": true,
-      "lat": 56.2295198,
-      "lon": 43.7840064
     }
   ],
   "forecasts": []
