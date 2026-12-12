@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-12-12T15:30:52.804219+00:00",
+  "updatedAt": "2026-12-12T19:54:19.662987+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [],
+  "restrictions": [
+    {
+      "id": "232d8c9be733b74a",
+      "action": "ADD",
+      "name": "Геленджик",
+      "icao": "URKG",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-12T19:53:24+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6176",
+      "text": "🔴🛩️ Геленджик, URKG",
+      "inKta": true,
+      "lat": 44.58209,
+      "lon": 38.01248
+    },
+    {
+      "id": "815d08afac0b1b87",
+      "action": "ADD",
+      "name": "Грабцево",
+      "icao": "UUBC",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-12T19:53:37+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6177",
+      "text": "🔴🛩️ Калуга - Грабцево, UUBC",
+      "inKta": true,
+      "lat": 54.5488708,
+      "lon": 36.3697725
+    }
+  ],
   "forecasts": []
 }
