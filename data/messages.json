@@ -51844,5 +51844,97 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6179,
+    "timestamp": "2026-12-12T20:18:26+00:00",
+    "text": "🟢🛩️ Калуга - Грабцево, UUBC  \n🟢 а/д Клоково, Тула \n🟢 а/д Дягилево, Рязань \n🟢🛩️ Домодедово, UUDD",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6179",
+    "events": [
+      {
+        "id": "f1269d881a0b99a7",
+        "action": "REMOVE",
+        "name": "Грабцево",
+        "icao": "UUBC",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-12T20:18:26+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6179",
+        "text": "🟢🛩️ Калуга - Грабцево, UUBC ",
+        "inKta": true
+      },
+      {
+        "id": "a60cdf8349051b35",
+        "action": "REMOVE",
+        "name": "Клоково, Тула",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-12T20:18:26+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6179",
+        "text": "🟢 а/д Клоково, Тула ",
+        "inKta": false
+      },
+      {
+        "id": "658030beab10edfd",
+        "action": "REMOVE",
+        "name": "Дягилево, Рязань",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-12T20:18:26+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6179",
+        "text": "🟢 а/д Дягилево, Рязань ",
+        "inKta": false
+      },
+      {
+        "id": "f5d66c82a7d96d79",
+        "action": "REMOVE",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-12T20:18:26+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6179",
+        "text": "🟢🛩️ Домодедово, UUDD",
+        "inKta": true
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6180,
+    "timestamp": "2026-12-12T20:19:55+00:00",
+    "text": "🟢 Новороссийск (🛩️ Геленджик, URKG)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6180",
+    "events": [
+      {
+        "id": "1d9ec27c16cc3208",
+        "action": "REMOVE",
+        "name": "Новороссийск",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-12T20:19:55+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6180",
+        "text": "🟢 Новороссийск (🛩️ Геленджик, URKG)",
+        "affectedAirports": [
+          {
+            "name": "Геленджик",
+            "icao": "URKG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]
