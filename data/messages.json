@@ -51632,5 +51632,28 @@
         "notamText": "КОВЕР ТУАПСЕ (АГОЙ). ПРИЛЕТ НА/ВЫЛЕТ С АЭР ПАШКОВСКИЙ И ГЕЛЕНДЖИК ОБЕСПЕ4ИВАЕТСЯ ВЕКТОРЕНИЕМ"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6172,
+    "timestamp": "2026-12-12T14:10:56+00:00",
+    "text": "🔴🛩️ Калуга - Грабцево, UUBC",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6172",
+    "events": [
+      {
+        "id": "0fdfa40e14aff739",
+        "action": "ADD",
+        "name": "Грабцево",
+        "icao": "UUBC",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-12T14:10:56+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6172",
+        "text": "🔴🛩️ Калуга - Грабцево, UUBC",
+        "inKta": true
+      }
+    ]
   }
 ]
