@@ -51691,5 +51691,28 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6174,
+    "timestamp": "2026-12-12T15:28:20+00:00",
+    "text": "🟢 а/д Клоково, Тула",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6174",
+    "events": [
+      {
+        "id": "c02a0f99fca6cfaa",
+        "action": "REMOVE",
+        "name": "Клоково, Тула",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-12T15:28:20+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6174",
+        "text": "🟢 а/д Клоково, Тула",
+        "inKta": false
+      }
+    ]
   }
 ]
