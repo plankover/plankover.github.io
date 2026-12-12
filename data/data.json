@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-12T14:12:20.797471+00:00",
+  "updatedAt": "2026-12-12T14:18:22.449373+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "0668ed4e7e8f944b",
-      "action": "ADD",
-      "name": "Агой",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 30.0,
-      "messageTimestamp": "2026-12-12T13:20:20+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6171",
-      "text": "🔴 Агой / 30 км",
-      "inKta": false,
-      "notamText": "КОВЕР ТУАПСЕ (АГОЙ). ПРИЛЕТ НА/ВЫЛЕТ С АЭР ПАШКОВСКИЙ И ГЕЛЕНДЖИК ОБЕСПЕ4ИВАЕТСЯ ВЕКТОРЕНИЕМ",
-      "lat": 44.1454417,
-      "lon": 39.0380211
-    },
     {
       "id": "0fdfa40e14aff739",
       "action": "ADD",
