@@ -1,32 +1,6 @@
 {
-  "updatedAt": "2026-12-12T10:10:39.044118+00:00",
+  "updatedAt": "2026-12-12T12:10:44.251373+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [
-    {
-      "id": "aab5a2fa1f73136b",
-      "action": "ADD",
-      "name": "Новороссийск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 30.0,
-      "messageTimestamp": "2026-12-12T10:01:15+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6169",
-      "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
-      "affectedAirports": [
-        {
-          "name": "Геленджик",
-          "icao": "URKG",
-          "kind": "airport",
-          "lat": 44.58209,
-          "lon": 38.01248
-        }
-      ],
-      "inKta": false,
-      "notamText": "КОВЕР НОВОРОССИЙСК АЭР. ГЕЛЕНДЖИК ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС.",
-      "lat": 44.7239578,
-      "lon": 37.7690711
-    }
-  ],
+  "restrictions": [],
   "forecasts": []
 }

@@ -51579,5 +51579,28 @@
         "notamText": "КОВЕР НОВОРОССИЙСК АЭР. ГЕЛЕНДЖИК ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС."
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6170,
+    "timestamp": "2026-12-12T12:09:51+00:00",
+    "text": "🟢🛩️ Геленджик, URKG",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6170",
+    "events": [
+      {
+        "id": "13f8605a430eb615",
+        "action": "REMOVE",
+        "name": "Геленджик",
+        "icao": "URKG",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-12T12:09:51+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6170",
+        "text": "🟢🛩️ Геленджик, URKG",
+        "inKta": true
+      }
+    ]
   }
 ]
