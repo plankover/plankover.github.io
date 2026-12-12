@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T22:50:37.434189+00:00",
+  "updatedAt": "2026-12-12T00:02:20.669360+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -61,26 +61,6 @@
       "inKta": false,
       "lat": 54.6571958,
       "lon": 39.6308884
-    },
-    {
-      "id": "1c3c14d448206675",
-      "action": "ADD",
-      "name": "Домодедово",
-      "icao": "UUDD",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-11T18:24:13+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6158",
-      "text": "🟡🛩️ Домодедово, UUDD / 100 км (азимуты 090-270)",
-      "sector": {
-        "radiusKm": 100.0,
-        "startAzimuth": 90,
-        "endAzimuth": 270
-      },
-      "inKta": true,
-      "lat": 55.4087122,
-      "lon": 37.9094307
     },
     {
       "id": "89985962c69fce4d",
@@ -241,26 +221,6 @@
       "inKta": true,
       "lat": 57.5604597,
       "lon": 40.1579512
-    },
-    {
-      "id": "86e887ffc3c28477",
-      "action": "ADD",
-      "name": "Внуково",
-      "icao": "UUWW",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-11T22:49:28+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6164",
-      "text": "🔄🟡🛩️ Москва - Внуково, UUWW / 100 км (азимуты 150-350)",
-      "sector": {
-        "radiusKm": 100.0,
-        "startAzimuth": 150,
-        "endAzimuth": 350
-      },
-      "inKta": true,
-      "lat": 55.5995278,
-      "lon": 37.2735752
     },
     {
       "id": "072adfc97b376713",
