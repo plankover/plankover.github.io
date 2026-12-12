@@ -1,22 +1,7 @@
 {
-  "updatedAt": "2026-12-12T01:10:35.677836+00:00",
+  "updatedAt": "2026-12-12T03:06:31.480860+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "cde9b86b713a5c1c",
-      "action": "ADD",
-      "name": "Грабцево",
-      "icao": "UUBC",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-11T12:56:16+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6142",
-      "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
-      "inKta": true,
-      "lat": 54.5488708,
-      "lon": 36.3697725
-    },
     {
       "id": "f6a2e1076f846e6b",
       "action": "ADD",
@@ -166,21 +151,6 @@
       "inKta": false,
       "lat": 56.1167205,
       "lon": 41.4156192
-    },
-    {
-      "id": "5f90ebb4e6b11edc",
-      "action": "ADD",
-      "name": "Туношна",
-      "icao": "UUDL",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-11T19:53:45+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6161",
-      "text": "🔴🛩️ Ярославль - Туношна, UUDL / 50 км",
-      "inKta": true,
-      "lat": 57.5604597,
-      "lon": 40.1579512
     }
   ],
   "forecasts": []
