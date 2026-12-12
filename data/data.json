@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-12T12:10:44.251373+00:00",
+  "updatedAt": "2026-12-12T13:20:37.752991+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [],
+  "restrictions": [
+    {
+      "id": "caedb28933965a5b",
+      "action": "ADD",
+      "name": "Сочи",
+      "icao": "URSS",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-12T13:20:20+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6171",
+      "text": "❔🔴🛩️ Сочи, URSS",
+      "inKta": true,
+      "uncertain": true,
+      "lat": 43.4439715,
+      "lon": 39.9400928
+    }
+  ],
   "forecasts": []
 }
