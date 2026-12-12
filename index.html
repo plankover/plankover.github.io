@@ -441,10 +441,12 @@
   const regionBoundariesLayer = L.geoJSON(regionBoundaryFeatures, {
     pane: "regionBoundariesPane",
     interactive: false,
+    // Retain more vertices when Leaflet renders the administrative outlines.
+    smoothFactor: 0.5,
     style: {
-      color: "#35d68a",
-      weight: 2,
-      opacity: 0.9,
+      color: "#78845a",
+      weight: 1.8,
+      opacity: 0.72,
       fill: false,
       fillOpacity: 0
     }
@@ -1206,10 +1208,12 @@
         {
           pane: "regionBoundariesPane",
           interactive: false,
+          // Match the live map's less-simplified, muted military-olive outlines.
+          smoothFactor: 0.5,
           style: {
-            color: "#35d68a",
-            weight: 2,
-            opacity: 0.9,
+            color: "#78845a",
+            weight: 1.8,
+            opacity: 0.72,
             fill: false,
             fillOpacity: 0
           }
