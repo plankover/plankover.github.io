@@ -51542,5 +51542,28 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6168"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6169,
+    "timestamp": "2026-12-12T10:01:15+00:00",
+    "text": "🔴🛩️ Геленджик, URKG",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6169",
+    "events": [
+      {
+        "id": "3c3f799e8450da07",
+        "action": "ADD",
+        "name": "Геленджик",
+        "icao": "URKG",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-12T10:01:15+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6169",
+        "text": "🔴🛩️ Геленджик, URKG",
+        "inKta": true
+      }
+    ]
   }
 ]
