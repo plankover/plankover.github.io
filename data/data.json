@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-12T13:20:37.752991+00:00",
+  "updatedAt": "2026-12-12T13:26:24.845054+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "caedb28933965a5b",
+      "id": "0668ed4e7e8f944b",
       "action": "ADD",
-      "name": "Сочи",
-      "icao": "URSS",
-      "kind": "airport",
+      "name": "Агой",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 30.0,
       "messageTimestamp": "2026-12-12T13:20:20+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6171",
-      "text": "❔🔴🛩️ Сочи, URSS",
-      "inKta": true,
-      "uncertain": true,
-      "lat": 43.4439715,
-      "lon": 39.9400928
+      "text": "🔴 Агой / 30 км",
+      "inKta": false,
+      "notamText": "КОВЕР ТУАПСЕ (АГОЙ). ПРИЛЕТ НА/ВЫЛЕТ С АЭР ПАШКОВСКИЙ И ГЕЛЕНДЖИК ОБЕСПЕ4ИВАЕТСЯ ВЕКТОРЕНИЕМ",
+      "lat": 44.1454417,
+      "lon": 39.0380211
     }
   ],
   "forecasts": []

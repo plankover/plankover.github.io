@@ -51607,23 +51607,29 @@
     "chatId": -1003822338715,
     "messageId": 6171,
     "timestamp": "2026-12-12T13:20:20+00:00",
-    "text": "❔🔴🛩️ Сочи, URSS",
-    "entities": [],
+    "text": "🔴 Агой / 30 км\nКОВЕР ТУАПСЕ (АГОЙ). ПРИЛЕТ НА/ВЫЛЕТ С АЭР ПАШКОВСКИЙ И ГЕЛЕНДЖИК ОБЕСПЕ4ИВАЕТСЯ ВЕКТОРЕНИЕМ",
+    "entities": [
+      {
+        "offset": 16,
+        "length": 92,
+        "type": "blockquote"
+      }
+    ],
     "sourceUrl": "https://t.me/PlanKoverTDay/6171",
     "events": [
       {
-        "id": "caedb28933965a5b",
+        "id": "0668ed4e7e8f944b",
         "action": "ADD",
-        "name": "Сочи",
-        "icao": "URSS",
-        "kind": "airport",
+        "name": "Агой",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 30.0,
         "messageTimestamp": "2026-12-12T13:20:20+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6171",
-        "text": "❔🔴🛩️ Сочи, URSS",
-        "inKta": true,
-        "uncertain": true
+        "text": "🔴 Агой / 30 км",
+        "inKta": false,
+        "notamText": "КОВЕР ТУАПСЕ (АГОЙ). ПРИЛЕТ НА/ВЫЛЕТ С АЭР ПАШКОВСКИЙ И ГЕЛЕНДЖИК ОБЕСПЕ4ИВАЕТСЯ ВЕКТОРЕНИЕМ"
       }
     ]
   }
