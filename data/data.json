@@ -1,36 +1,75 @@
 {
-  "updatedAt": "2026-12-12T19:54:19.662987+00:00",
+  "updatedAt": "2026-12-12T19:56:21.414202+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "232d8c9be733b74a",
+      "id": "6e844f12a47f2ee7",
       "action": "ADD",
-      "name": "Геленджик",
-      "icao": "URKG",
-      "kind": "airport",
+      "name": "Новороссийск",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 30.0,
       "messageTimestamp": "2026-12-12T19:53:24+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6176",
-      "text": "🔴🛩️ Геленджик, URKG",
-      "inKta": true,
-      "lat": 44.58209,
-      "lon": 38.01248
+      "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
+      "affectedAirports": [
+        {
+          "name": "Геленджик",
+          "icao": "URKG",
+          "kind": "airport",
+          "lat": 44.58209,
+          "lon": 38.01248
+        }
+      ],
+      "inKta": false,
+      "lat": 44.7239578,
+      "lon": 37.7690711
     },
     {
-      "id": "815d08afac0b1b87",
+      "id": "fd6f2331afbd5f3e",
       "action": "ADD",
       "name": "Грабцево",
       "icao": "UUBC",
       "kind": "airport",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 70.0,
       "messageTimestamp": "2026-12-12T19:53:37+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6177",
-      "text": "🔴🛩️ Калуга - Грабцево, UUBC",
+      "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
       "inKta": true,
       "lat": 54.5488708,
       "lon": 36.3697725
+    },
+    {
+      "id": "3be35fc6d4b44b19",
+      "action": "ADD",
+      "name": "Клоково, Тула",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-12T19:53:37+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6177",
+      "text": "🔴 а/д Клоково, Тула / 70 км",
+      "inKta": false,
+      "lat": 54.2418249,
+      "lon": 37.6000197
+    },
+    {
+      "id": "f573d408e46bcdd0",
+      "action": "ADD",
+      "name": "Дягилево, Рязань",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-12T19:53:37+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6177",
+      "text": "🔴 а/д Дягилево, Рязань / 70 км",
+      "inKta": false,
+      "lat": 54.6571958,
+      "lon": 39.6308884
     }
   ],
   "forecasts": []
