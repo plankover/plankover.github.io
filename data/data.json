@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:18:28.031111+00:00",
+  "updatedAt": "2026-12-13T20:20:39.122302+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -90,6 +90,26 @@
       "inKta": true,
       "lat": 55.5995278,
       "lon": 37.2735752
+    },
+    {
+      "id": "1b8f8d08cd6ffac1",
+      "action": "ADD",
+      "name": "Домодедово",
+      "icao": "UUDD",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-13T20:16:40+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6188",
+      "text": "🟡🛩️ Москва - Домодедово, UUDD / 100 км (азимуты 090-270)",
+      "sector": {
+        "radiusKm": 100.0,
+        "startAzimuth": 90,
+        "endAzimuth": 270
+      },
+      "inKta": true,
+      "lat": 55.4087122,
+      "lon": 37.9094307
     }
   ],
   "forecasts": []
