@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:22:29.916492+00:00",
+  "updatedAt": "2026-12-13T23:36:22.300582+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -263,6 +263,21 @@
       "inKta": true,
       "lat": 55.6074098,
       "lon": 49.2855138
+    },
+    {
+      "id": "8e7dd4262964669a",
+      "action": "ADD",
+      "name": "Бегишево",
+      "icao": "UWKE",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-13T23:36:12+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6201",
+      "text": "🔴🛩️ Нижнекамск - Бегишево, UWKE",
+      "inKta": true,
+      "lat": 55.5655378,
+      "lon": 52.0988028
     }
   ],
   "forecasts": []
