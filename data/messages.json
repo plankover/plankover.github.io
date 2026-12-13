@@ -52211,21 +52211,21 @@
     "chatId": -1003822338715,
     "messageId": 6187,
     "timestamp": "2026-12-13T19:28:27+00:00",
-    "text": "🔴🛩️ Москва - Домодедово, UUDD",
+    "text": "🔴🛩️ Москва - Домодедово, UUDD / 20 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6187",
     "events": [
       {
-        "id": "1747ee6666c1a9bd",
+        "id": "c7cc2ffe9ded7622",
         "action": "ADD",
         "name": "Домодедово",
         "icao": "UUDD",
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 20.0,
         "messageTimestamp": "2026-12-13T19:28:27+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6187",
-        "text": "🔴🛩️ Москва - Домодедово, UUDD",
+        "text": "🔴🛩️ Москва - Домодедово, UUDD / 20 км",
         "inKta": true
       }
     ]
