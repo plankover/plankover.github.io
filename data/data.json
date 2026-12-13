@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T22:02:21.756847+00:00",
+  "updatedAt": "2026-12-13T23:06:21.560898+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -203,6 +203,21 @@
       "inKta": false,
       "lat": 55.9287862,
       "lon": 39.6201571
+    },
+    {
+      "id": "4c00999721215908",
+      "action": "ADD",
+      "name": "Чебоксары",
+      "icao": "UWKS",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-13T23:04:22+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6198",
+      "text": "🔴🛩️ Чебоксары, UWKS",
+      "inKta": true,
+      "lat": 56.0880752,
+      "lon": 47.3382761
     }
   ],
   "forecasts": []
