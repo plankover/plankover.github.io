@@ -52328,12 +52328,32 @@
     "chatId": -1003822338715,
     "messageId": 6191,
     "timestamp": "2026-12-13T21:01:57+00:00",
-    "text": "🔴 Сердобск / 50 км",
+    "text": "🔴 Пенза (🛩️ Пенза, UWPP) / 50 км \n🔴 Сердобск / 50 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6191",
     "events": [
       {
-        "id": "844668f721400539",
+        "id": "1bf86e43fea17a2d",
+        "action": "ADD",
+        "name": "Пенза",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-13T21:01:57+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6191",
+        "text": "🔴 Пенза (🛩️ Пенза, UWPP) / 50 км ",
+        "affectedAirports": [
+          {
+            "name": "Пенза",
+            "icao": "UWPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "31546dc4468d6511",
         "action": "ADD",
         "name": "Сердобск",
         "icao": null,
