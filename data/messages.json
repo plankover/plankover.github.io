@@ -52665,5 +52665,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6202,
+    "timestamp": "2026-12-13T23:47:01+00:00",
+    "text": "🔴🛩️ Ульяновск - Баратаевка, UWLW",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6202",
+    "events": [
+      {
+        "id": "c056f7901c9ac3a5",
+        "action": "ADD",
+        "name": "Баратаевка",
+        "icao": "UWLW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-13T23:47:01+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6202",
+        "text": "🔴🛩️ Ульяновск - Баратаевка, UWLW",
+        "inKta": true
+      }
+    ]
   }
 ]
