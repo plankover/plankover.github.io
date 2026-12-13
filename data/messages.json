@@ -52275,12 +52275,18 @@
     "chatId": -1003822338715,
     "messageId": 6189,
     "timestamp": "2026-12-13T20:45:23+00:00",
-    "text": "🔴🛩️ Волгоград - Гумрак, URWW / 60 км",
-    "entities": [],
+    "text": "🔴🛩️ Волгоград - Гумрак, URWW / 60 км\nКОВЕР ВОЛГОГРАД (ГУМРАК) АЭР. ВОЛГОГРАД (ГУМРАК) ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС.",
+    "entities": [
+      {
+        "offset": 39,
+        "length": 77,
+        "type": "blockquote"
+      }
+    ],
     "sourceUrl": "https://t.me/PlanKoverTDay/6189",
     "events": [
       {
-        "id": "8368de986d30b8d2",
+        "id": "a7bef84a93768a9e",
         "action": "ADD",
         "name": "Гумрак",
         "icao": "URWW",
@@ -52290,7 +52296,8 @@
         "messageTimestamp": "2026-12-13T20:45:23+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6189",
         "text": "🔴🛩️ Волгоград - Гумрак, URWW / 60 км",
-        "inKta": true
+        "inKta": true,
+        "notamText": "КОВЕР ВОЛГОГРАД (ГУМРАК) АЭР. ВОЛГОГРАД (ГУМРАК) ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС."
       }
     ]
   }
