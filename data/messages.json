@@ -52435,21 +52435,33 @@
     "chatId": -1003822338715,
     "messageId": 6194,
     "timestamp": "2026-12-13T21:29:01+00:00",
-    "text": "🔴🛩️ Раменское - Жуковский, UUBW",
+    "text": "🟡🛩️ Домодедово, UUDD (🔴🛩️ Раменское - Жуковский, UUBW) / 100 км (азимуты 030-270)",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6194",
     "events": [
       {
-        "id": "d7498e276af21681",
+        "id": "3286b0320f271cb5",
         "action": "ADD",
-        "name": "Жуковский",
-        "icao": "UUBW",
+        "name": "Домодедово",
+        "icao": "UUDD",
         "kind": "airport",
-        "type": "full",
-        "radiusKm": null,
+        "type": "partial",
+        "radiusKm": 100.0,
         "messageTimestamp": "2026-12-13T21:29:01+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6194",
-        "text": "🔴🛩️ Раменское - Жуковский, UUBW",
+        "text": "🟡🛩️ Домодедово, UUDD (🔴🛩️ Раменское - Жуковский, UUBW) / 100 км (азимуты 030-270)",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 30,
+          "endAzimuth": 270
+        },
+        "affectedAirports": [
+          {
+            "name": "Жуковский",
+            "icao": "UUBW",
+            "kind": "airport"
+          }
+        ],
         "inKta": true
       }
     ]
