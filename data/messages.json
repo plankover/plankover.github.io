@@ -52165,25 +52165,30 @@
     "chatId": -1003822338715,
     "messageId": 6186,
     "timestamp": "2026-12-13T19:19:01+00:00",
-    "text": "🟡🛩️ Москва - Внуково, UUWW\n🟡🛩️ Москва - Домодедово, UUDD / 100 км (азимуты 090-270)",
+    "text": "🟡🛩️ Москва - Внуково, UUWW / 100 км (азимуты 150-330) \n🟡🛩️ Москва - Домодедово, UUDD / 100 км (азимуты 090-270)",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6186",
     "events": [
       {
-        "id": "238767e0ccc0909e",
+        "id": "632e79d3c7cb5919",
         "action": "ADD",
         "name": "Внуково",
         "icao": "UUWW",
         "kind": "airport",
         "type": "partial",
-        "radiusKm": null,
+        "radiusKm": 100.0,
         "messageTimestamp": "2026-12-13T19:19:01+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6186",
-        "text": "🟡🛩️ Москва - Внуково, UUWW",
+        "text": "🟡🛩️ Москва - Внуково, UUWW / 100 км (азимуты 150-330) ",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 150,
+          "endAzimuth": 330
+        },
         "inKta": true
       },
       {
-        "id": "0b68719db6151574",
+        "id": "86ebde8a3c0d4fa6",
         "action": "ADD",
         "name": "Домодедово",
         "icao": "UUDD",
@@ -52198,6 +52203,29 @@
           "startAzimuth": 90,
           "endAzimuth": 270
         },
+        "inKta": true
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6187,
+    "timestamp": "2026-12-13T19:28:27+00:00",
+    "text": "🔴🛩️ Москва - Домодедово, UUDD",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6187",
+    "events": [
+      {
+        "id": "1747ee6666c1a9bd",
+        "action": "ADD",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-13T19:28:27+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6187",
+        "text": "🔴🛩️ Москва - Домодедово, UUDD",
         "inKta": true
       }
     ]
