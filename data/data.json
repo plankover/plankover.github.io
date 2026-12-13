@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-12-13T12:04:20.490724+00:00",
+  "updatedAt": "2026-12-13T18:30:52.035094+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [],
+  "restrictions": [
+    {
+      "id": "6a6f3484728898a2",
+      "action": "ADD",
+      "name": "Грабцево",
+      "icao": "UUBC",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-13T18:28:35+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6184",
+      "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
+      "inKta": true,
+      "lat": 54.5488708,
+      "lon": 36.3697725
+    },
+    {
+      "id": "2df9806d7b55d431",
+      "action": "ADD",
+      "name": "Клоково, Тула",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-13T18:28:35+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6184",
+      "text": "🔴 а/д Клоково, Тула / 70 км",
+      "inKta": false,
+      "lat": 54.2418249,
+      "lon": 37.6000197
+    }
+  ],
   "forecasts": []
 }
