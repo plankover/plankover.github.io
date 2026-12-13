@@ -52465,5 +52465,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6195,
+    "timestamp": "2026-12-13T21:40:51+00:00",
+    "text": "🔴 Шатура / 20 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6195",
+    "events": [
+      {
+        "id": "9381c8fbfae70549",
+        "action": "ADD",
+        "name": "Шатура",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 20.0,
+        "messageTimestamp": "2026-12-13T21:40:51+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6195",
+        "text": "🔴 Шатура / 20 км",
+        "inKta": false
+      }
+    ]
   }
 ]

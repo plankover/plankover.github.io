@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:36:24.855386+00:00",
+  "updatedAt": "2026-12-13T21:42:23.139089+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -158,6 +158,21 @@
       ],
       "lat": 55.4087122,
       "lon": 37.9094307
+    },
+    {
+      "id": "9381c8fbfae70549",
+      "action": "ADD",
+      "name": "Шатура",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 20.0,
+      "messageTimestamp": "2026-12-13T21:40:51+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6195",
+      "text": "🔴 Шатура / 20 км",
+      "inKta": false,
+      "lat": 55.578403,
+      "lon": 39.5437584
     }
   ],
   "forecasts": []
