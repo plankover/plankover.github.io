@@ -52389,5 +52389,46 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6193,
+    "timestamp": "2026-12-13T21:24:04+00:00",
+    "text": "🟢🛩️ Москва - Домодедово, UUDD\n\nСохраняется:\n\n🟡🛩️ Москва - Домодедово, UUDD / 100 км (азимуты 090-270)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6193",
+    "events": [
+      {
+        "id": "1e18d06a6d129038",
+        "action": "REMOVE",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-13T21:24:04+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6193",
+        "text": "🟢🛩️ Москва - Домодедово, UUDD",
+        "inKta": true
+      },
+      {
+        "id": "0c1cd13ed375fc6c",
+        "action": "ADD",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-13T21:24:04+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6193",
+        "text": "🟡🛩️ Москва - Домодедово, UUDD / 100 км (азимуты 090-270)",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 90,
+          "endAzimuth": 270
+        },
+        "inKta": true
+      }
+    ]
   }
 ]

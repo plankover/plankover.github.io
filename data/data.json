@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:12:22.056995+00:00",
+  "updatedAt": "2026-12-13T21:24:21.292698+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -92,41 +92,6 @@
       "lon": 37.2735752
     },
     {
-      "id": "1b8f8d08cd6ffac1",
-      "action": "ADD",
-      "name": "Домодедово",
-      "icao": "UUDD",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-13T20:16:40+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6188",
-      "text": "🟡🛩️ Москва - Домодедово, UUDD / 100 км (азимуты 090-270)",
-      "sector": {
-        "radiusKm": 100.0,
-        "startAzimuth": 90,
-        "endAzimuth": 270
-      },
-      "inKta": true,
-      "lat": 55.4087122,
-      "lon": 37.9094307
-    },
-    {
-      "id": "286b454589d46bdf",
-      "action": "ADD",
-      "name": "Домодедово",
-      "icao": "UUDD",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 20.0,
-      "messageTimestamp": "2026-12-13T21:01:44+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6190",
-      "text": "🔴🛩️ Домодедово, UUDD / 20 км",
-      "inKta": true,
-      "lat": 55.4087122,
-      "lon": 37.9094307
-    },
-    {
       "id": "1bf86e43fea17a2d",
       "action": "ADD",
       "name": "Пенза",
@@ -164,6 +129,26 @@
       "inKta": false,
       "lat": 52.4559067,
       "lon": 44.2029162
+    },
+    {
+      "id": "0c1cd13ed375fc6c",
+      "action": "ADD",
+      "name": "Домодедово",
+      "icao": "UUDD",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-13T21:24:04+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6193",
+      "text": "🟡🛩️ Москва - Домодедово, UUDD / 100 км (азимуты 090-270)",
+      "sector": {
+        "radiusKm": 100.0,
+        "startAzimuth": 90,
+        "endAzimuth": 270
+      },
+      "inKta": true,
+      "lat": 55.4087122,
+      "lon": 37.9094307
     }
   ],
   "forecasts": []
