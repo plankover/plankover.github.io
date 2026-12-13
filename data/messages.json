@@ -52366,5 +52366,28 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6192,
+    "timestamp": "2026-12-13T21:11:45+00:00",
+    "text": "🟢🛩️ Волгоград - Гумрак, URWW",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6192",
+    "events": [
+      {
+        "id": "b76851c06c457571",
+        "action": "REMOVE",
+        "name": "Гумрак",
+        "icao": "URWW",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-13T21:11:45+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6192",
+        "text": "🟢🛩️ Волгоград - Гумрак, URWW",
+        "inKta": true
+      }
+    ]
   }
 ]
