@@ -52305,21 +52305,21 @@
     "chatId": -1003822338715,
     "messageId": 6190,
     "timestamp": "2026-12-13T21:01:44+00:00",
-    "text": "🔴🛩️ Домодедово, UUDD",
+    "text": "🔴🛩️ Домодедово, UUDD / 20 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6190",
     "events": [
       {
-        "id": "960858e539132720",
+        "id": "286b454589d46bdf",
         "action": "ADD",
         "name": "Домодедово",
         "icao": "UUDD",
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 20.0,
         "messageTimestamp": "2026-12-13T21:01:44+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6190",
-        "text": "🔴🛩️ Домодедово, UUDD",
+        "text": "🔴🛩️ Домодедово, UUDD / 20 км",
         "inKta": true
       }
     ]
