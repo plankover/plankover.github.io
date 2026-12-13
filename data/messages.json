@@ -52488,5 +52488,77 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6196,
+    "timestamp": "2026-12-13T22:01:48+00:00",
+    "text": "🟢 Шатура",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6196",
+    "events": [
+      {
+        "id": "85f0ce96bcb67efc",
+        "action": "REMOVE",
+        "name": "Шатура",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-13T22:01:48+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6196",
+        "text": "🟢 Шатура",
+        "inKta": false
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6197,
+    "timestamp": "2026-12-13T22:02:06+00:00",
+    "text": "🔴 а/д Семязино, Владимир / 30 км\n🔴 а/д Киржач / 30 км\n🔴 Костерёво / 30 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6197",
+    "events": [
+      {
+        "id": "043505debe63b7c8",
+        "action": "ADD",
+        "name": "Семязино, Владимир",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-13T22:02:06+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6197",
+        "text": "🔴 а/д Семязино, Владимир / 30 км",
+        "inKta": false
+      },
+      {
+        "id": "696bf9f0fa2e7f73",
+        "action": "ADD",
+        "name": "Киржач",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-13T22:02:06+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6197",
+        "text": "🔴 а/д Киржач / 30 км",
+        "inKta": false
+      },
+      {
+        "id": "a8df5c191c9b3a04",
+        "action": "ADD",
+        "name": "Костерёво",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-13T22:02:06+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6197",
+        "text": "🔴 Костерёво / 30 км",
+        "inKta": false
+      }
+    ]
   }
 ]
