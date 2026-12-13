@@ -52122,21 +52122,41 @@
     "chatId": -1003822338715,
     "messageId": 6185,
     "timestamp": "2026-12-13T19:18:28+00:00",
-    "text": "🔴🛩️ Геленджик, URKG",
+    "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км\n🔴🛩️ Геленджик, URKG / 30 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6185",
     "events": [
       {
-        "id": "6af4dc1d195aaece",
+        "id": "122dd44d0157eb50",
+        "action": "ADD",
+        "name": "Новороссийск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-13T19:18:28+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6185",
+        "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
+        "affectedAirports": [
+          {
+            "name": "Геленджик",
+            "icao": "URKG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "0c6766c0847ba599",
         "action": "ADD",
         "name": "Геленджик",
         "icao": "URKG",
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 30.0,
         "messageTimestamp": "2026-12-13T19:18:28+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6185",
-        "text": "🔴🛩️ Геленджик, URKG",
+        "text": "🔴🛩️ Геленджик, URKG / 30 км",
         "inKta": true
       }
     ]
@@ -52145,12 +52165,12 @@
     "chatId": -1003822338715,
     "messageId": 6186,
     "timestamp": "2026-12-13T19:19:01+00:00",
-    "text": "🟡🛩️ Москва - Внуково, UUWW\n🟡🛩️ Москва - Домодедово, UUDD",
+    "text": "🟡🛩️ Москва - Внуково, UUWW\n🟡🛩️ Москва - Домодедово, UUDD / 100 км (азимуты 090-270)",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6186",
     "events": [
       {
-        "id": "e9ec99e9b714f0e2",
+        "id": "238767e0ccc0909e",
         "action": "ADD",
         "name": "Внуково",
         "icao": "UUWW",
@@ -52163,16 +52183,21 @@
         "inKta": true
       },
       {
-        "id": "8439fe893dc2d241",
+        "id": "0b68719db6151574",
         "action": "ADD",
         "name": "Домодедово",
         "icao": "UUDD",
         "kind": "airport",
         "type": "partial",
-        "radiusKm": null,
+        "radiusKm": 100.0,
         "messageTimestamp": "2026-12-13T19:19:01+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6186",
-        "text": "🟡🛩️ Москва - Домодедово, UUDD",
+        "text": "🟡🛩️ Москва - Домодедово, UUDD / 100 км (азимуты 090-270)",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 90,
+          "endAzimuth": 270
+        },
         "inKta": true
       }
     ]
