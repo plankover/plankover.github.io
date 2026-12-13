@@ -51979,5 +51979,107 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6182,
+    "timestamp": "2026-12-13T12:02:52+00:00",
+    "text": "⬜️Аэропорт ГЕЛЕНДЖИК\n\n✈️СНЯТЫ временные ограничения на прием и выпуск воздушных судов. \n\n✈️Ограничения вводили для обеспечения безопасности полетов.\n\n✈Говорит Росавиация | MAX",
+    "entities": [
+      {
+        "offset": 11,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 24,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 30,
+        "length": 22,
+        "type": "bold"
+      },
+      {
+        "offset": 30,
+        "length": 9,
+        "type": "italic"
+      },
+      {
+        "offset": 91,
+        "length": 57,
+        "type": "italic"
+      },
+      {
+        "offset": 151,
+        "length": 18,
+        "type": "text_link",
+        "url": "https://t.me/favt_ru"
+      },
+      {
+        "offset": 172,
+        "length": 3,
+        "type": "text_link",
+        "url": "https://max.ru/favt_info"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6182",
+    "events": [
+      {
+        "id": "c966860057179451",
+        "action": "REMOVE",
+        "name": "ГЕЛЕНДЖИК",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "messageTimestamp": "2026-12-13T12:02:52+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6182",
+        "text": "⬜️Аэропорт ГЕЛЕНДЖИК"
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6183,
+    "timestamp": "2026-12-13T12:03:14+00:00",
+    "text": "🟢 Новороссийск (🛩️ Геленджик, URKG) \n🟢🛩️ Геленджик, URKG",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6183",
+    "events": [
+      {
+        "id": "dfff69ab5885d1b1",
+        "action": "REMOVE",
+        "name": "Новороссийск",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-13T12:03:14+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6183",
+        "text": "🟢 Новороссийск (🛩️ Геленджик, URKG) ",
+        "affectedAirports": [
+          {
+            "name": "Геленджик",
+            "icao": "URKG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "5733c656c7622ec2",
+        "action": "REMOVE",
+        "name": "Геленджик",
+        "icao": "URKG",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-13T12:03:14+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6183",
+        "text": "🟢🛩️ Геленджик, URKG",
+        "inKta": true
+      }
+    ]
   }
 ]
