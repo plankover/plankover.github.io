@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:24:21.292698+00:00",
+  "updatedAt": "2026-12-13T21:30:52.399622+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -149,6 +149,21 @@
       "inKta": true,
       "lat": 55.4087122,
       "lon": 37.9094307
+    },
+    {
+      "id": "d7498e276af21681",
+      "action": "ADD",
+      "name": "Жуковский",
+      "icao": "UUBW",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-13T21:29:01+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6194",
+      "text": "🔴🛩️ Раменское - Жуковский, UUBW",
+      "inKta": true,
+      "lat": 55.5496554,
+      "lon": 38.1547897
     }
   ],
   "forecasts": []
