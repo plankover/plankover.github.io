@@ -52780,5 +52780,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6207,
+    "timestamp": "2026-12-14T02:25:46+00:00",
+    "text": "🟢🛩️ Пенза, UWPP",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6207",
+    "events": [
+      {
+        "id": "b9b9a0f6ae87485b",
+        "action": "REMOVE",
+        "name": "Пенза",
+        "icao": "UWPP",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-14T02:25:46+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6207",
+        "text": "🟢🛩️ Пенза, UWPP",
+        "inKta": true
+      }
+    ]
   }
 ]
