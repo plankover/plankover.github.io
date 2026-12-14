@@ -53150,5 +53150,22 @@
         "snapshot": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6218,
+    "timestamp": "2026-12-14T10:07:29+00:00",
+    "text": "✅ Ранее объявленные",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6218",
+    "events": [
+      {
+        "id": "08a4932a808d7a1a",
+        "action": "CLEAR",
+        "messageTimestamp": "2026-12-14T10:07:29+00:00",
+        "text": "✅ Ранее объявленные",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6218"
+      }
+    ]
   }
 ]
