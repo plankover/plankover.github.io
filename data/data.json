@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T04:16:29.346038+00:00",
+  "updatedAt": "2026-12-14T04:44:29.769712+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -159,51 +159,6 @@
       "inKta": true,
       "lat": 55.5496554,
       "lon": 38.1547897
-    },
-    {
-      "id": "5cb04f6cb89a209c",
-      "action": "ADD",
-      "name": "Казань",
-      "icao": "UWKD",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-13T23:21:25+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6200",
-      "text": "🔴🛩️ Казань, UWKD",
-      "inKta": true,
-      "lat": 55.6074098,
-      "lon": 49.2855138
-    },
-    {
-      "id": "8e7dd4262964669a",
-      "action": "ADD",
-      "name": "Бегишево",
-      "icao": "UWKE",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-13T23:36:12+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6201",
-      "text": "🔴🛩️ Нижнекамск - Бегишево, UWKE",
-      "inKta": true,
-      "lat": 55.5655378,
-      "lon": 52.0988028
-    },
-    {
-      "id": "daa6f314e2026c5a",
-      "action": "ADD",
-      "name": "Бугульма",
-      "icao": "UWKB",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-14T00:19:06+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6203",
-      "text": "🔴🛩️ Бугульма, UWKB",
-      "inKta": true,
-      "lat": 54.6375722,
-      "lon": 52.7976418
     },
     {
       "id": "4a66730188117d4a",
