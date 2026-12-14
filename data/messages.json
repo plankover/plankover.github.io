@@ -52716,21 +52716,21 @@
     "chatId": -1003822338715,
     "messageId": 6204,
     "timestamp": "2026-12-14T00:58:07+00:00",
-    "text": "🔴🛩️ Ижевск - Ижевск, USII",
+    "text": "🟢🛩️ Ижевск, USII",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6204",
     "events": [
       {
-        "id": "4a66730188117d4a",
-        "action": "ADD",
+        "id": "9bfd00b1c01b78a1",
+        "action": "REMOVE",
         "name": "Ижевск",
         "icao": "USII",
         "kind": "airport",
-        "type": "full",
+        "type": null,
         "radiusKm": null,
         "messageTimestamp": "2026-12-14T00:58:07+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6204",
-        "text": "🔴🛩️ Ижевск - Ижевск, USII",
+        "text": "🟢🛩️ Ижевск, USII",
         "inKta": true
       }
     ]
