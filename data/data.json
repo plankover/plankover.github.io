@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:10:36.484827+00:00",
+  "updatedAt": "2026-12-14T03:24:21.956663+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -219,21 +219,6 @@
       "inKta": true,
       "lat": 55.5655378,
       "lon": 52.0988028
-    },
-    {
-      "id": "c056f7901c9ac3a5",
-      "action": "ADD",
-      "name": "Баратаевка",
-      "icao": "UWLW",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-13T23:47:01+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6202",
-      "text": "🔴🛩️ Ульяновск - Баратаевка, UWLW",
-      "inKta": true,
-      "lat": 54.2690213,
-      "lon": 48.2248287
     },
     {
       "id": "daa6f314e2026c5a",
