@@ -52785,5 +52785,56 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6205"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6206,
+    "timestamp": "2026-12-14T01:51:24+00:00",
+    "text": "▫️Аэропорт КИРОВ (Победилово)\n\n✈️ВВЕДЕНЫ временные ограниченияна прием и выпуск воздушных судов.\n\n✈️Ограничения необходимы для обеспечения безопасности полетов.\n\n✈Говорит Росавиация | MАХ",
+    "entities": [
+      {
+        "offset": 11,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 17,
+        "length": 12,
+        "type": "italic"
+      },
+      {
+        "offset": 33,
+        "length": 46,
+        "type": "bold"
+      },
+      {
+        "offset": 100,
+        "length": 60,
+        "type": "italic"
+      },
+      {
+        "offset": 163,
+        "length": 18,
+        "type": "text_link",
+        "url": "https://t.me/favt_ru"
+      },
+      {
+        "offset": 184,
+        "length": 3,
+        "type": "text_link",
+        "url": "https://max.ru/favt_info"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6206",
+    "events": [
+      {
+        "id": "31a2cd8d6adebdc3",
+        "action": "ADD",
+        "messageTimestamp": "2026-12-14T01:51:24+00:00",
+        "text": "▫️Аэропорт КИРОВ (Победилово)\n\n✈️ВВЕДЕНЫ временные ограниченияна прием и выпуск воздушных судов.\n\n✈️Ограничения необходимы для обеспечения безопасности полетов.\n\n✈Говорит Росавиация | MАХ",
+        "unresolved": true,
+        "sourceUrl": "https://t.me/PlanKoverTDay/6206"
+      }
+    ]
   }
 ]
