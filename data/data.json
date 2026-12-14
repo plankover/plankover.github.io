@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T04:44:29.769712+00:00",
+  "updatedAt": "2026-12-14T05:40:38.863361+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -16,45 +16,6 @@
       "inKta": false,
       "lat": 54.2418249,
       "lon": 37.6000197
-    },
-    {
-      "id": "122dd44d0157eb50",
-      "action": "ADD",
-      "name": "Новороссийск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 30.0,
-      "messageTimestamp": "2026-12-13T19:18:28+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6185",
-      "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
-      "affectedAirports": [
-        {
-          "name": "Геленджик",
-          "icao": "URKG",
-          "kind": "airport",
-          "lat": 44.58209,
-          "lon": 38.01248
-        }
-      ],
-      "inKta": false,
-      "lat": 44.7239578,
-      "lon": 37.7690711
-    },
-    {
-      "id": "0c6766c0847ba599",
-      "action": "ADD",
-      "name": "Геленджик",
-      "icao": "URKG",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 30.0,
-      "messageTimestamp": "2026-12-13T19:18:28+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6185",
-      "text": "🔴🛩️ Геленджик, URKG / 30 км",
-      "inKta": true,
-      "lat": 44.58209,
-      "lon": 38.01248
     },
     {
       "id": "31546dc4468d6511",
