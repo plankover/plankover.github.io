@@ -52588,34 +52588,34 @@
     "chatId": -1003822338715,
     "messageId": 6199,
     "timestamp": "2026-12-13T23:16:20+00:00",
-    "text": "🔴🛩️ Москва - Внуково, UUWW\n🔴🛩️ Москва - Жуковский, UUBW",
+    "text": "🟢🛩️ Москва - Внуково, UUWW\n🟢🛩️ Москва - Жуковский, UUBW",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6199",
     "events": [
       {
-        "id": "f94f89345bcfecaf",
-        "action": "ADD",
+        "id": "dae8b8a5677bd897",
+        "action": "REMOVE",
         "name": "Внуково",
         "icao": "UUWW",
         "kind": "airport",
-        "type": "full",
+        "type": null,
         "radiusKm": null,
         "messageTimestamp": "2026-12-13T23:16:20+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6199",
-        "text": "🔴🛩️ Москва - Внуково, UUWW",
+        "text": "🟢🛩️ Москва - Внуково, UUWW",
         "inKta": true
       },
       {
-        "id": "d93fcd8c5387ac33",
-        "action": "ADD",
+        "id": "01254f7396ed9556",
+        "action": "REMOVE",
         "name": "Жуковский",
         "icao": "UUBW",
         "kind": "airport",
-        "type": "full",
+        "type": null,
         "radiusKm": null,
         "messageTimestamp": "2026-12-13T23:16:20+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6199",
-        "text": "🔴🛩️ Москва - Жуковский, UUBW",
+        "text": "🟢🛩️ Москва - Жуковский, UUBW",
         "inKta": true
       }
     ]
