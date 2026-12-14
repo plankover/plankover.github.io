@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:26:27.240348+00:00",
+  "updatedAt": "2026-12-14T02:52:21.057058+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -196,16 +196,16 @@
       "lon": 47.3382761
     },
     {
-      "id": "f94f89345bcfecaf",
+      "id": "e3116909181c8c97",
       "action": "ADD",
       "name": "Внуково",
       "icao": "UUWW",
       "kind": "airport",
-      "type": "full",
+      "type": "partial",
       "radiusKm": null,
-      "messageTimestamp": "2026-12-13T23:16:20+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6199",
-      "text": "🔴🛩️ Москва - Внуково, UUWW",
+      "messageTimestamp": "2026-12-14T02:49:33+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6208",
+      "text": "🟡🛩️ Москва - Внуково, UUWW",
       "inKta": true,
       "lat": 55.5995278,
       "lon": 37.2735752
