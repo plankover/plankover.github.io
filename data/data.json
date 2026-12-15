@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:24:31.696151+00:00",
+  "updatedAt": "2026-12-15T23:28:20.992107+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -76,6 +76,21 @@
       "inKta": true,
       "lat": 54.5488708,
       "lon": 36.3697725
+    },
+    {
+      "id": "e98b58f73f030f0e",
+      "action": "ADD",
+      "name": "Гумрак",
+      "icao": "URWW",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-15T23:27:34+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6226",
+      "text": "🔴🛩️ Волгоград - Гумрак, URWW",
+      "inKta": true,
+      "lat": 48.7833547,
+      "lon": 44.3472901
     }
   ],
   "forecasts": []
