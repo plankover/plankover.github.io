@@ -53370,5 +53370,67 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6222"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6223,
+    "timestamp": "2026-12-15T13:31:42+00:00",
+    "text": "🟡🛩️ Москва - Внуково, UUWW\n🟡🛩️ Москва - Домодедово, UUDD\n🟡🛩️ Москва - Жуковский, UUBW\n🟡🛩️ Москва - Шереметьево, UUEE",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6223",
+    "events": [
+      {
+        "id": "113217c05e32e5f9",
+        "action": "ADD",
+        "name": "Внуково",
+        "icao": "UUWW",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-15T13:31:42+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6223",
+        "text": "🟡🛩️ Москва - Внуково, UUWW",
+        "inKta": true
+      },
+      {
+        "id": "9579e543471a8090",
+        "action": "ADD",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-15T13:31:42+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6223",
+        "text": "🟡🛩️ Москва - Домодедово, UUDD",
+        "inKta": true
+      },
+      {
+        "id": "dc2c6dd7041c9c06",
+        "action": "ADD",
+        "name": "Жуковский",
+        "icao": "UUBW",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-15T13:31:42+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6223",
+        "text": "🟡🛩️ Москва - Жуковский, UUBW",
+        "inKta": true
+      },
+      {
+        "id": "0f5fd97ceca20dcd",
+        "action": "ADD",
+        "name": "Шереметьево",
+        "icao": "UUEE",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-15T13:31:42+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6223",
+        "text": "🟡🛩️ Москва - Шереметьево, UUEE",
+        "inKta": true
+      }
+    ]
   }
 ]

@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-15T05:01:07.561970+00:00",
+  "updatedAt": "2026-12-15T13:32:22.014764+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [],
+  "restrictions": [
+    {
+      "id": "113217c05e32e5f9",
+      "action": "ADD",
+      "name": "Внуково",
+      "icao": "UUWW",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-15T13:31:42+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6223",
+      "text": "🟡🛩️ Москва - Внуково, UUWW",
+      "inKta": true,
+      "lat": 55.5995278,
+      "lon": 37.2735752
+    },
+    {
+      "id": "9579e543471a8090",
+      "action": "ADD",
+      "name": "Домодедово",
+      "icao": "UUDD",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-15T13:31:42+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6223",
+      "text": "🟡🛩️ Москва - Домодедово, UUDD",
+      "inKta": true,
+      "lat": 55.4087122,
+      "lon": 37.9094307
+    },
+    {
+      "id": "dc2c6dd7041c9c06",
+      "action": "ADD",
+      "name": "Жуковский",
+      "icao": "UUBW",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-15T13:31:42+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6223",
+      "text": "🟡🛩️ Москва - Жуковский, UUBW",
+      "inKta": true,
+      "lat": 55.5496554,
+      "lon": 38.1547897
+    },
+    {
+      "id": "0f5fd97ceca20dcd",
+      "action": "ADD",
+      "name": "Шереметьево",
+      "icao": "UUEE",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-15T13:31:42+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6223",
+      "text": "🟡🛩️ Москва - Шереметьево, UUEE",
+      "inKta": true,
+      "lat": 55.9760876,
+      "lon": 37.4238008
+    }
+  ],
   "forecasts": []
 }
