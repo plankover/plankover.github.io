@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:38:27.134974+00:00",
+  "updatedAt": "2026-12-15T23:50:44.246795+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -136,6 +136,51 @@
       "inKta": true,
       "lat": 51.7139093,
       "lon": 46.1672319
+    },
+    {
+      "id": "8b92f30ab9c56de1",
+      "action": "ADD",
+      "name": "Чкалов",
+      "icao": "UWGG",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-15T23:49:36+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6228",
+      "text": "🔴🛩️ Нижний Новгород - Чкалов, UWGG",
+      "inKta": true,
+      "lat": 56.2295198,
+      "lon": 43.7840064
+    },
+    {
+      "id": "c246a3fd5acce5c0",
+      "action": "ADD",
+      "name": "Донское",
+      "icao": "UUOT",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-15T23:49:36+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6228",
+      "text": "🔴🛩️ Тамбов - Донское, UUOT",
+      "inKta": true,
+      "lat": 52.8060125,
+      "lon": 41.4845129
+    },
+    {
+      "id": "00f43c55ebb9b184",
+      "action": "ADD",
+      "name": "Чебоксары",
+      "icao": "UWKS",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-15T23:49:36+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6228",
+      "text": "🔴🛩️ Чебоксары, UWKS",
+      "inKta": true,
+      "lat": 56.0880752,
+      "lon": 47.3382761
     }
   ],
   "forecasts": []
