@@ -53501,5 +53501,54 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6227,
+    "timestamp": "2026-12-15T23:36:40+00:00",
+    "text": "🔴🛩️ Пенза, UWPP\n🔴🛩️ Самара - Курумоч, UWWW\n🔴🛩️ Саратов - Гагарин, UWSG",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6227",
+    "events": [
+      {
+        "id": "71a22567e5a1c1d0",
+        "action": "ADD",
+        "name": "Пенза",
+        "icao": "UWPP",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-15T23:36:40+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6227",
+        "text": "🔴🛩️ Пенза, UWPP",
+        "inKta": true
+      },
+      {
+        "id": "4edb81ce97c8c335",
+        "action": "ADD",
+        "name": "Курумоч",
+        "icao": "UWWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-15T23:36:40+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6227",
+        "text": "🔴🛩️ Самара - Курумоч, UWWW",
+        "inKta": true
+      },
+      {
+        "id": "a82f8b24a55c6e18",
+        "action": "ADD",
+        "name": "Гагарин",
+        "icao": "UWSG",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-15T23:36:40+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6227",
+        "text": "🔴🛩️ Саратов - Гагарин, UWSG",
+        "inKta": true
+      }
+    ]
   }
 ]
