@@ -54265,21 +54265,21 @@
     "chatId": -1003822338715,
     "messageId": 6248,
     "timestamp": "2026-12-16T20:50:15+00:00",
-    "text": "🔴 Новороссийск (🛩️ Геленджик, URKG)",
+    "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6248",
     "events": [
       {
-        "id": "8ff42b922eb1ecf7",
+        "id": "a5335767e67cc27c",
         "action": "ADD",
         "name": "Новороссийск",
         "icao": null,
         "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 30.0,
         "messageTimestamp": "2026-12-16T20:50:15+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6248",
-        "text": "🔴 Новороссийск (🛩️ Геленджик, URKG)",
+        "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
         "affectedAirports": [
           {
             "name": "Геленджик",
