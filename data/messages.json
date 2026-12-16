@@ -54171,25 +54171,32 @@
     "chatId": -1003822338715,
     "messageId": 6246,
     "timestamp": "2026-12-16T18:35:01+00:00",
-    "text": "🔴🛩️ Пенза, UWPP\n🔴🛩️ Саратов - Гагарин, UWSG",
+    "text": "🔴 Пенза (🛩️ Пенза, UWPP) / 50 км \n🔴🛩️ Саратов - Гагарин, UWSG",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6246",
     "events": [
       {
-        "id": "86a1f403dfe4adb8",
+        "id": "6e1dc7d1fa5b5caa",
         "action": "ADD",
         "name": "Пенза",
-        "icao": "UWPP",
-        "kind": "airport",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 50.0,
         "messageTimestamp": "2026-12-16T18:35:01+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6246",
-        "text": "🔴🛩️ Пенза, UWPP",
-        "inKta": true
+        "text": "🔴 Пенза (🛩️ Пенза, UWPP) / 50 км ",
+        "affectedAirports": [
+          {
+            "name": "Пенза",
+            "icao": "UWPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       },
       {
-        "id": "3679e7b3d52dedf7",
+        "id": "ba47b9250507d54b",
         "action": "ADD",
         "name": "Гагарин",
         "icao": "UWSG",

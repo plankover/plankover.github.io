@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:36:21.894327+00:00",
+  "updatedAt": "2026-12-16T18:52:23.894285+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -87,22 +87,31 @@
       "lon": 39.7096214
     },
     {
-      "id": "86a1f403dfe4adb8",
+      "id": "6e1dc7d1fa5b5caa",
       "action": "ADD",
       "name": "Пенза",
-      "icao": "UWPP",
-      "kind": "airport",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 50.0,
       "messageTimestamp": "2026-12-16T18:35:01+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6246",
-      "text": "🔴🛩️ Пенза, UWPP",
-      "inKta": true,
-      "lat": 53.110734,
-      "lon": 45.023455
+      "text": "🔴 Пенза (🛩️ Пенза, UWPP) / 50 км ",
+      "affectedAirports": [
+        {
+          "name": "Пенза",
+          "icao": "UWPP",
+          "kind": "airport",
+          "lat": 53.110734,
+          "lon": 45.023455
+        }
+      ],
+      "inKta": false,
+      "lat": 53.1953477,
+      "lon": 45.0190437
     },
     {
-      "id": "3679e7b3d52dedf7",
+      "id": "ba47b9250507d54b",
       "action": "ADD",
       "name": "Гагарин",
       "icao": "UWSG",
