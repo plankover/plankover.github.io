@@ -1,67 +1,7 @@
 {
-  "updatedAt": "2026-12-16T20:48:24.005113+00:00",
+  "updatedAt": "2026-12-16T20:50:34.725976+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "113217c05e32e5f9",
-      "action": "ADD",
-      "name": "Внуково",
-      "icao": "UUWW",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-15T13:31:42+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6223",
-      "text": "🟡🛩️ Москва - Внуково, UUWW",
-      "inKta": true,
-      "lat": 55.5995278,
-      "lon": 37.2735752
-    },
-    {
-      "id": "dc2c6dd7041c9c06",
-      "action": "ADD",
-      "name": "Жуковский",
-      "icao": "UUBW",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-15T13:31:42+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6223",
-      "text": "🟡🛩️ Москва - Жуковский, UUBW",
-      "inKta": true,
-      "lat": 55.5496554,
-      "lon": 38.1547897
-    },
-    {
-      "id": "0f5fd97ceca20dcd",
-      "action": "ADD",
-      "name": "Шереметьево",
-      "icao": "UUEE",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-15T13:31:42+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6223",
-      "text": "🟡🛩️ Москва - Шереметьево, UUEE",
-      "inKta": true,
-      "lat": 55.9760876,
-      "lon": 37.4238008
-    },
-    {
-      "id": "e98b58f73f030f0e",
-      "action": "ADD",
-      "name": "Гумрак",
-      "icao": "URWW",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-15T23:27:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6226",
-      "text": "🔴🛩️ Волгоград - Гумрак, URWW",
-      "inKta": true,
-      "lat": 48.7833547,
-      "lon": 44.3472901
-    },
     {
       "id": "fc98064d17d710b6",
       "action": "ADD",
@@ -173,6 +113,30 @@
       "notamText": "КОВЕР ТАМБОВ",
       "lat": 52.7040093,
       "lon": 41.3773864
+    },
+    {
+      "id": "8ff42b922eb1ecf7",
+      "action": "ADD",
+      "name": "Новороссийск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-16T20:50:15+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6248",
+      "text": "🔴 Новороссийск (🛩️ Геленджик, URKG)",
+      "affectedAirports": [
+        {
+          "name": "Геленджик",
+          "icao": "URKG",
+          "kind": "airport",
+          "lat": 44.58209,
+          "lon": 38.01248
+        }
+      ],
+      "inKta": false,
+      "lat": 44.7239578,
+      "lon": 37.7690711
     }
   ],
   "forecasts": []
