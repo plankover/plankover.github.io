@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:46:22.732940+00:00",
+  "updatedAt": "2026-12-16T00:50:40.233280+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -256,6 +256,36 @@
       "inKta": true,
       "lat": 51.0736434,
       "lon": 58.5985748
+    },
+    {
+      "id": "3fec53f1a5949a51",
+      "action": "ADD",
+      "name": "Победилово",
+      "icao": "USKK",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-16T00:50:11+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6237",
+      "text": "🔴🛩️ Киров - Победилово, USKK",
+      "inKta": true,
+      "lat": 58.5021703,
+      "lon": 49.3399536
+    },
+    {
+      "id": "2e55d3fbaa39152c",
+      "action": "ADD",
+      "name": "Большое Савино",
+      "icao": "USPP",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-16T00:50:11+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6237",
+      "text": "🔴🛩️ Пермь - Большое Савино, USPP",
+      "inKta": true,
+      "lat": 57.9153712,
+      "lon": 56.0283146
     }
   ],
   "forecasts": []
