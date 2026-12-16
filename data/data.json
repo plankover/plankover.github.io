@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:52:21.575376+00:00",
+  "updatedAt": "2026-12-16T21:06:25.066042+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -113,30 +113,6 @@
       "notamText": "КОВЕР ТАМБОВ",
       "lat": 52.7040093,
       "lon": 41.3773864
-    },
-    {
-      "id": "a5335767e67cc27c",
-      "action": "ADD",
-      "name": "Новороссийск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 30.0,
-      "messageTimestamp": "2026-12-16T20:50:15+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6248",
-      "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
-      "affectedAirports": [
-        {
-          "name": "Геленджик",
-          "icao": "URKG",
-          "kind": "airport",
-          "lat": 44.58209,
-          "lon": 38.01248
-        }
-      ],
-      "inKta": false,
-      "lat": 44.7239578,
-      "lon": 37.7690711
     }
   ],
   "forecasts": []
