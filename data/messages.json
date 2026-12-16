@@ -53927,5 +53927,54 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6241,
+    "timestamp": "2026-12-16T01:42:42+00:00",
+    "text": "🟢🛩️ Пенза, UWPP\n🟢🛩️ Саранск, UWKS\n🟢🛩️ Ульяновск - Баратаевка, UWLL",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6241",
+    "events": [
+      {
+        "id": "ef1a3b81f9a5d456",
+        "action": "REMOVE",
+        "name": "Пенза",
+        "icao": "UWPP",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T01:42:42+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6241",
+        "text": "🟢🛩️ Пенза, UWPP",
+        "inKta": true
+      },
+      {
+        "id": "5706684626f04c79",
+        "action": "REMOVE",
+        "name": "Саранск",
+        "icao": "UWKS",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T01:42:42+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6241",
+        "text": "🟢🛩️ Саранск, UWKS",
+        "inKta": true
+      },
+      {
+        "id": "fa7d0207226d2341",
+        "action": "REMOVE",
+        "name": "Баратаевка",
+        "icao": "UWLL",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T01:42:42+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6241",
+        "text": "🟢🛩️ Ульяновск - Баратаевка, UWLL",
+        "inKta": true
+      }
+    ]
   }
 ]

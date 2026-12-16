@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:40:36.146692+00:00",
+  "updatedAt": "2026-12-16T01:44:22.564835+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -93,36 +93,6 @@
       "lon": 44.3472901
     },
     {
-      "id": "71a22567e5a1c1d0",
-      "action": "ADD",
-      "name": "Пенза",
-      "icao": "UWPP",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-15T23:36:40+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6227",
-      "text": "🔴🛩️ Пенза, UWPP",
-      "inKta": true,
-      "lat": 53.110734,
-      "lon": 45.023455
-    },
-    {
-      "id": "00f43c55ebb9b184",
-      "action": "ADD",
-      "name": "Чебоксары",
-      "icao": "UWKS",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-15T23:49:36+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6228",
-      "text": "🔴🛩️ Чебоксары, UWKS",
-      "inKta": true,
-      "lat": 56.0880752,
-      "lon": 47.3382761
-    },
-    {
       "id": "a85e176d07e2e456",
       "action": "ADD",
       "name": "Казань",
@@ -138,21 +108,6 @@
       "lon": 49.2855138
     },
     {
-      "id": "d08aafd0047ca693",
-      "action": "ADD",
-      "name": "Баратаевка",
-      "icao": "UWLW",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-16T00:01:15+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6229",
-      "text": "🔴🛩️ Ульяновск - Баратаевка, UWLW",
-      "inKta": true,
-      "lat": 54.2690213,
-      "lon": 48.2248287
-    },
-    {
       "id": "fc6ca05b609ddd04",
       "action": "ADD",
       "name": "Бегишево",
@@ -166,21 +121,6 @@
       "inKta": true,
       "lat": 55.5655378,
       "lon": 52.0988028
-    },
-    {
-      "id": "38fb92156d6e48d7",
-      "action": "ADD",
-      "name": "Саранск",
-      "icao": "UWPS",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-16T00:07:05+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6231",
-      "text": "🔴🛩️ Саранск, UWPS",
-      "inKta": true,
-      "lat": 54.1274695,
-      "lon": 45.2152086
     },
     {
       "id": "1211e0bd67e49cd9",
