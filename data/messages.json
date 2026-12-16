@@ -53599,5 +53599,54 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6229,
+    "timestamp": "2026-12-16T00:01:15+00:00",
+    "text": "🔴🛩️ Казань, UWKD\n🔴🛩️ Оренбург - Большое Казарово, UWWW\n🔴🛩️ Ульяновск - Баратаевка, UWLW",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6229",
+    "events": [
+      {
+        "id": "1f74185d839bfbf5",
+        "action": "ADD",
+        "name": "Казань",
+        "icao": "UWKD",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T00:01:15+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6229",
+        "text": "🔴🛩️ Казань, UWKD",
+        "inKta": true
+      },
+      {
+        "id": "0efa4a63ae23f41f",
+        "action": "ADD",
+        "name": "Большое Казарово",
+        "icao": "UWWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T00:01:15+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6229",
+        "text": "🔴🛩️ Оренбург - Большое Казарово, UWWW",
+        "inKta": true
+      },
+      {
+        "id": "fff97b9d53857788",
+        "action": "ADD",
+        "name": "Баратаевка",
+        "icao": "UWLW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T00:01:15+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6229",
+        "text": "🔴🛩️ Ульяновск - Баратаевка, UWLW",
+        "inKta": true
+      }
+    ]
   }
 ]

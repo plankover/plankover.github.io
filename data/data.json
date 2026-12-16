@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:50:44.246795+00:00",
+  "updatedAt": "2026-12-16T00:02:21.720363+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -108,16 +108,16 @@
       "lon": 45.023455
     },
     {
-      "id": "4edb81ce97c8c335",
+      "id": "0efa4a63ae23f41f",
       "action": "ADD",
-      "name": "Курумоч",
+      "name": "Большое Казарово",
       "icao": "UWWW",
       "kind": "airport",
       "type": "full",
       "radiusKm": null,
-      "messageTimestamp": "2026-12-15T23:36:40+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6227",
-      "text": "🔴🛩️ Самара - Курумоч, UWWW",
+      "messageTimestamp": "2026-12-16T00:01:15+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6229",
+      "text": "🔴🛩️ Оренбург - Большое Казарово, UWWW",
       "inKta": true,
       "lat": 53.5057511,
       "lon": 50.1569939
@@ -181,6 +181,36 @@
       "inKta": true,
       "lat": 56.0880752,
       "lon": 47.3382761
+    },
+    {
+      "id": "1f74185d839bfbf5",
+      "action": "ADD",
+      "name": "Казань",
+      "icao": "UWKD",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-16T00:01:15+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6229",
+      "text": "🔴🛩️ Казань, UWKD",
+      "inKta": true,
+      "lat": 55.6074098,
+      "lon": 49.2855138
+    },
+    {
+      "id": "fff97b9d53857788",
+      "action": "ADD",
+      "name": "Баратаевка",
+      "icao": "UWLW",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-16T00:01:15+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6229",
+      "text": "🔴🛩️ Ульяновск - Баратаевка, UWLW",
+      "inKta": true,
+      "lat": 54.2690213,
+      "lon": 48.2248287
     }
   ],
   "forecasts": []
