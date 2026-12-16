@@ -53694,5 +53694,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6232,
+    "timestamp": "2026-12-16T00:24:08+00:00",
+    "text": "🔴🛩️ Ижевск, USII",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6232",
+    "events": [
+      {
+        "id": "1211e0bd67e49cd9",
+        "action": "ADD",
+        "name": "Ижевск",
+        "icao": "USII",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T00:24:08+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6232",
+        "text": "🔴🛩️ Ижевск, USII",
+        "inKta": true
+      }
+    ]
   }
 ]

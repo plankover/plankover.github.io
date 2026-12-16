@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:08:21.124999+00:00",
+  "updatedAt": "2026-12-16T00:24:22.680108+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -241,6 +241,21 @@
       "inKta": true,
       "lat": 54.1274695,
       "lon": 45.2152086
+    },
+    {
+      "id": "1211e0bd67e49cd9",
+      "action": "ADD",
+      "name": "Ижевск",
+      "icao": "USII",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-16T00:24:08+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6232",
+      "text": "🔴🛩️ Ижевск, USII",
+      "inKta": true,
+      "lat": 56.8361905,
+      "lon": 53.4631283
     }
   ],
   "forecasts": []
