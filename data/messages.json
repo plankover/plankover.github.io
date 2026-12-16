@@ -53786,5 +53786,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6236,
+    "timestamp": "2026-12-16T00:46:18+00:00",
+    "text": "🔴🛩️ Орск, UWOR",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6236",
+    "events": [
+      {
+        "id": "bf93c05553d7a12f",
+        "action": "ADD",
+        "name": "Орск",
+        "icao": "UWOR",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T00:46:18+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6236",
+        "text": "🔴🛩️ Орск, UWOR",
+        "inKta": true
+      }
+    ]
   }
 ]
