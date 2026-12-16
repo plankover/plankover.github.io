@@ -53763,5 +53763,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6235,
+    "timestamp": "2026-12-16T00:38:35+00:00",
+    "text": "🟢🛩️ Волгоград, UWWW",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6235",
+    "events": [
+      {
+        "id": "5fe2878a05c2193b",
+        "action": "REMOVE",
+        "name": "Волгоград",
+        "icao": "UWWW",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T00:38:35+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6235",
+        "text": "🟢🛩️ Волгоград, UWWW",
+        "inKta": true
+      }
+    ]
   }
 ]
