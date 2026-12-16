@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:04:32.809226+00:00",
+  "updatedAt": "2026-12-16T00:06:22.449466+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -108,16 +108,16 @@
       "lon": 45.023455
     },
     {
-      "id": "0efa4a63ae23f41f",
+      "id": "c8ed7ca9b57d7f56",
       "action": "ADD",
-      "name": "Большое Казарово",
+      "name": "Оренбург",
       "icao": "UWWW",
       "kind": "airport",
       "type": "full",
       "radiusKm": null,
       "messageTimestamp": "2026-12-16T00:01:15+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6229",
-      "text": "🔴🛩️ Оренбург - Большое Казарово, UWWW",
+      "text": "🔴🛩️ Оренбург, UWWW",
       "inKta": true,
       "lat": 53.5057511,
       "lon": 50.1569939
@@ -183,7 +183,7 @@
       "lon": 47.3382761
     },
     {
-      "id": "1f74185d839bfbf5",
+      "id": "a85e176d07e2e456",
       "action": "ADD",
       "name": "Казань",
       "icao": "UWKD",
@@ -198,7 +198,7 @@
       "lon": 49.2855138
     },
     {
-      "id": "fff97b9d53857788",
+      "id": "d08aafd0047ca693",
       "action": "ADD",
       "name": "Баратаевка",
       "icao": "UWLW",
