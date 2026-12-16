@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:50:40.233280+00:00",
+  "updatedAt": "2026-12-16T00:54:29.855473+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -106,21 +106,6 @@
       "inKta": true,
       "lat": 53.110734,
       "lon": 45.023455
-    },
-    {
-      "id": "a82f8b24a55c6e18",
-      "action": "ADD",
-      "name": "Гагарин",
-      "icao": "UWSG",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-15T23:36:40+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6227",
-      "text": "🔴🛩️ Саратов - Гагарин, UWSG",
-      "inKta": true,
-      "lat": 51.7139093,
-      "lon": 46.1672319
     },
     {
       "id": "8b92f30ab9c56de1",
