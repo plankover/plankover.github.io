@@ -53976,5 +53976,119 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6242,
+    "timestamp": "2026-12-16T02:58:47+00:00",
+    "text": "🟢🛩️ Москва - Домодедово, UUDD\n🟢🛩️ Ижевск, USII\n🟢🛩️ Казань, UWKD\n🟢🛩️ Нижнекамск - Бегишево, UWKD\n🟢🛩️ Оренбург, UWOO\n🟢🛩️ Орск, UWOR\n🟢🛩️ Уфа, UWUU\n🟢🛩️ Чебоксары, UWKS",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6242",
+    "events": [
+      {
+        "id": "4883b47a8201845d",
+        "action": "REMOVE",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T02:58:47+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6242",
+        "text": "🟢🛩️ Москва - Домодедово, UUDD",
+        "inKta": true
+      },
+      {
+        "id": "d34bdd0fabdae4dc",
+        "action": "REMOVE",
+        "name": "Ижевск",
+        "icao": "USII",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T02:58:47+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6242",
+        "text": "🟢🛩️ Ижевск, USII",
+        "inKta": true
+      },
+      {
+        "id": "2a024d0db9d210d3",
+        "action": "REMOVE",
+        "name": "Казань",
+        "icao": "UWKD",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T02:58:47+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6242",
+        "text": "🟢🛩️ Казань, UWKD",
+        "inKta": true
+      },
+      {
+        "id": "d1a4fe76a71fc2a7",
+        "action": "REMOVE",
+        "name": "Бегишево",
+        "icao": "UWKD",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T02:58:47+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6242",
+        "text": "🟢🛩️ Нижнекамск - Бегишево, UWKD",
+        "inKta": true
+      },
+      {
+        "id": "a22d1fbd81e021e0",
+        "action": "REMOVE",
+        "name": "Оренбург",
+        "icao": "UWOO",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T02:58:47+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6242",
+        "text": "🟢🛩️ Оренбург, UWOO",
+        "inKta": true
+      },
+      {
+        "id": "3ef5d7468f13da0e",
+        "action": "REMOVE",
+        "name": "Орск",
+        "icao": "UWOR",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T02:58:47+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6242",
+        "text": "🟢🛩️ Орск, UWOR",
+        "inKta": true
+      },
+      {
+        "id": "928e30930c395ce6",
+        "action": "REMOVE",
+        "name": "Уфа",
+        "icao": "UWUU",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T02:58:47+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6242",
+        "text": "🟢🛩️ Уфа, UWUU",
+        "inKta": true
+      },
+      {
+        "id": "bd2b163b2ea05467",
+        "action": "REMOVE",
+        "name": "Чебоксары",
+        "icao": "UWKS",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-16T02:58:47+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6242",
+        "text": "🟢🛩️ Чебоксары, UWKS",
+        "inKta": true
+      }
+    ]
   }
 ]

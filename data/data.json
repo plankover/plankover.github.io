@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:44:22.564835+00:00",
+  "updatedAt": "2026-12-16T03:01:15.948365+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -16,21 +16,6 @@
       "inKta": true,
       "lat": 55.5995278,
       "lon": 37.2735752
-    },
-    {
-      "id": "71079cb5be0c09a1",
-      "action": "ADD",
-      "name": "Домодедово",
-      "icao": "UUDD",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-15T23:24:27+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6225",
-      "text": "🟡🛩️ Москва - Домодедово, UUDD",
-      "inKta": true,
-      "lat": 55.4087122,
-      "lon": 37.9094307
     },
     {
       "id": "dc2c6dd7041c9c06",
@@ -91,81 +76,6 @@
       "inKta": true,
       "lat": 48.7833547,
       "lon": 44.3472901
-    },
-    {
-      "id": "a85e176d07e2e456",
-      "action": "ADD",
-      "name": "Казань",
-      "icao": "UWKD",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-16T00:01:15+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6229",
-      "text": "🔴🛩️ Казань, UWKD",
-      "inKta": true,
-      "lat": 55.6074098,
-      "lon": 49.2855138
-    },
-    {
-      "id": "fc6ca05b609ddd04",
-      "action": "ADD",
-      "name": "Бегишево",
-      "icao": "UWKE",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-16T00:02:46+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6230",
-      "text": "🔴🛩️ Нижнекамск - Бегишево, UWKE",
-      "inKta": true,
-      "lat": 55.5655378,
-      "lon": 52.0988028
-    },
-    {
-      "id": "1211e0bd67e49cd9",
-      "action": "ADD",
-      "name": "Ижевск",
-      "icao": "USII",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-16T00:24:08+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6232",
-      "text": "🔴🛩️ Ижевск, USII",
-      "inKta": true,
-      "lat": 56.8361905,
-      "lon": 53.4631283
-    },
-    {
-      "id": "d1b1397777cc670a",
-      "action": "ADD",
-      "name": "Уфа",
-      "icao": "UWUU",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-16T00:34:11+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6233",
-      "text": "🔴🛩️ Уфа, UWUU",
-      "inKta": true,
-      "lat": 54.5543582,
-      "lon": 55.8822099
-    },
-    {
-      "id": "bf93c05553d7a12f",
-      "action": "ADD",
-      "name": "Орск",
-      "icao": "UWOR",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-16T00:46:18+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6236",
-      "text": "🔴🛩️ Орск, UWOR",
-      "inKta": true,
-      "lat": 51.0736434,
-      "lon": 58.5985748
     },
     {
       "id": "2e55d3fbaa39152c",
