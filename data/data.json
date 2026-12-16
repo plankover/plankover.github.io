@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:52:23.894285+00:00",
+  "updatedAt": "2026-12-16T18:54:29.556066+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -87,7 +87,7 @@
       "lon": 39.7096214
     },
     {
-      "id": "6e1dc7d1fa5b5caa",
+      "id": "cab21fe401d3fd6b",
       "action": "ADD",
       "name": "Пенза",
       "icao": null,
@@ -111,19 +111,43 @@
       "lon": 45.0190437
     },
     {
-      "id": "ba47b9250507d54b",
+      "id": "a51523194342e813",
       "action": "ADD",
-      "name": "Гагарин",
-      "icao": "UWSG",
+      "name": "Энгельс - 2",
+      "icao": null,
       "kind": "airport",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 100.0,
       "messageTimestamp": "2026-12-16T18:35:01+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6246",
-      "text": "🔴🛩️ Саратов - Гагарин, UWSG",
-      "inKta": true,
-      "lat": 51.7139093,
-      "lon": 46.1672319
+      "text": "🔴 а/д Энгельс - 2 (🛩️ Саратов - Гагарин, UWSG) / 100 км",
+      "affectedAirports": [
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        }
+      ],
+      "inKta": false,
+      "lat": 51.4809114,
+      "lon": 46.2072401
+    },
+    {
+      "id": "dac68f68f360fec4",
+      "action": "ADD",
+      "name": "Сердобск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-16T18:35:01+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6246",
+      "text": "🔴 Сердобск / 50 км",
+      "inKta": false,
+      "lat": 52.4559067,
+      "lon": 44.2029162
     }
   ],
   "forecasts": []
