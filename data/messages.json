@@ -54359,5 +54359,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6252,
+    "timestamp": "2026-12-17T03:10:11+00:00",
+    "text": "🟢🛩️ Тамбов - Донское, UUOT",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6252",
+    "events": [
+      {
+        "id": "78d67f7717a9d6f9",
+        "action": "REMOVE",
+        "name": "Донское",
+        "icao": "UUOT",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-17T03:10:11+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6252",
+        "text": "🟢🛩️ Тамбов - Донское, UUOT",
+        "inKta": true
+      }
+    ]
   }
 ]

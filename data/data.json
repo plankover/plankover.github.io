@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:40:37.195553+00:00",
+  "updatedAt": "2026-12-17T03:10:38.279265+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -40,31 +40,6 @@
       "inKta": false,
       "lat": 52.4559067,
       "lon": 44.2029162
-    },
-    {
-      "id": "792079af5a010557",
-      "action": "ADD",
-      "name": "Тамбов",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-16T20:42:02+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6247",
-      "text": "🔴 а/д Тамбов (🛩️ Донское, UUOT) / 50 км",
-      "affectedAirports": [
-        {
-          "name": "Донское",
-          "icao": "UUOT",
-          "kind": "airport",
-          "lat": 52.8060125,
-          "lon": 41.4845129
-        }
-      ],
-      "inKta": false,
-      "notamText": "КОВЕР ТАМБОВ",
-      "lat": 52.7040093,
-      "lon": 41.3773864
     }
   ],
   "forecasts": []
