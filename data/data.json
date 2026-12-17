@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-17T10:52:23.691976+00:00",
+  "updatedAt": "2026-12-17T12:04:23.773580+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [],
+  "restrictions": [
+    {
+      "id": "96cb99aa90419ce7",
+      "action": "ADD",
+      "name": "Центральный, Ростов на-Дону",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 40.0,
+      "messageTimestamp": "2026-12-17T12:04:00+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6256",
+      "text": "🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 40 км",
+      "affectedAirports": [
+        {
+          "name": "Платов",
+          "icao": "URRP",
+          "kind": "airport",
+          "lat": 47.4879227,
+          "lon": 39.9295997
+        }
+      ],
+      "inKta": false,
+      "lat": 47.2223323,
+      "lon": 39.7096214
+    }
+  ],
   "forecasts": []
 }
