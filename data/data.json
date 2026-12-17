@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:10:38.279265+00:00",
+  "updatedAt": "2026-12-17T03:18:23.039703+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -40,6 +40,21 @@
       "inKta": false,
       "lat": 52.4559067,
       "lon": 44.2029162
+    },
+    {
+      "id": "c36bfc1d481ed488",
+      "action": "ADD",
+      "name": "Северный",
+      "icao": "URMG",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-17T03:17:28+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6253",
+      "text": "🔴🛩️ Грозный - Северный, URMG",
+      "inKta": true,
+      "lat": 43.3880602,
+      "lon": 45.6822263
     }
   ],
   "forecasts": []

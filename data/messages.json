@@ -54382,5 +54382,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6253,
+    "timestamp": "2026-12-17T03:17:28+00:00",
+    "text": "🔴🛩️ Грозный - Северный, URMG",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6253",
+    "events": [
+      {
+        "id": "c36bfc1d481ed488",
+        "action": "ADD",
+        "name": "Северный",
+        "icao": "URMG",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-17T03:17:28+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6253",
+        "text": "🔴🛩️ Грозный - Северный, URMG",
+        "inKta": true
+      }
+    ]
   }
 ]
