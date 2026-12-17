@@ -54482,5 +54482,35 @@
         "notamText": "КОВЕР РОСТОВ (ЦЕНТРАЛЬНЫЙ) АЭР. РОСТОВ (ПЛАТОВ) ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС."
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6257,
+    "timestamp": "2026-12-17T12:25:13+00:00",
+    "text": "🟢 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6257",
+    "events": [
+      {
+        "id": "b793c9be0cad143b",
+        "action": "REMOVE",
+        "name": "Центральный, Ростов на-Дону",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-17T12:25:13+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6257",
+        "text": "🟢 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP)",
+        "affectedAirports": [
+          {
+            "name": "Платов",
+            "icao": "URRP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]
