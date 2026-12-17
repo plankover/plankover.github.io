@@ -54433,35 +54433,16 @@
     "chatId": -1003822338715,
     "messageId": 6255,
     "timestamp": "2026-12-17T05:38:46+00:00",
-    "text": "🟢🛩️ Грозный - Северный, URMG\n🟢🛩️ Махачкала - Уйташ, URMM",
+    "text": "🟢🛩️ Грозный - Северный, URMG\n🟢🛩️ Махачкала - Уйташ, URMM\n\n✅ Ранее объявленные",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6255",
     "events": [
       {
-        "id": "429365fcf5c6fdf7",
-        "action": "REMOVE",
-        "name": "Северный",
-        "icao": "URMG",
-        "kind": "airport",
-        "type": null,
-        "radiusKm": null,
+        "id": "9fa3d50cafe8ef18",
+        "action": "CLEAR",
         "messageTimestamp": "2026-12-17T05:38:46+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6255",
-        "text": "🟢🛩️ Грозный - Северный, URMG",
-        "inKta": true
-      },
-      {
-        "id": "ac62949bf5df6956",
-        "action": "REMOVE",
-        "name": "Уйташ",
-        "icao": "URMM",
-        "kind": "airport",
-        "type": null,
-        "radiusKm": null,
-        "messageTimestamp": "2026-12-17T05:38:46+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6255",
-        "text": "🟢🛩️ Махачкала - Уйташ, URMM",
-        "inKta": true
+        "text": "🟢🛩️ Грозный - Северный, URMG\n🟢🛩️ Махачкала - Уйташ, URMM\n\n✅ Ранее объявленные",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6255"
       }
     ]
   }
