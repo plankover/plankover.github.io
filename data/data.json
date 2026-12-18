@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:18:46.719691+00:00",
+  "updatedAt": "2026-12-18T21:20:42.256703+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -307,6 +307,54 @@
       "inKta": true,
       "lat": 57.9153712,
       "lon": 56.0283146
+    },
+    {
+      "id": "1aec4a53f41c7a14",
+      "action": "ADD",
+      "name": "Оренбург",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-18T21:19:34+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6276",
+      "text": "🔴 Оренбург (🛩️ Оренбург, UWOO) / 50 км",
+      "affectedAirports": [
+        {
+          "name": "Оренбург",
+          "icao": "UWOO",
+          "kind": "airport",
+          "lat": 51.7957696,
+          "lon": 55.455575
+        }
+      ],
+      "inKta": false,
+      "lat": 51.7671248,
+      "lon": 55.0978517
+    },
+    {
+      "id": "f5463ce0d58f00a1",
+      "action": "ADD",
+      "name": "Орск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-18T21:19:34+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6276",
+      "text": "🔴 Орск (🛩️ Орск, UWOR) / 50 км",
+      "affectedAirports": [
+        {
+          "name": "Орск",
+          "icao": "UWOR",
+          "kind": "airport",
+          "lat": 51.0736434,
+          "lon": 58.5985748
+        }
+      ],
+      "inKta": false,
+      "lat": 51.2305015,
+      "lon": 58.4738015
     }
   ],
   "forecasts": []
