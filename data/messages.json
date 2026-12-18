@@ -54597,31 +54597,27 @@
     "chatId": -1003822338715,
     "messageId": 6260,
     "timestamp": "2026-12-18T05:01:39+00:00",
-    "text": "❔🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 60 (❔) км",
-    "entities": [],
+    "text": "❔🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 60 (❔) км\n\nНе подтвердилось",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 66,
+        "type": "strikethrough"
+      }
+    ],
     "sourceUrl": "https://t.me/PlanKoverTDay/6260",
     "events": [
       {
-        "id": "79af17ad5ec5a18b",
-        "action": "ADD",
+        "id": "c5d769f478053422",
+        "action": "REMOVE",
         "name": "Центральный, Ростов на-Дону",
         "icao": null,
         "kind": "airport",
         "type": "full",
-        "radiusKm": 60.0,
         "messageTimestamp": "2026-12-18T05:01:39+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6260",
         "text": "❔🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 60 (❔) км",
-        "affectedAirports": [
-          {
-            "name": "Платов",
-            "icao": "URRP",
-            "kind": "airport"
-          }
-        ],
-        "inKta": false,
-        "uncertain": true,
-        "radiusUncertain": true
+        "strikethrough": true
       }
     ]
   }
