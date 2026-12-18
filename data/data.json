@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:48:25.815970+00:00",
+  "updatedAt": "2026-12-18T19:50:42.945080+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -66,6 +66,21 @@
       "notamText": "КОВЕР КРАСНОДАР(ПАШКОВСКИЙ) АЭР. КРАСНОДАР (ПАШКОВСКИЙ) ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС.\nКОВЕР РОСТОВ (ЦЕНТРАЛЬНЫЙ) АЭР. РОСТОВ (ПЛАТОВ) ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС.",
       "lat": 47.2223323,
       "lon": 39.7096214
+    },
+    {
+      "id": "b8f75628152cda5f",
+      "action": "ADD",
+      "name": "Гагарин",
+      "icao": "UWSG",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-18T19:48:40+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6264",
+      "text": "🔴🛩️ Саратов - Гагарин, UWSG",
+      "inKta": true,
+      "lat": 51.7139093,
+      "lon": 46.1672319
     }
   ],
   "forecasts": []
