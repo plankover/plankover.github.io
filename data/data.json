@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:46:27.598721+00:00",
+  "updatedAt": "2026-12-18T18:48:25.815970+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -28,7 +28,7 @@
       "lon": 45.0190437
     },
     {
-      "id": "557a63fbde980066",
+      "id": "13a4646f82ef720d",
       "action": "ADD",
       "name": "Пашковский",
       "icao": "URKK",
@@ -43,16 +43,16 @@
       "lon": 39.1814429
     },
     {
-      "id": "efbfc4e5d8b9ddd8",
+      "id": "fbcf08b51b0c78eb",
       "action": "ADD",
       "name": "Центральный, Ростов на-Дону",
       "icao": null,
       "kind": "airport",
       "type": "full",
-      "radiusKm": 40.0,
+      "radiusKm": 60.0,
       "messageTimestamp": "2026-12-18T18:38:35+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6263",
-      "text": "🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 40 км",
+      "text": "🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 60 км",
       "affectedAirports": [
         {
           "name": "Платов",
