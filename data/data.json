@@ -1,45 +1,30 @@
 {
-  "updatedAt": "2026-12-18T00:32:22.172683+00:00",
+  "updatedAt": "2026-12-18T04:04:34.389792+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "8620043292961312",
+      "id": "2c8bd00de7f16255",
       "action": "ADD",
-      "name": "Центральный, Ростов на-Дону",
+      "name": "Новороссийск",
       "icao": null,
-      "kind": "airport",
+      "kind": "city",
       "type": "full",
-      "radiusKm": 60.0,
-      "messageTimestamp": "2026-12-17T21:41:24+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6258",
-      "text": "🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 60 км",
+      "radiusKm": 30.0,
+      "messageTimestamp": "2026-12-18T00:31:39+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6259",
+      "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
       "affectedAirports": [
         {
-          "name": "Платов",
-          "icao": "URRP",
+          "name": "Геленджик",
+          "icao": "URKG",
           "kind": "airport",
-          "lat": 47.4879227,
-          "lon": 39.9295997
+          "lat": 44.58209,
+          "lon": 38.01248
         }
       ],
       "inKta": false,
-      "lat": 47.2223323,
-      "lon": 39.7096214
-    },
-    {
-      "id": "fcc56f8f4d8d5fbf",
-      "action": "ADD",
-      "name": "Геленджик",
-      "icao": "URKG",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-18T00:31:39+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6259",
-      "text": "🔴🛩️ Геленджик, URKG",
-      "inKta": true,
-      "lat": 44.58209,
-      "lon": 38.01248
+      "lat": 44.7239578,
+      "lon": 37.7690711
     }
   ],
   "forecasts": []
