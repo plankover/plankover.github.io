@@ -1,32 +1,7 @@
 {
-  "updatedAt": "2026-12-18T21:24:28.133783+00:00",
+  "updatedAt": "2026-12-18T22:06:18.262652+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "7777c944b8ad06f5",
-      "action": "ADD",
-      "name": "Пенза",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-18T17:24:30+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6262",
-      "text": "🔴 Пенза (🛩️ Пенза, UWPP) / 50 км",
-      "affectedAirports": [
-        {
-          "name": "Пенза",
-          "icao": "UWPP",
-          "kind": "airport",
-          "lat": 53.110734,
-          "lon": 45.023455
-        }
-      ],
-      "inKta": false,
-      "notamText": "СИГНАЛ КОВЕР (ПЕНЗА). АЭРОПОРТ ПЕНЗА ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС",
-      "lat": 53.1953477,
-      "lon": 45.0190437
-    },
     {
       "id": "fbcf08b51b0c78eb",
       "action": "ADD",
@@ -51,61 +26,6 @@
       "notamText": "КОВЕР КРАСНОДАР(ПАШКОВСКИЙ) АЭР. КРАСНОДАР (ПАШКОВСКИЙ) ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС.\nКОВЕР РОСТОВ (ЦЕНТРАЛЬНЫЙ) АЭР. РОСТОВ (ПЛАТОВ) ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС.",
       "lat": 47.2223323,
       "lon": 39.7096214
-    },
-    {
-      "id": "79d066d4c67be0f3",
-      "action": "ADD",
-      "name": "Новоселовка",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-18T19:48:40+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6264",
-      "text": "🔴 Новоселовка (🛩️ Пенза, UWPP; 🛩️ Саратов - Гагарин, UWSG) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Пенза",
-          "icao": "UWPP",
-          "kind": "airport",
-          "lat": 53.110734,
-          "lon": 45.023455
-        },
-        {
-          "name": "Гагарин",
-          "icao": "UWSG",
-          "kind": "airport",
-          "lat": 51.7139093,
-          "lon": 46.1672319
-        }
-      ],
-      "inKta": false,
-      "lat": 51.9489,
-      "lon": 44.2678
-    },
-    {
-      "id": "cafcc5de285b5277",
-      "action": "ADD",
-      "name": "Энгельс - 2",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-18T19:48:40+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6264",
-      "text": "🔴 а/д Энгельс - 2 (🛩️ Саратов - Гагарин, UWSG) / 100 км",
-      "affectedAirports": [
-        {
-          "name": "Гагарин",
-          "icao": "UWSG",
-          "kind": "airport",
-          "lat": 51.7139093,
-          "lon": 46.1672319
-        }
-      ],
-      "inKta": false,
-      "lat": 51.4809114,
-      "lon": 46.2072401
     },
     {
       "id": "b5be844b6cd3471d",
