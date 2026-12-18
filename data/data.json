@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:42:28.276932+00:00",
+  "updatedAt": "2026-12-18T20:48:47.846802+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -177,7 +177,7 @@
       "lon": 41.3773864
     },
     {
-      "id": "74da262a26963aa0",
+      "id": "2d6220c7f83100d8",
       "action": "ADD",
       "name": "Ульяновск",
       "icao": null,
@@ -201,7 +201,7 @@
       "lon": 48.403373
     },
     {
-      "id": "50ccb2918c8ea960",
+      "id": "94f624d0ddaa38ab",
       "action": "ADD",
       "name": "Сызрань",
       "icao": null,
@@ -216,7 +216,7 @@
       "lon": 48.474121
     },
     {
-      "id": "db4fd5683cc9debd",
+      "id": "bc2343dbd002869c",
       "action": "ADD",
       "name": "Базарный Сызган",
       "icao": null,

@@ -54914,12 +54914,12 @@
     "chatId": -1003822338715,
     "messageId": 6269,
     "timestamp": "2026-12-18T20:32:56+00:00",
-    "text": "🔴 Ульяновск (🛩️ Баратаевка, UWLL) / 50 км \n🔴🛩️ Казань, UWKD\n🔴🛩️ Нижнекамск - Бегишево, UWKE\n🔴🛩️ Бугульма, UWKB\n\n🔴 Сызрань / 50 км\n🔴 Базарный Сызган / 50 км",
+    "text": "🔴 Ульяновск (🛩️ Баратаевка, UWLL) / 50 км \n🔴 Казань (🛩️ Казань, UWKD) / 100 км \n🔴 Нижнекамск (🛩️ Бегишево, UWKE) / 100 км \n🔴 Альметьевск (🛩️ Бугульма, UWKB) / 50 км \n\n🔴 Сызрань / 50 км\n🔴 Базарный Сызган / 50 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6269",
     "events": [
       {
-        "id": "74da262a26963aa0",
+        "id": "2d6220c7f83100d8",
         "action": "ADD",
         "name": "Ульяновск",
         "icao": null,
@@ -54939,46 +54939,67 @@
         "inKta": false
       },
       {
-        "id": "05264be1da4109d1",
+        "id": "0df3c04d8036c182",
         "action": "ADD",
         "name": "Казань",
-        "icao": "UWKD",
-        "kind": "airport",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 100.0,
         "messageTimestamp": "2026-12-18T20:32:56+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6269",
-        "text": "🔴🛩️ Казань, UWKD",
-        "inKta": true
+        "text": "🔴 Казань (🛩️ Казань, UWKD) / 100 км ",
+        "affectedAirports": [
+          {
+            "name": "Казань",
+            "icao": "UWKD",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       },
       {
-        "id": "6cd3a6df70728eef",
+        "id": "ab7bafb4c2bc2da4",
         "action": "ADD",
-        "name": "Бегишево",
-        "icao": "UWKE",
-        "kind": "airport",
+        "name": "Нижнекамск",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 100.0,
         "messageTimestamp": "2026-12-18T20:32:56+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6269",
-        "text": "🔴🛩️ Нижнекамск - Бегишево, UWKE",
-        "inKta": true
+        "text": "🔴 Нижнекамск (🛩️ Бегишево, UWKE) / 100 км ",
+        "affectedAirports": [
+          {
+            "name": "Бегишево",
+            "icao": "UWKE",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       },
       {
-        "id": "b5089c2d38cb2840",
+        "id": "e32b59fd93014bdb",
         "action": "ADD",
-        "name": "Бугульма",
-        "icao": "UWKB",
-        "kind": "airport",
+        "name": "Альметьевск",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 50.0,
         "messageTimestamp": "2026-12-18T20:32:56+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6269",
-        "text": "🔴🛩️ Бугульма, UWKB",
-        "inKta": true
+        "text": "🔴 Альметьевск (🛩️ Бугульма, UWKB) / 50 км ",
+        "affectedAirports": [
+          {
+            "name": "Бугульма",
+            "icao": "UWKB",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       },
       {
-        "id": "50ccb2918c8ea960",
+        "id": "94f624d0ddaa38ab",
         "action": "ADD",
         "name": "Сызрань",
         "icao": null,
@@ -54991,7 +55012,7 @@
         "inKta": false
       },
       {
-        "id": "db4fd5683cc9debd",
+        "id": "bc2343dbd002869c",
         "action": "ADD",
         "name": "Базарный Сызган",
         "icao": null,
