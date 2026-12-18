@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:22:47.131561+00:00",
+  "updatedAt": "2026-12-18T21:24:28.133783+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -279,34 +279,49 @@
       "lon": 50.1014927
     },
     {
-      "id": "fddd0d1d15b6d2e9",
+      "id": "020c970b7a21f3a6",
       "action": "ADD",
       "name": "Ижевск",
       "icao": "USII",
       "kind": "airport",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 50.0,
       "messageTimestamp": "2026-12-18T21:00:46+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6273",
-      "text": "🔴🛩️ Ижевск, USII",
+      "text": "🔴🛩️ Ижевск, USII / 50 км",
       "inKta": true,
       "lat": 56.8361905,
       "lon": 53.4631283
     },
     {
-      "id": "40be902e049f0fd0",
+      "id": "67430353e46fe991",
       "action": "ADD",
       "name": "Большое Савино",
       "icao": "USPP",
       "kind": "airport",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 50.0,
       "messageTimestamp": "2026-12-18T21:17:17+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6275",
-      "text": "🔴🛩️ Пермь - Большое Савино, USPP",
+      "text": "🔴🛩️ Пермь - Большое Савино, USPP / 50 км",
       "inKta": true,
       "lat": 57.9153712,
       "lon": 56.0283146
+    },
+    {
+      "id": "942aff1d11d1eb5c",
+      "action": "ADD",
+      "name": "Соликамск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-18T21:17:17+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6275",
+      "text": "🔴 Соликамск / 50 км",
+      "inKta": false,
+      "lat": 59.6493177,
+      "lon": 56.7706247
     },
     {
       "id": "1aec4a53f41c7a14",
