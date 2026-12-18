@@ -55627,12 +55627,12 @@
     "chatId": -1003822338715,
     "messageId": 6281,
     "timestamp": "2026-12-18T22:29:46+00:00",
-    "text": "🟢🛩️ Ижевск, USII\n\n🟢 Соликамск\n🟢 Стерлитамак\n🟢 Абдуллино",
+    "text": "🟢🛩️ Ижевск, USII",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6281",
     "events": [
       {
-        "id": "e6f891d15e6d8a28",
+        "id": "a81615adb820bf7e",
         "action": "REMOVE",
         "name": "Ижевск",
         "icao": "USII",
@@ -55643,45 +55643,6 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6281",
         "text": "🟢🛩️ Ижевск, USII",
         "inKta": true
-      },
-      {
-        "id": "1d4c0e5e5d5cd75e",
-        "action": "REMOVE",
-        "name": "Соликамск",
-        "icao": null,
-        "kind": "city",
-        "type": null,
-        "radiusKm": null,
-        "messageTimestamp": "2026-12-18T22:29:46+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6281",
-        "text": "🟢 Соликамск",
-        "inKta": false
-      },
-      {
-        "id": "120a87bf480ca5e7",
-        "action": "REMOVE",
-        "name": "Стерлитамак",
-        "icao": null,
-        "kind": "city",
-        "type": null,
-        "radiusKm": null,
-        "messageTimestamp": "2026-12-18T22:29:46+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6281",
-        "text": "🟢 Стерлитамак",
-        "inKta": false
-      },
-      {
-        "id": "730d0ba078091312",
-        "action": "REMOVE",
-        "name": "Абдуллино",
-        "icao": null,
-        "kind": "city",
-        "type": null,
-        "radiusKm": null,
-        "messageTimestamp": "2026-12-18T22:29:46+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6281",
-        "text": "🟢 Абдуллино",
-        "inKta": false
       }
     ]
   }
