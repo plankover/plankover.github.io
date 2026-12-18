@@ -54914,12 +54914,12 @@
     "chatId": -1003822338715,
     "messageId": 6269,
     "timestamp": "2026-12-18T20:32:56+00:00",
-    "text": "🔴 Ульяновск (🛩️ Баратаевка, UWLL) / 50 км \n🔴🛩️ Казань, UWKD\n🔴🛩️ Нижнекамск - Бегишево, UWKE\n🔴🛩️ Бугульма, UWKB\n\n🔴 Сызрань / 50 км",
+    "text": "🔴 Ульяновск (🛩️ Баратаевка, UWLL) / 50 км \n🔴🛩️ Казань, UWKD\n🔴🛩️ Нижнекамск - Бегишево, UWKE\n🔴🛩️ Бугульма, UWKB\n\n🔴 Сызрань / 50 км\n🔴 Базарный Сызган / 50 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6269",
     "events": [
       {
-        "id": "a42cd555c87a4e17",
+        "id": "74da262a26963aa0",
         "action": "ADD",
         "name": "Ульяновск",
         "icao": null,
@@ -54939,7 +54939,7 @@
         "inKta": false
       },
       {
-        "id": "8f40d3f5161ffcce",
+        "id": "05264be1da4109d1",
         "action": "ADD",
         "name": "Казань",
         "icao": "UWKD",
@@ -54952,7 +54952,7 @@
         "inKta": true
       },
       {
-        "id": "6fb9e95412a26d08",
+        "id": "6cd3a6df70728eef",
         "action": "ADD",
         "name": "Бегишево",
         "icao": "UWKE",
@@ -54965,7 +54965,7 @@
         "inKta": true
       },
       {
-        "id": "17d8e3d675e0dcc5",
+        "id": "b5089c2d38cb2840",
         "action": "ADD",
         "name": "Бугульма",
         "icao": "UWKB",
@@ -54978,7 +54978,7 @@
         "inKta": true
       },
       {
-        "id": "6fa7bddeb2c6aa2d",
+        "id": "50ccb2918c8ea960",
         "action": "ADD",
         "name": "Сызрань",
         "icao": null,
@@ -54988,6 +54988,19 @@
         "messageTimestamp": "2026-12-18T20:32:56+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6269",
         "text": "🔴 Сызрань / 50 км",
+        "inKta": false
+      },
+      {
+        "id": "db4fd5683cc9debd",
+        "action": "ADD",
+        "name": "Базарный Сызган",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-18T20:32:56+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6269",
+        "text": "🔴 Базарный Сызган / 50 км",
         "inKta": false
       }
     ]
@@ -55045,22 +55058,72 @@
     "chatId": -1003822338715,
     "messageId": 6271,
     "timestamp": "2026-12-18T20:40:00+00:00",
-    "text": "🔴🛩️ Киров - Победилово, USKK",
+    "text": "🔴🛩️ Киров - Победилово, USKK / 50 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6271",
     "events": [
       {
-        "id": "8fb7ee6852afbbc6",
+        "id": "690fb31307a61b3a",
         "action": "ADD",
         "name": "Победилово",
         "icao": "USKK",
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 50.0,
         "messageTimestamp": "2026-12-18T20:40:00+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6271",
-        "text": "🔴🛩️ Киров - Победилово, USKK",
+        "text": "🔴🛩️ Киров - Победилово, USKK / 50 км",
         "inKta": true
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6272,
+    "timestamp": "2026-12-18T20:41:21+00:00",
+    "text": "🔴 Чебоксары (🛩️ Чебоксары, UWKS) / 50 км\n🔴 Самара (🛩️ Курумоч, UWWW) / 100 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6272",
+    "events": [
+      {
+        "id": "495c3ecd035fda5f",
+        "action": "ADD",
+        "name": "Чебоксары",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-18T20:41:21+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6272",
+        "text": "🔴 Чебоксары (🛩️ Чебоксары, UWKS) / 50 км",
+        "affectedAirports": [
+          {
+            "name": "Чебоксары",
+            "icao": "UWKS",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "30d10327d1d256d7",
+        "action": "ADD",
+        "name": "Самара",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-18T20:41:21+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6272",
+        "text": "🔴 Самара (🛩️ Курумоч, UWWW) / 100 км",
+        "affectedAirports": [
+          {
+            "name": "Курумоч",
+            "icao": "UWWW",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       }
     ]
   }

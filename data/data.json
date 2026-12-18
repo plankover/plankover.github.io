@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:40:43.012815+00:00",
+  "updatedAt": "2026-12-18T20:42:28.276932+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -177,7 +177,7 @@
       "lon": 41.3773864
     },
     {
-      "id": "a42cd555c87a4e17",
+      "id": "74da262a26963aa0",
       "action": "ADD",
       "name": "Ульяновск",
       "icao": null,
@@ -201,7 +201,7 @@
       "lon": 48.403373
     },
     {
-      "id": "6fa7bddeb2c6aa2d",
+      "id": "50ccb2918c8ea960",
       "action": "ADD",
       "name": "Сызрань",
       "icao": null,
@@ -216,19 +216,82 @@
       "lon": 48.474121
     },
     {
-      "id": "8fb7ee6852afbbc6",
+      "id": "db4fd5683cc9debd",
+      "action": "ADD",
+      "name": "Базарный Сызган",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-18T20:32:56+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6269",
+      "text": "🔴 Базарный Сызган / 50 км",
+      "inKta": false,
+      "lat": 53.7482676,
+      "lon": 46.7584818
+    },
+    {
+      "id": "690fb31307a61b3a",
       "action": "ADD",
       "name": "Победилово",
       "icao": "USKK",
       "kind": "airport",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 50.0,
       "messageTimestamp": "2026-12-18T20:40:00+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6271",
-      "text": "🔴🛩️ Киров - Победилово, USKK",
+      "text": "🔴🛩️ Киров - Победилово, USKK / 50 км",
       "inKta": true,
       "lat": 58.5021703,
       "lon": 49.3399536
+    },
+    {
+      "id": "495c3ecd035fda5f",
+      "action": "ADD",
+      "name": "Чебоксары",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-18T20:41:21+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6272",
+      "text": "🔴 Чебоксары (🛩️ Чебоксары, UWKS) / 50 км",
+      "affectedAirports": [
+        {
+          "name": "Чебоксары",
+          "icao": "UWKS",
+          "kind": "airport",
+          "lat": 56.0880752,
+          "lon": 47.3382761
+        }
+      ],
+      "inKta": false,
+      "lat": 56.1399598,
+      "lon": 47.2480999
+    },
+    {
+      "id": "30d10327d1d256d7",
+      "action": "ADD",
+      "name": "Самара",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-18T20:41:21+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6272",
+      "text": "🔴 Самара (🛩️ Курумоч, UWWW) / 100 км",
+      "affectedAirports": [
+        {
+          "name": "Курумоч",
+          "icao": "UWWW",
+          "kind": "airport",
+          "lat": 53.5057511,
+          "lon": 50.1569939
+        }
+      ],
+      "inKta": false,
+      "lat": 53.1956255,
+      "lon": 50.1014927
     }
   ],
   "forecasts": []
