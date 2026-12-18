@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:14:26.784825+00:00",
+  "updatedAt": "2026-12-18T20:34:25.360343+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -175,6 +175,45 @@
       "inKta": false,
       "lat": 52.7040093,
       "lon": 41.3773864
+    },
+    {
+      "id": "a42cd555c87a4e17",
+      "action": "ADD",
+      "name": "Ульяновск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-18T20:32:56+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6269",
+      "text": "🔴 Ульяновск (🛩️ Баратаевка, UWLL) / 50 км ",
+      "affectedAirports": [
+        {
+          "name": "Баратаевка",
+          "icao": "UWLL",
+          "kind": "airport",
+          "lat": 54.2690213,
+          "lon": 48.2248287
+        }
+      ],
+      "inKta": false,
+      "lat": 54.3150278,
+      "lon": 48.403373
+    },
+    {
+      "id": "6fa7bddeb2c6aa2d",
+      "action": "ADD",
+      "name": "Сызрань",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-18T20:32:56+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6269",
+      "text": "🔴 Сызрань / 50 км",
+      "inKta": false,
+      "lat": 53.15538,
+      "lon": 48.474121
     }
   ],
   "forecasts": []
