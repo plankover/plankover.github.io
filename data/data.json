@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:34:25.360343+00:00",
+  "updatedAt": "2026-12-18T20:40:43.012815+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -214,6 +214,21 @@
       "inKta": false,
       "lat": 53.15538,
       "lon": 48.474121
+    },
+    {
+      "id": "8fb7ee6852afbbc6",
+      "action": "ADD",
+      "name": "Победилово",
+      "icao": "USKK",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-18T20:40:00+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6271",
+      "text": "🔴🛩️ Киров - Победилово, USKK",
+      "inKta": true,
+      "lat": 58.5021703,
+      "lon": 49.3399536
     }
   ],
   "forecasts": []
