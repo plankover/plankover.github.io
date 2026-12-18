@@ -54831,22 +54831,29 @@
     "chatId": -1003822338715,
     "messageId": 6266,
     "timestamp": "2026-12-18T19:57:57+00:00",
-    "text": "🔴🛩️ Тамбов - Донское, UUOT",
+    "text": "🔴 а/д Тамбов (🛩️ Донское, UUOT) / 50 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6266",
     "events": [
       {
-        "id": "f718d8537af15798",
+        "id": "5e98001a7596a811",
         "action": "ADD",
-        "name": "Донское",
-        "icao": "UUOT",
+        "name": "Тамбов",
+        "icao": null,
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 50.0,
         "messageTimestamp": "2026-12-18T19:57:57+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6266",
-        "text": "🔴🛩️ Тамбов - Донское, UUOT",
-        "inKta": true
+        "text": "🔴 а/д Тамбов (🛩️ Донское, UUOT) / 50 км",
+        "affectedAirports": [
+          {
+            "name": "Донское",
+            "icao": "UUOT",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       }
     ]
   },
