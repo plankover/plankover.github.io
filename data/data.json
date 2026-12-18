@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:04:28.492836+00:00",
+  "updatedAt": "2026-12-18T18:40:42.674710+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -26,6 +26,21 @@
       "notamText": "СИГНАЛ КОВЕР (ПЕНЗА). АЭРОПОРТ ПЕНЗА ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС",
       "lat": 53.1953477,
       "lon": 45.0190437
+    },
+    {
+      "id": "e832f0681ecd70ec",
+      "action": "ADD",
+      "name": "Пашковский",
+      "icao": "URKK",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-18T18:38:35+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6263",
+      "text": "🔴🛩️ Краснодар - Пашковский, URKK",
+      "inKta": true,
+      "lat": 45.033714,
+      "lon": 39.1814429
     }
   ],
   "forecasts": []
