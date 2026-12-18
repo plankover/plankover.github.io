@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:50:42.117524+00:00",
+  "updatedAt": "2026-12-18T22:54:47.487029+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -51,47 +51,6 @@
       "snapshot": true,
       "lat": 51.7671248,
       "lon": 55.0978517
-    },
-    {
-      "id": "12ba9925eef1c350",
-      "action": "ADD",
-      "name": "Большое Савино",
-      "icao": "USPP",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-18T22:19:31+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6280",
-      "text": "🔴🛩️ Пермь - Большое Савино, USPP / 50 км",
-      "inKta": true,
-      "snapshot": true,
-      "lat": 57.9153712,
-      "lon": 56.0283146
-    },
-    {
-      "id": "292ea6d634bccdd4",
-      "action": "ADD",
-      "name": "Березовка (Чернушинский район, Пермский край)",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-18T22:19:31+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6280",
-      "text": "🔴 Березовка (Чернушинский район, Пермский край) (🛩️ Пермь - Большое Савино, USPP) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Большое Савино",
-          "icao": "USPP",
-          "kind": "airport",
-          "lat": 57.9153712,
-          "lon": 56.0283146
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 56.6362625,
-      "lon": 56.2832056
     },
     {
       "id": "bc2e39070571d1d8",
