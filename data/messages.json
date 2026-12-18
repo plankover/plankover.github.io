@@ -55645,5 +55645,67 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6282,
+    "timestamp": "2026-12-18T22:49:28+00:00",
+    "text": "🟢🛩️ БугуЛЬма, UWKB\n🟢🛩️ Оренбург - Центральный, UWWW\n🟢🛩️ Орск, UWOR\n🟢🛩️ Уфа, UWUU",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6282",
+    "events": [
+      {
+        "id": "b4d7aae86b5b572b",
+        "action": "REMOVE",
+        "name": "БугуЛЬма",
+        "icao": "UWKB",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-18T22:49:28+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6282",
+        "text": "🟢🛩️ БугуЛЬма, UWKB",
+        "inKta": true
+      },
+      {
+        "id": "81c78b94c46be942",
+        "action": "REMOVE",
+        "name": "Центральный",
+        "icao": "UWWW",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-18T22:49:28+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6282",
+        "text": "🟢🛩️ Оренбург - Центральный, UWWW",
+        "inKta": true
+      },
+      {
+        "id": "ececd1409344e71f",
+        "action": "REMOVE",
+        "name": "Орск",
+        "icao": "UWOR",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-18T22:49:28+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6282",
+        "text": "🟢🛩️ Орск, UWOR",
+        "inKta": true
+      },
+      {
+        "id": "83b725fecc6f8bcb",
+        "action": "REMOVE",
+        "name": "Уфа",
+        "icao": "UWUU",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-18T22:49:28+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6282",
+        "text": "🟢🛩️ Уфа, UWUU",
+        "inKta": true
+      }
+    ]
   }
 ]

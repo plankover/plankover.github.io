@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:34:47.944825+00:00",
+  "updatedAt": "2026-12-18T22:50:42.117524+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -51,63 +51,6 @@
       "snapshot": true,
       "lat": 51.7671248,
       "lon": 55.0978517
-    },
-    {
-      "id": "cdf03a6ef823f311",
-      "action": "ADD",
-      "name": "Орск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-18T22:19:31+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6280",
-      "text": "🔴 Орск (🛩️ Орск, UWOR) / 50 км",
-      "affectedAirports": [
-        {
-          "name": "Орск",
-          "icao": "UWOR",
-          "kind": "airport",
-          "lat": 51.0736434,
-          "lon": 58.5985748
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 51.2305015,
-      "lon": 58.4738015
-    },
-    {
-      "id": "da808ac5271ed5d9",
-      "action": "ADD",
-      "name": "Ленинский (Давлекановский район, Республика Башкортостан)",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-18T22:19:31+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6280",
-      "text": "🔴 Ленинский (Давлекановский район, Республика Башкортостан) (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Уфа",
-          "icao": "UWUU",
-          "kind": "airport",
-          "lat": 54.5543582,
-          "lon": 55.8822099
-        },
-        {
-          "name": "Бугульма",
-          "icao": "UWKB",
-          "kind": "airport",
-          "lat": 54.6375722,
-          "lon": 52.7976418
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 54.3544193,
-      "lon": 54.718322
     },
     {
       "id": "12ba9925eef1c350",
