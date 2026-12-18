@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:42:51.067530+00:00",
+  "updatedAt": "2026-12-18T00:32:22.172683+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -25,6 +25,21 @@
       "inKta": false,
       "lat": 47.2223323,
       "lon": 39.7096214
+    },
+    {
+      "id": "fcc56f8f4d8d5fbf",
+      "action": "ADD",
+      "name": "Геленджик",
+      "icao": "URKG",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-18T00:31:39+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6259",
+      "text": "🔴🛩️ Геленджик, URKG",
+      "inKta": true,
+      "lat": 44.58209,
+      "lon": 38.01248
     }
   ],
   "forecasts": []
