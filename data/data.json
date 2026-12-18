@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:06:18.262652+00:00",
+  "updatedAt": "2026-12-18T22:14:26.743921+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -58,30 +58,6 @@
       "lon": 39.6308884
     },
     {
-      "id": "5e98001a7596a811",
-      "action": "ADD",
-      "name": "Тамбов",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-18T19:57:57+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6266",
-      "text": "🔴 а/д Тамбов (🛩️ Донское, UUOT) / 50 км",
-      "affectedAirports": [
-        {
-          "name": "Донское",
-          "icao": "UUOT",
-          "kind": "airport",
-          "lat": 52.8060125,
-          "lon": 41.4845129
-        }
-      ],
-      "inKta": false,
-      "lat": 52.7040093,
-      "lon": 41.3773864
-    },
-    {
       "id": "2d6220c7f83100d8",
       "action": "ADD",
       "name": "Ульяновск",
@@ -134,21 +110,6 @@
       "inKta": false,
       "lat": 53.7482676,
       "lon": 46.7584818
-    },
-    {
-      "id": "690fb31307a61b3a",
-      "action": "ADD",
-      "name": "Победилово",
-      "icao": "USKK",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-18T20:40:00+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6271",
-      "text": "🔴🛩️ Киров - Победилово, USKK / 50 км",
-      "inKta": true,
-      "lat": 58.5021703,
-      "lon": 49.3399536
     },
     {
       "id": "495c3ecd035fda5f",

@@ -55363,5 +55363,67 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6279,
+    "timestamp": "2026-12-18T22:13:32+00:00",
+    "text": "🟢🛩️ Казань, UWKD\n🟢🛩️ Киров - Победилово, USKK\n🟢🛩️ Нижнекамск - Бегишево, UWKE\n🟢🛩️ Тамбов - Донское, UUOT",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6279",
+    "events": [
+      {
+        "id": "cb2eb8690d133c1b",
+        "action": "REMOVE",
+        "name": "Казань",
+        "icao": "UWKD",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-18T22:13:32+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6279",
+        "text": "🟢🛩️ Казань, UWKD",
+        "inKta": true
+      },
+      {
+        "id": "d4d2c3010fe0d4ff",
+        "action": "REMOVE",
+        "name": "Победилово",
+        "icao": "USKK",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-18T22:13:32+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6279",
+        "text": "🟢🛩️ Киров - Победилово, USKK",
+        "inKta": true
+      },
+      {
+        "id": "dd4270dac65cc06c",
+        "action": "REMOVE",
+        "name": "Бегишево",
+        "icao": "UWKE",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-18T22:13:32+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6279",
+        "text": "🟢🛩️ Нижнекамск - Бегишево, UWKE",
+        "inKta": true
+      },
+      {
+        "id": "f78276a21c56a2db",
+        "action": "REMOVE",
+        "name": "Донское",
+        "icao": "UUOT",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-18T22:13:32+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6279",
+        "text": "🟢🛩️ Тамбов - Донское, UUOT",
+        "inKta": true
+      }
+    ]
   }
 ]
