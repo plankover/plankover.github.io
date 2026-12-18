@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:20:42.256703+00:00",
+  "updatedAt": "2026-12-18T21:22:47.131561+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -355,6 +355,52 @@
       "inKta": false,
       "lat": 51.2305015,
       "lon": 58.4738015
+    },
+    {
+      "id": "7362b3a9759a2436",
+      "action": "ADD",
+      "name": "Ленинский (Давлекановский район, Республика Башкортостан)",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-18T21:22:27+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6277",
+      "text": "🔴 Ленинский (Давлекановский район, Республика Башкортостан) (🛩️ Уфа, UWUU; 🛩️ Бугульма, UWKB) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Уфа",
+          "icao": "UWUU",
+          "kind": "airport",
+          "lat": 54.5543582,
+          "lon": 55.8822099
+        },
+        {
+          "name": "Бугульма",
+          "icao": "UWKB",
+          "kind": "airport",
+          "lat": 54.6375722,
+          "lon": 52.7976418
+        }
+      ],
+      "inKta": false,
+      "lat": 54.3544193,
+      "lon": 54.718322
+    },
+    {
+      "id": "022261577b3b351a",
+      "action": "ADD",
+      "name": "Салават",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-18T21:22:27+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6277",
+      "text": "🔴 Салават / 100 км",
+      "inKta": false,
+      "lat": 53.361687,
+      "lon": 55.924641
     }
   ],
   "forecasts": []
