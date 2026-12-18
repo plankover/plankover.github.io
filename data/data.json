@@ -1,21 +1,31 @@
 {
-  "updatedAt": "2026-12-18T17:26:26.272340+00:00",
+  "updatedAt": "2026-12-18T18:04:28.492836+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "44da77cf1a70a02d",
+      "id": "7777c944b8ad06f5",
       "action": "ADD",
       "name": "Пенза",
-      "icao": "UWPP",
-      "kind": "airport",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 50.0,
       "messageTimestamp": "2026-12-18T17:24:30+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6262",
-      "text": "🔴🛩️ Пенза, UWPP",
-      "inKta": true,
-      "lat": 53.110734,
-      "lon": 45.023455
+      "text": "🔴 Пенза (🛩️ Пенза, UWPP) / 50 км",
+      "affectedAirports": [
+        {
+          "name": "Пенза",
+          "icao": "UWPP",
+          "kind": "airport",
+          "lat": 53.110734,
+          "lon": 45.023455
+        }
+      ],
+      "inKta": false,
+      "notamText": "СИГНАЛ КОВЕР (ПЕНЗА). АЭРОПОРТ ПЕНЗА ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС",
+      "lat": 53.1953477,
+      "lon": 45.0190437
     }
   ],
   "forecasts": []

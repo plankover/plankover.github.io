@@ -54648,22 +54648,36 @@
     "chatId": -1003822338715,
     "messageId": 6262,
     "timestamp": "2026-12-18T17:24:30+00:00",
-    "text": "🔴🛩️ Пенза, UWPP",
-    "entities": [],
+    "text": "🔴 Пенза (🛩️ Пенза, UWPP) / 50 км\nСИГНАЛ КОВЕР (ПЕНЗА). АЭРОПОРТ ПЕНЗА ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС",
+    "entities": [
+      {
+        "offset": 35,
+        "length": 62,
+        "type": "blockquote"
+      }
+    ],
     "sourceUrl": "https://t.me/PlanKoverTDay/6262",
     "events": [
       {
-        "id": "44da77cf1a70a02d",
+        "id": "7777c944b8ad06f5",
         "action": "ADD",
         "name": "Пенза",
-        "icao": "UWPP",
-        "kind": "airport",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 50.0,
         "messageTimestamp": "2026-12-18T17:24:30+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6262",
-        "text": "🔴🛩️ Пенза, UWPP",
-        "inKta": true
+        "text": "🔴 Пенза (🛩️ Пенза, UWPP) / 50 км",
+        "affectedAirports": [
+          {
+            "name": "Пенза",
+            "icao": "UWPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "notamText": "СИГНАЛ КОВЕР (ПЕНЗА). АЭРОПОРТ ПЕНЗА ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС"
       }
     ]
   }
