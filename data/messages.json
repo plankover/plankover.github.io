@@ -54740,22 +54740,67 @@
     "chatId": -1003822338715,
     "messageId": 6264,
     "timestamp": "2026-12-18T19:48:40+00:00",
-    "text": "🔴🛩️ Саратов - Гагарин, UWSG",
+    "text": "🔴 Новоселовка (🛩️ Пенза, UWPP; 🛩️ Саратов - Гагарин, UWSG) / 150 км\n🔴 а/д Энгельс - 2 (🛩️ Саратов - Гагарин, UWSG) / 100 км\n🔴 Сердобск / 50 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6264",
     "events": [
       {
-        "id": "b8f75628152cda5f",
+        "id": "79d066d4c67be0f3",
         "action": "ADD",
-        "name": "Гагарин",
-        "icao": "UWSG",
-        "kind": "airport",
+        "name": "Новоселовка",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 150.0,
         "messageTimestamp": "2026-12-18T19:48:40+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6264",
-        "text": "🔴🛩️ Саратов - Гагарин, UWSG",
-        "inKta": true
+        "text": "🔴 Новоселовка (🛩️ Пенза, UWPP; 🛩️ Саратов - Гагарин, UWSG) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Пенза",
+            "icao": "UWPP",
+            "kind": "airport"
+          },
+          {
+            "name": "Гагарин",
+            "icao": "UWSG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "cafcc5de285b5277",
+        "action": "ADD",
+        "name": "Энгельс - 2",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-18T19:48:40+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6264",
+        "text": "🔴 а/д Энгельс - 2 (🛩️ Саратов - Гагарин, UWSG) / 100 км",
+        "affectedAirports": [
+          {
+            "name": "Гагарин",
+            "icao": "UWSG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "b5be844b6cd3471d",
+        "action": "ADD",
+        "name": "Сердобск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-18T19:48:40+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6264",
+        "text": "🔴 Сердобск / 50 км",
+        "inKta": false
       }
     ]
   },
@@ -54802,6 +54847,59 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6266",
         "text": "🔴🛩️ Тамбов - Донское, UUOT",
         "inKta": true
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6267,
+    "timestamp": "2026-12-18T20:05:20+00:00",
+    "text": "✈️ а/к Победа, борт RA-73294 – установил код ответчика ❗️✈️ - ЧС на борту.\n\nРейс PBD514, Киров - Победилово – Пулково",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6278436687110480574"
+      },
+      {
+        "offset": 55,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6278022897076282291"
+      },
+      {
+        "offset": 57,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6276148100901904898"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6267",
+    "events": [
+      {
+        "id": "8c1261b10c8610b3",
+        "action": "UNKNOWN",
+        "messageTimestamp": "2026-12-18T20:05:20+00:00",
+        "text": "✈️ а/к Победа, борт RA-73294 – установил код ответчика ❗️✈️ - ЧС на борту.\n\nРейс PBD514, Киров - Победилово – Пулково",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6267"
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6268,
+    "timestamp": "2026-12-18T20:09:16+00:00",
+    "text": "Причина - ухудшение самочувствия пассажира.",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6268",
+    "events": [
+      {
+        "id": "276e5252e2f5312a",
+        "action": "UNKNOWN",
+        "messageTimestamp": "2026-12-18T20:09:16+00:00",
+        "text": "Причина - ухудшение самочувствия пассажира.",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6268"
       }
     ]
   }

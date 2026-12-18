@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:03:55.823405+00:00",
+  "updatedAt": "2026-12-18T20:10:45.956962+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -68,19 +68,74 @@
       "lon": 39.7096214
     },
     {
-      "id": "b8f75628152cda5f",
+      "id": "79d066d4c67be0f3",
       "action": "ADD",
-      "name": "Гагарин",
-      "icao": "UWSG",
-      "kind": "airport",
+      "name": "Новоселовка",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 150.0,
       "messageTimestamp": "2026-12-18T19:48:40+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6264",
-      "text": "🔴🛩️ Саратов - Гагарин, UWSG",
-      "inKta": true,
-      "lat": 51.7139093,
-      "lon": 46.1672319
+      "text": "🔴 Новоселовка (🛩️ Пенза, UWPP; 🛩️ Саратов - Гагарин, UWSG) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Пенза",
+          "icao": "UWPP",
+          "kind": "airport",
+          "lat": 53.110734,
+          "lon": 45.023455
+        },
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        }
+      ],
+      "inKta": false,
+      "lat": 51.9489,
+      "lon": 44.2678
+    },
+    {
+      "id": "cafcc5de285b5277",
+      "action": "ADD",
+      "name": "Энгельс - 2",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-18T19:48:40+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6264",
+      "text": "🔴 а/д Энгельс - 2 (🛩️ Саратов - Гагарин, UWSG) / 100 км",
+      "affectedAirports": [
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        }
+      ],
+      "inKta": false,
+      "lat": 51.4809114,
+      "lon": 46.2072401
+    },
+    {
+      "id": "b5be844b6cd3471d",
+      "action": "ADD",
+      "name": "Сердобск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-18T19:48:40+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6264",
+      "text": "🔴 Сердобск / 50 км",
+      "inKta": false,
+      "lat": 52.4559067,
+      "lon": 44.2029162
     },
     {
       "id": "0bd6ad346f93a7b9",
