@@ -56092,5 +56092,48 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6292,
+    "timestamp": "2026-12-19T21:18:34+00:00",
+    "text": "🔴 Дзержинск (🟡🛩️ Нижний Новгород - Стригино, UWGG) / 20 км\n🔴 Кстово / 20 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6292",
+    "events": [
+      {
+        "id": "b60a8ca712114a17",
+        "action": "ADD",
+        "name": "Дзержинск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 20.0,
+        "messageTimestamp": "2026-12-19T21:18:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6292",
+        "text": "🔴 Дзержинск (🟡🛩️ Нижний Новгород - Стригино, UWGG) / 20 км",
+        "affectedAirports": [
+          {
+            "name": "Стригино",
+            "icao": "UWGG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "2d80c2adef356d39",
+        "action": "ADD",
+        "name": "Кстово",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 20.0,
+        "messageTimestamp": "2026-12-19T21:18:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6292",
+        "text": "🔴 Кстово / 20 км",
+        "inKta": false
+      }
+    ]
   }
 ]
