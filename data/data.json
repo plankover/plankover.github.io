@@ -1,31 +1,7 @@
 {
-  "updatedAt": "2026-12-19T22:44:27.860201+00:00",
+  "updatedAt": "2026-12-19T23:48:25.947845+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "e562aebedf9e0f96",
-      "action": "ADD",
-      "name": "Пенза",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-19T19:31:01+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6285",
-      "text": "🔴 Пенза (🛩️ Пенза, UWPP) / 50 км",
-      "affectedAirports": [
-        {
-          "name": "Пенза",
-          "icao": "UWPP",
-          "kind": "airport",
-          "lat": 53.110734,
-          "lon": 45.023455
-        }
-      ],
-      "inKta": false,
-      "lat": 53.1953477,
-      "lon": 45.0190437
-    },
     {
       "id": "01b9acc1d1ca8619",
       "action": "ADD",
@@ -41,30 +17,6 @@
       "notamText": "СИГНАЛ КОВЕР (ПЕНЗА). АЭРОПОРТ ПЕНЗА ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС",
       "lat": 51.3677214,
       "lon": 42.1756878
-    },
-    {
-      "id": "5fb2d1b7ae1dfbf1",
-      "action": "ADD",
-      "name": "Тамбов",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-19T19:37:21+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6286",
-      "text": "🔴 а/д Тамбов (🛩️ Донское, UUOT) / 50 км",
-      "affectedAirports": [
-        {
-          "name": "Донское",
-          "icao": "UUOT",
-          "kind": "airport",
-          "lat": 52.8060125,
-          "lon": 41.4845129
-        }
-      ],
-      "inKta": false,
-      "lat": 52.7040093,
-      "lon": 41.3773864
     },
     {
       "id": "34f9a05b116ef56c",
@@ -224,6 +176,21 @@
       "inKta": true,
       "lat": 57.5604597,
       "lon": 40.1579512
+    },
+    {
+      "id": "dab839115d85909d",
+      "action": "ADD",
+      "name": "Победилово",
+      "icao": "USKK",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-19T23:47:12+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6298",
+      "text": "🔴🛩️ Киров - Победилово, USKK",
+      "inKta": true,
+      "lat": 58.5021703,
+      "lon": 49.3399536
     }
   ],
   "forecasts": []
