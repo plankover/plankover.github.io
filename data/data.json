@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:44:23.133049+00:00",
+  "updatedAt": "2026-12-19T21:48:45.761839+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -164,6 +164,21 @@
       "inKta": true,
       "lat": 56.0880752,
       "lon": 47.3382761
+    },
+    {
+      "id": "012d0e49c90c0f27",
+      "action": "ADD",
+      "name": "Чкалов",
+      "icao": "UWGG",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-19T21:46:30+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6294",
+      "text": "🔴🛩️ Нижний Новгород - Чкалов, UWGG",
+      "inKta": true,
+      "lat": 56.2295198,
+      "lon": 43.7840064
     }
   ],
   "forecasts": []
