@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:54:36.605822+00:00",
+  "updatedAt": "2026-12-19T22:44:27.860201+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -194,6 +194,36 @@
       "inKta": true,
       "lat": 45.033714,
       "lon": 39.1814429
+    },
+    {
+      "id": "84a835c531e923d5",
+      "action": "ADD",
+      "name": "Южный",
+      "icao": "UUBI",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-19T22:43:35+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6296",
+      "text": "🔴🛩️ Иваново - Южный, UUBI",
+      "inKta": true,
+      "lat": 56.941138,
+      "lon": 40.9389727
+    },
+    {
+      "id": "0bc2e2930bcdf446",
+      "action": "ADD",
+      "name": "Туношна",
+      "icao": "UUDL",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-19T22:43:35+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6296",
+      "text": "🔴🛩️ Ярославль - Туношна, UUDL",
+      "inKta": true,
+      "lat": 57.5604597,
+      "lon": 40.1579512
     }
   ],
   "forecasts": []
