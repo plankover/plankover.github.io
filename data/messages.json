@@ -55816,5 +55816,55 @@
         "notamText": "СИГНАЛ КОВЕР НОВОСЕЛОВКА. АЭРОПОРТЫ САРАТОВ(ГАГАРИН), ПЕНЗА ПРЕКРАТИЛИ ПРИЕМ/ВЫПУСК ВС.ТРУБА ЗАКРЫТА ПО САМАРСКОМУ РЕГ.Ц\nСИГНАЛ КОВЕР МЕДВЕДИЦА. АЭРОПОРТ САРАТОВ(ГАГАРИН) ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС, ЗАКРЫТА ТРУБА\nСИГНАЛ КОВЕР СТАРАЯ ПОЛТАВКА. АЭРОПОРТ САРАТОВ(ГАГАРИН) ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС, ТРУБА ЗАКРЫТА"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6285,
+    "timestamp": "2026-12-19T19:31:01+00:00",
+    "text": "🔴 Пенза (🛩️ Пенза, UWPP) / 50 км\nСИГНАЛ КОВЕР (ПЕНЗА). АЭРОПОРТ ПЕНЗА ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС\n\n🔴 а/д Борисоглебск / 40 км",
+    "entities": [
+      {
+        "offset": 35,
+        "length": 62,
+        "type": "blockquote"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6285",
+    "events": [
+      {
+        "id": "e562aebedf9e0f96",
+        "action": "ADD",
+        "name": "Пенза",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-19T19:31:01+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6285",
+        "text": "🔴 Пенза (🛩️ Пенза, UWPP) / 50 км",
+        "affectedAirports": [
+          {
+            "name": "Пенза",
+            "icao": "UWPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "01b9acc1d1ca8619",
+        "action": "ADD",
+        "name": "Борисоглебск",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 40.0,
+        "messageTimestamp": "2026-12-19T19:31:01+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6285",
+        "text": "🔴 а/д Борисоглебск / 40 км",
+        "inKta": false,
+        "notamText": "СИГНАЛ КОВЕР (ПЕНЗА). АЭРОПОРТ ПЕНЗА ПРЕКРАТИЛ ПРИЕМ/ВЫПУСК ВС"
+      }
+    ]
   }
 ]
