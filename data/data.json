@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:38:33.898630+00:00",
+  "updatedAt": "2026-12-19T19:52:25.783469+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -123,19 +123,53 @@
       "lon": 42.1756878
     },
     {
-      "id": "faed2acf7d799cb7",
+      "id": "5fb2d1b7ae1dfbf1",
       "action": "ADD",
-      "name": "Донское",
-      "icao": "UUOO",
+      "name": "Тамбов",
+      "icao": null,
       "kind": "airport",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 50.0,
       "messageTimestamp": "2026-12-19T19:37:21+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6286",
-      "text": "🔴🛩️ Тамбов - Донское, UUOO",
-      "inKta": true,
-      "lat": 52.8060125,
-      "lon": 41.4845129
+      "text": "🔴 а/д Тамбов (🛩️ Донское, UUOT) / 50 км",
+      "affectedAirports": [
+        {
+          "name": "Донское",
+          "icao": "UUOT",
+          "kind": "airport",
+          "lat": 52.8060125,
+          "lon": 41.4845129
+        }
+      ],
+      "inKta": false,
+      "lat": 52.7040093,
+      "lon": 41.3773864
+    },
+    {
+      "id": "3f9aa6f9b499e971",
+      "action": "ADD",
+      "name": "Центральный, Ростов на-Дону",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 60.0,
+      "messageTimestamp": "2026-12-19T19:52:07+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6287",
+      "text": "🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 60 км",
+      "affectedAirports": [
+        {
+          "name": "Платов",
+          "icao": "URRP",
+          "kind": "airport",
+          "lat": 47.4879227,
+          "lon": 39.9295997
+        }
+      ],
+      "inKta": false,
+      "notamText": "КОВЕР РОСТОВ (ЦЕНТРАЛЬНЫЙ) АЭР. РОСТОВ (ПЛАТОВ) ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС.",
+      "lat": 47.2223323,
+      "lon": 39.7096214
     }
   ],
   "forecasts": []
