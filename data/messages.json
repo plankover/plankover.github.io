@@ -55986,5 +55986,28 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6290,
+    "timestamp": "2026-12-19T20:40:44+00:00",
+    "text": "🟢🛩️ Саратов - Гагарин, UWSG",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6290",
+    "events": [
+      {
+        "id": "169c6d0ed7cb96d0",
+        "action": "REMOVE",
+        "name": "Гагарин",
+        "icao": "UWSG",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-19T20:40:44+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6290",
+        "text": "🟢🛩️ Саратов - Гагарин, UWSG",
+        "inKta": true
+      }
+    ]
   }
 ]
