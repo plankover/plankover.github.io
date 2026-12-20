@@ -56721,22 +56721,55 @@
     "chatId": -1003822338715,
     "messageId": 6311,
     "timestamp": "2026-12-20T19:26:36+00:00",
-    "text": "🔴🛩️ Тамбов - Донское, UUOT",
+    "text": "🔴 а/д Тамбов (🛩️ Донское, UUOT) / 50 км\n🔴 а/д Борисоглебск / 50 км\n\n🔴 а/д Северный, Смоленск / 80 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6311",
     "events": [
       {
-        "id": "d4543b46c017ce7a",
+        "id": "03a8d73fd5f55139",
         "action": "ADD",
-        "name": "Донское",
-        "icao": "UUOT",
+        "name": "Тамбов",
+        "icao": null,
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 50.0,
         "messageTimestamp": "2026-12-20T19:26:36+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6311",
-        "text": "🔴🛩️ Тамбов - Донское, UUOT",
-        "inKta": true
+        "text": "🔴 а/д Тамбов (🛩️ Донское, UUOT) / 50 км",
+        "affectedAirports": [
+          {
+            "name": "Донское",
+            "icao": "UUOT",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "d509470c804b0bb5",
+        "action": "ADD",
+        "name": "Борисоглебск",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-20T19:26:36+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6311",
+        "text": "🔴 а/д Борисоглебск / 50 км",
+        "inKta": false
+      },
+      {
+        "id": "b383d8a0a2a9cce6",
+        "action": "ADD",
+        "name": "Северный, Смоленск",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 80.0,
+        "messageTimestamp": "2026-12-20T19:26:36+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6311",
+        "text": "🔴 а/д Северный, Смоленск / 80 км",
+        "inKta": false
       }
     ]
   }
