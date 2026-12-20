@@ -1,32 +1,7 @@
 {
-  "updatedAt": "2026-12-20T08:08:37.006577+00:00",
+  "updatedAt": "2026-12-20T08:10:45.025481+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "5e8b6f1398cebb0f",
-      "action": "ADD",
-      "name": "Новочебоксарск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-20T08:07:07+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6308",
-      "text": "🔴 Новочебоксарск (🛩️ Чебоксары, UWKS) / 50 км",
-      "affectedAirports": [
-        {
-          "name": "Чебоксары",
-          "icao": "UWKS",
-          "kind": "airport",
-          "lat": 56.0880752,
-          "lon": 47.3382761
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 56.122651,
-      "lon": 47.4920123
-    },
     {
       "id": "387836665b092fc2",
       "action": "ADD",
