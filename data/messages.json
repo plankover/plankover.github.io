@@ -56443,5 +56443,41 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6303,
+    "timestamp": "2026-12-20T06:08:10+00:00",
+    "text": "🔴🛩️ Пенза, UWPP\n🔴🛩️ Саранск, UWPS",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6303",
+    "events": [
+      {
+        "id": "e580282fecb56b60",
+        "action": "ADD",
+        "name": "Пенза",
+        "icao": "UWPP",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-20T06:08:10+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6303",
+        "text": "🔴🛩️ Пенза, UWPP",
+        "inKta": true
+      },
+      {
+        "id": "9d6435bfba0cbcb7",
+        "action": "ADD",
+        "name": "Саранск",
+        "icao": "UWPS",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-20T06:08:10+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6303",
+        "text": "🔴🛩️ Саранск, UWPS",
+        "inKta": true
+      }
+    ]
   }
 ]

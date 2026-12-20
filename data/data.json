@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:12:24.777453+00:00",
+  "updatedAt": "2026-12-20T06:08:26.563882+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -109,15 +109,15 @@
       "lon": 41.4845129
     },
     {
-      "id": "fd8a2d595fbe9db5",
+      "id": "e580282fecb56b60",
       "action": "ADD",
       "name": "Пенза",
       "icao": "UWPP",
       "kind": "airport",
       "type": "full",
       "radiusKm": null,
-      "messageTimestamp": "2026-12-20T04:11:23+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6302",
+      "messageTimestamp": "2026-12-20T06:08:10+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6303",
       "text": "🔴🛩️ Пенза, UWPP",
       "inKta": true,
       "lat": 53.110734,
@@ -137,6 +137,21 @@
       "inKta": true,
       "lat": 51.7139093,
       "lon": 46.1672319
+    },
+    {
+      "id": "9d6435bfba0cbcb7",
+      "action": "ADD",
+      "name": "Саранск",
+      "icao": "UWPS",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-20T06:08:10+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6303",
+      "text": "🔴🛩️ Саранск, UWPS",
+      "inKta": true,
+      "lat": 54.1274695,
+      "lon": 45.2152086
     }
   ],
   "forecasts": []
