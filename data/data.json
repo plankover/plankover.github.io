@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-20T08:10:45.025481+00:00",
+  "updatedAt": "2026-12-20T10:44:26.553893+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "387836665b092fc2",
-      "action": "ADD",
-      "name": "Ухта",
-      "icao": "UUYH",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-20T08:07:07+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6308",
-      "text": "🔴🛩️ Ухта, UUYH / 50 км",
-      "inKta": true,
-      "snapshot": true,
-      "lat": 63.5654979,
-      "lon": 53.807875
-    },
     {
       "id": "6741be88d92aa807",
       "action": "ADD",
