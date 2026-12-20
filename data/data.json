@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:56:27.715651+00:00",
+  "updatedAt": "2026-12-20T04:12:24.777453+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -107,6 +107,36 @@
       "inKta": true,
       "lat": 52.8060125,
       "lon": 41.4845129
+    },
+    {
+      "id": "fd8a2d595fbe9db5",
+      "action": "ADD",
+      "name": "Пенза",
+      "icao": "UWPP",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-20T04:11:23+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6302",
+      "text": "🔴🛩️ Пенза, UWPP",
+      "inKta": true,
+      "lat": 53.110734,
+      "lon": 45.023455
+    },
+    {
+      "id": "bd4c63875ba7a84f",
+      "action": "ADD",
+      "name": "Гагарин",
+      "icao": "UWSG",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-20T04:11:23+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6302",
+      "text": "🔴🛩️ Саратов - Гагарин, UWSG",
+      "inKta": true,
+      "lat": 51.7139093,
+      "lon": 46.1672319
     }
   ],
   "forecasts": []
