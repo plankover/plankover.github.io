@@ -56502,5 +56502,41 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6305,
+    "timestamp": "2026-12-20T06:11:55+00:00",
+    "text": "🔴🛩️ Ухта, UUYH\n🔴🛩️ Чебоксары, UWKS",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6305",
+    "events": [
+      {
+        "id": "02394de0bc695f9b",
+        "action": "ADD",
+        "name": "Ухта",
+        "icao": "UUYH",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-20T06:11:55+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6305",
+        "text": "🔴🛩️ Ухта, UUYH",
+        "inKta": true
+      },
+      {
+        "id": "8adc8c0878254ffa",
+        "action": "ADD",
+        "name": "Чебоксары",
+        "icao": "UWKS",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-20T06:11:55+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6305",
+        "text": "🔴🛩️ Чебоксары, UWKS",
+        "inKta": true
+      }
+    ]
   }
 ]

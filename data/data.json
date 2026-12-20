@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:10:47.492421+00:00",
+  "updatedAt": "2026-12-20T06:12:30.622582+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -137,6 +137,36 @@
       "inKta": true,
       "lat": 54.1274695,
       "lon": 45.2152086
+    },
+    {
+      "id": "02394de0bc695f9b",
+      "action": "ADD",
+      "name": "Ухта",
+      "icao": "UUYH",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-20T06:11:55+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6305",
+      "text": "🔴🛩️ Ухта, UUYH",
+      "inKta": true,
+      "lat": 63.5654979,
+      "lon": 53.807875
+    },
+    {
+      "id": "8adc8c0878254ffa",
+      "action": "ADD",
+      "name": "Чебоксары",
+      "icao": "UWKS",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-20T06:11:55+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6305",
+      "text": "🔴🛩️ Чебоксары, UWKS",
+      "inKta": true,
+      "lat": 56.0880752,
+      "lon": 47.3382761
     }
   ],
   "forecasts": []
