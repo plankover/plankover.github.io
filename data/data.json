@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:56:26.775962+00:00",
+  "updatedAt": "2026-12-20T02:36:26.483390+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -64,30 +64,6 @@
       "lon": 42.3063935
     },
     {
-      "id": "b60a8ca712114a17",
-      "action": "ADD",
-      "name": "Дзержинск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 20.0,
-      "messageTimestamp": "2026-12-19T21:18:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6292",
-      "text": "🔴 Дзержинск (🟡🛩️ Нижний Новгород - Стригино, UWGG) / 20 км",
-      "affectedAirports": [
-        {
-          "name": "Стригино",
-          "icao": "UWGG",
-          "kind": "airport",
-          "lat": 56.2295198,
-          "lon": 43.7840064
-        }
-      ],
-      "inKta": false,
-      "lat": 56.2382157,
-      "lon": 43.4617405
-    },
-    {
       "id": "2d80c2adef356d39",
       "action": "ADD",
       "name": "Кстово",
@@ -103,21 +79,6 @@
       "lon": 44.198032
     },
     {
-      "id": "012d0e49c90c0f27",
-      "action": "ADD",
-      "name": "Чкалов",
-      "icao": "UWGG",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-19T21:46:30+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6294",
-      "text": "🔴🛩️ Нижний Новгород - Чкалов, UWGG",
-      "inKta": true,
-      "lat": 56.2295198,
-      "lon": 43.7840064
-    },
-    {
       "id": "968d61ca741cbb73",
       "action": "ADD",
       "name": "Пашковский",
@@ -131,51 +92,6 @@
       "inKta": true,
       "lat": 45.033714,
       "lon": 39.1814429
-    },
-    {
-      "id": "84a835c531e923d5",
-      "action": "ADD",
-      "name": "Южный",
-      "icao": "UUBI",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-19T22:43:35+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6296",
-      "text": "🔴🛩️ Иваново - Южный, UUBI",
-      "inKta": true,
-      "lat": 56.941138,
-      "lon": 40.9389727
-    },
-    {
-      "id": "0bc2e2930bcdf446",
-      "action": "ADD",
-      "name": "Туношна",
-      "icao": "UUDL",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-19T22:43:35+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6296",
-      "text": "🔴🛩️ Ярославль - Туношна, UUDL",
-      "inKta": true,
-      "lat": 57.5604597,
-      "lon": 40.1579512
-    },
-    {
-      "id": "dab839115d85909d",
-      "action": "ADD",
-      "name": "Победилово",
-      "icao": "USKK",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-19T23:47:12+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6298",
-      "text": "🔴🛩️ Киров - Победилово, USKK",
-      "inKta": true,
-      "lat": 58.5021703,
-      "lon": 49.3399536
     }
   ],
   "forecasts": []

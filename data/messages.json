@@ -56322,5 +56322,67 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6300,
+    "timestamp": "2026-12-20T02:35:36+00:00",
+    "text": "🟢🛩️ Иваново - Южный, UUBI\n🟢🛩️ Киров, USKK\n🟢🛩️ Нижний Новгород - Чкалов, UWGG\n🟢🛩️ Ярославль - Туношна, UUDL",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6300",
+    "events": [
+      {
+        "id": "0cd380285ccd8363",
+        "action": "REMOVE",
+        "name": "Южный",
+        "icao": "UUBI",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-20T02:35:36+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6300",
+        "text": "🟢🛩️ Иваново - Южный, UUBI",
+        "inKta": true
+      },
+      {
+        "id": "fd735853331d599e",
+        "action": "REMOVE",
+        "name": "Киров",
+        "icao": "USKK",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-20T02:35:36+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6300",
+        "text": "🟢🛩️ Киров, USKK",
+        "inKta": true
+      },
+      {
+        "id": "c4ee3b7aab7e8778",
+        "action": "REMOVE",
+        "name": "Чкалов",
+        "icao": "UWGG",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-20T02:35:36+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6300",
+        "text": "🟢🛩️ Нижний Новгород - Чкалов, UWGG",
+        "inKta": true
+      },
+      {
+        "id": "3c737fb7983a608d",
+        "action": "REMOVE",
+        "name": "Туношна",
+        "icao": "UUDL",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-20T02:35:36+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6300",
+        "text": "🟢🛩️ Ярославль - Туношна, UUDL",
+        "inKta": true
+      }
+    ]
   }
 ]
