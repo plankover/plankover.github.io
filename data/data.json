@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:44:27.437552+00:00",
+  "updatedAt": "2026-12-21T03:02:46.070475+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -55,6 +55,21 @@
       "inKta": false,
       "lat": 54.823085,
       "lon": 32.0231288
+    },
+    {
+      "id": "cf100222764271c0",
+      "action": "ADD",
+      "name": "Беслан",
+      "icao": "URMO",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-21T03:01:27+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6314",
+      "text": "🔴🛩️ Владикавказ - Беслан, URMO",
+      "inKta": true,
+      "lat": 43.2046416,
+      "lon": 44.609822
     }
   ],
   "forecasts": []

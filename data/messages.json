@@ -56818,5 +56818,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6314,
+    "timestamp": "2026-12-21T03:01:27+00:00",
+    "text": "🔴🛩️ Владикавказ - Беслан, URMO",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6314",
+    "events": [
+      {
+        "id": "cf100222764271c0",
+        "action": "ADD",
+        "name": "Беслан",
+        "icao": "URMO",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-21T03:01:27+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6314",
+        "text": "🔴🛩️ Владикавказ - Беслан, URMO",
+        "inKta": true
+      }
+    ]
   }
 ]
