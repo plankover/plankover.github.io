@@ -56886,22 +56886,35 @@
     "chatId": -1003822338715,
     "messageId": 6317,
     "timestamp": "2026-12-21T21:52:07+00:00",
-    "text": "🔴🛩️ Калуга - Грабцево, UUBC",
+    "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км\n🔴 а/д Клоково, Тула / 70 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6317",
     "events": [
       {
-        "id": "4c33d68dd9843426",
+        "id": "e0376a206e01cf9e",
         "action": "ADD",
         "name": "Грабцево",
         "icao": "UUBC",
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 70.0,
         "messageTimestamp": "2026-12-21T21:52:07+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6317",
-        "text": "🔴🛩️ Калуга - Грабцево, UUBC",
+        "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
         "inKta": true
+      },
+      {
+        "id": "74a9672b41b52758",
+        "action": "ADD",
+        "name": "Клоково, Тула",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-21T21:52:07+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6317",
+        "text": "🔴 а/д Клоково, Тула / 70 км",
+        "inKta": false
       }
     ]
   }
