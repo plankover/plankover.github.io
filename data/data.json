@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:42:27.818335+00:00",
+  "updatedAt": "2026-12-22T16:52:26.864668+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -31,55 +31,6 @@
       "inKta": false,
       "lat": 54.2418249,
       "lon": 37.6000197
-    },
-    {
-      "id": "31d6868a47a298d1",
-      "action": "ADD",
-      "name": "Внуково",
-      "icao": "UUWW",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-22T14:36:54+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6322",
-      "text": "🟡🛩️ Москва - Внуково, UUWW / 100 км (азимуты 150-330) ",
-      "sector": {
-        "radiusKm": 100.0,
-        "startAzimuth": 150,
-        "endAzimuth": 330
-      },
-      "inKta": true,
-      "lat": 55.5995278,
-      "lon": 37.2735752
-    },
-    {
-      "id": "a0175ebedbad289d",
-      "action": "ADD",
-      "name": "Домодедово",
-      "icao": "UUDD",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-22T15:13:44+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6323",
-      "text": "🔄🟡🛩️ Домодедово, UUDD (🔴🛩️ Раменское - Жуковский, UUBW) / 100 км (азимуты 030-270)",
-      "sector": {
-        "radiusKm": 100.0,
-        "startAzimuth": 30,
-        "endAzimuth": 270
-      },
-      "inKta": true,
-      "affectedAirports": [
-        {
-          "name": "Жуковский",
-          "icao": "UUBW",
-          "kind": "airport",
-          "lat": 55.5496554,
-          "lon": 38.1547897
-        }
-      ],
-      "lat": 55.4087122,
-      "lon": 37.9094307
     },
     {
       "id": "f3c25062356f1d53",
@@ -155,6 +106,90 @@
       "inKta": true,
       "lat": 54.1274695,
       "lon": 45.2152086
+    },
+    {
+      "id": "9e8711777ae82aec",
+      "action": "ADD",
+      "name": "Дзержинск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 20.0,
+      "messageTimestamp": "2026-12-22T16:51:34+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6326",
+      "text": "🔴 Дзержинск (🟡🛩️ Нижний Новгород - Стригино, UWGG) / 20 км",
+      "affectedAirports": [
+        {
+          "name": "Стригино",
+          "icao": "UWGG",
+          "kind": "airport",
+          "lat": 56.2295198,
+          "lon": 43.7840064
+        }
+      ],
+      "inKta": false,
+      "lat": 56.2382157,
+      "lon": 43.4617405
+    },
+    {
+      "id": "647d3106d02caa66",
+      "action": "ADD",
+      "name": "Киржач",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 20.0,
+      "messageTimestamp": "2026-12-22T16:51:34+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6326",
+      "text": "🔴 а/д Киржач / 20 км ",
+      "inKta": false,
+      "lat": 56.1555332,
+      "lon": 38.8326305
+    },
+    {
+      "id": "99e1d5d0dc823ae8",
+      "action": "ADD",
+      "name": "Кстово",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 20.0,
+      "messageTimestamp": "2026-12-22T16:51:34+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6326",
+      "text": "🔴 Кстово / 20 км",
+      "inKta": false,
+      "lat": 56.149551,
+      "lon": 44.198032
+    },
+    {
+      "id": "afcd4d4d70ab674b",
+      "action": "ADD",
+      "name": "Мордвины",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-22T16:51:34+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6326",
+      "text": "🔴 Мордвины / 50 км",
+      "inKta": false,
+      "lat": 56.1167205,
+      "lon": 41.4156192
+    },
+    {
+      "id": "64bc553ea6fb2aa9",
+      "action": "ADD",
+      "name": "Туношна",
+      "icao": "UUDL",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-22T16:52:19+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6328",
+      "text": "🔴🛩️ Ярославль - Туношна, UUDL / 50 км",
+      "inKta": true,
+      "lat": 57.5604597,
+      "lon": 40.1579512
     }
   ],
   "forecasts": []
