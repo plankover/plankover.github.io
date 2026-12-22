@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:54:28.583095+00:00",
+  "updatedAt": "2026-12-22T15:14:25.991340+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -71,6 +71,21 @@
       "inKta": true,
       "lat": 55.4087122,
       "lon": 37.9094307
+    },
+    {
+      "id": "22a00aa483ecb586",
+      "action": "ADD",
+      "name": "Жуковский",
+      "icao": "UUBW",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-22T15:13:44+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6323",
+      "text": "🔴🛩️ Москва - Жуковский, UUBW",
+      "inKta": true,
+      "lat": 55.5496554,
+      "lon": 38.1547897
     }
   ],
   "forecasts": []
