@@ -57365,5 +57365,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6330,
+    "timestamp": "2026-12-22T18:57:43+00:00",
+    "text": "🟡🛩️ Домодедово, UUDD",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6330",
+    "events": [
+      {
+        "id": "0b313b068f3e828b",
+        "action": "ADD",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-22T18:57:43+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6330",
+        "text": "🟡🛩️ Домодедово, UUDD",
+        "inKta": true
+      }
+    ]
   }
 ]
