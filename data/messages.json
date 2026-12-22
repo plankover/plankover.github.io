@@ -57411,5 +57411,195 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6332,
+    "timestamp": "2026-12-22T20:01:08+00:00",
+    "text": "🕒 Актуальные ограничения на 23:00 мск\n\n🔴🛩️ Калуга - Грабцево, UUBC / 70 км\n🔴🛩️ Нижний Новгород - Стригино, UWGG / 70 км \n🔴🛩️ Ярославль - Туношна, UUDL / 50 км\n🟡🛩️ Домодедово, UUDD / 100 км (азимуты 090-270) \n\n🔴 а/д Клоково, Тула / 70 км\n🔴 а/д Дягилево, Рязань / 70 км\n🔴 а/д Саваслейка / 50 км\n🔴 а/д Семязино, Владимир / 30 км \n🔴 Дзержинск / 20 км  \n🔴 Кстово / 20 км\n🔴 Мордвины / 50 км\n🔴 Костерёво / 30 км",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6278477897321685413"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6332",
+    "events": [
+      {
+        "id": "e6d57880de19841f",
+        "action": "ADD",
+        "name": "Грабцево",
+        "icao": "UUBC",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-22T20:01:08+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6332",
+        "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "a7bf8d1a60f0520e",
+        "action": "ADD",
+        "name": "Стригино",
+        "icao": "UWGG",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-22T20:01:08+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6332",
+        "text": "🔴🛩️ Нижний Новгород - Стригино, UWGG / 70 км ",
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "139457d78b71aa2a",
+        "action": "ADD",
+        "name": "Туношна",
+        "icao": "UUDL",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-22T20:01:08+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6332",
+        "text": "🔴🛩️ Ярославль - Туношна, UUDL / 50 км",
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "40a15a953292b44d",
+        "action": "ADD",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-22T20:01:08+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6332",
+        "text": "🟡🛩️ Домодедово, UUDD / 100 км (азимуты 090-270) ",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 90,
+          "endAzimuth": 270
+        },
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "df246d6ea58aad8f",
+        "action": "ADD",
+        "name": "Клоково, Тула",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-22T20:01:08+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6332",
+        "text": "🔴 а/д Клоково, Тула / 70 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "d4feecc78c606309",
+        "action": "ADD",
+        "name": "Дягилево, Рязань",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-22T20:01:08+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6332",
+        "text": "🔴 а/д Дягилево, Рязань / 70 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "2cd3131754c5f566",
+        "action": "ADD",
+        "name": "Саваслейка",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-22T20:01:08+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6332",
+        "text": "🔴 а/д Саваслейка / 50 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "9136c9740a7d7fbf",
+        "action": "ADD",
+        "name": "Семязино, Владимир",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-22T20:01:08+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6332",
+        "text": "🔴 а/д Семязино, Владимир / 30 км ",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "e1a7dd318d8fb250",
+        "action": "ADD",
+        "name": "Дзержинск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 20.0,
+        "messageTimestamp": "2026-12-22T20:01:08+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6332",
+        "text": "🔴 Дзержинск / 20 км ",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "a587bddfd5956f9f",
+        "action": "ADD",
+        "name": "Кстово",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 20.0,
+        "messageTimestamp": "2026-12-22T20:01:08+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6332",
+        "text": "🔴 Кстово / 20 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "139edf2970e94900",
+        "action": "ADD",
+        "name": "Мордвины",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-22T20:01:08+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6332",
+        "text": "🔴 Мордвины / 50 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "a7bc2cd21848a6e3",
+        "action": "ADD",
+        "name": "Костерёво",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-22T20:01:08+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6332",
+        "text": "🔴 Костерёво / 30 км",
+        "inKta": false,
+        "snapshot": true
+      }
+    ]
   }
 ]
