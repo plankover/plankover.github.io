@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:52:26.864668+00:00",
+  "updatedAt": "2026-12-22T17:08:30.310019+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -91,21 +91,6 @@
       "inKta": false,
       "lat": 55.9287862,
       "lon": 39.6201571
-    },
-    {
-      "id": "a1a51cd2281333e0",
-      "action": "ADD",
-      "name": "Саранск",
-      "icao": "UWPS",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-22T16:41:58+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6325",
-      "text": "🔴🛩️ Саранск, UWPS / 50 км",
-      "inKta": true,
-      "lat": 54.1274695,
-      "lon": 45.2152086
     },
     {
       "id": "9e8711777ae82aec",
