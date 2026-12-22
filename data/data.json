@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-22T03:24:42.330514+00:00",
+  "updatedAt": "2026-12-22T04:10:48.423667+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [
-    {
-      "id": "74a9672b41b52758",
-      "action": "ADD",
-      "name": "Клоково, Тула",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-21T21:52:07+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6317",
-      "text": "🔴 а/д Клоково, Тула / 70 км",
-      "inKta": false,
-      "lat": 54.2418249,
-      "lon": 37.6000197
-    }
-  ],
+  "restrictions": [],
   "forecasts": []
 }
