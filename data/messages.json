@@ -57116,5 +57116,67 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6324,
+    "timestamp": "2026-12-22T16:18:41+00:00",
+    "text": "🔴 а/д Дягилево, Рязань / 70 км\n🔴 а/д Саваслейка / 50 км\n🔴 а/д Семязино, Владимир / 30 км \n🔴 Костерёво / 30 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6324",
+    "events": [
+      {
+        "id": "f3c25062356f1d53",
+        "action": "ADD",
+        "name": "Дягилево, Рязань",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-22T16:18:41+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6324",
+        "text": "🔴 а/д Дягилево, Рязань / 70 км",
+        "inKta": false
+      },
+      {
+        "id": "1c67cea08181aa22",
+        "action": "ADD",
+        "name": "Саваслейка",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-22T16:18:41+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6324",
+        "text": "🔴 а/д Саваслейка / 50 км",
+        "inKta": false
+      },
+      {
+        "id": "f0343168ea58985a",
+        "action": "ADD",
+        "name": "Семязино, Владимир",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-22T16:18:41+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6324",
+        "text": "🔴 а/д Семязино, Владимир / 30 км ",
+        "inKta": false
+      },
+      {
+        "id": "9d05c2037432c82d",
+        "action": "ADD",
+        "name": "Костерёво",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-22T16:18:41+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6324",
+        "text": "🔴 Костерёво / 30 км",
+        "inKta": false
+      }
+    ]
   }
 ]

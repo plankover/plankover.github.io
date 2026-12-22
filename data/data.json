@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:22:29.404517+00:00",
+  "updatedAt": "2026-12-22T16:20:45.184588+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -80,6 +80,66 @@
       ],
       "lat": 55.4087122,
       "lon": 37.9094307
+    },
+    {
+      "id": "f3c25062356f1d53",
+      "action": "ADD",
+      "name": "Дягилево, Рязань",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-22T16:18:41+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6324",
+      "text": "🔴 а/д Дягилево, Рязань / 70 км",
+      "inKta": false,
+      "lat": 54.6571958,
+      "lon": 39.6308884
+    },
+    {
+      "id": "1c67cea08181aa22",
+      "action": "ADD",
+      "name": "Саваслейка",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-22T16:18:41+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6324",
+      "text": "🔴 а/д Саваслейка / 50 км",
+      "inKta": false,
+      "lat": 55.439058,
+      "lon": 42.3063935
+    },
+    {
+      "id": "f0343168ea58985a",
+      "action": "ADD",
+      "name": "Семязино, Владимир",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 30.0,
+      "messageTimestamp": "2026-12-22T16:18:41+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6324",
+      "text": "🔴 а/д Семязино, Владимир / 30 км ",
+      "inKta": false,
+      "lat": 56.1269091,
+      "lon": 40.3173426
+    },
+    {
+      "id": "9d05c2037432c82d",
+      "action": "ADD",
+      "name": "Костерёво",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 30.0,
+      "messageTimestamp": "2026-12-22T16:18:41+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6324",
+      "text": "🔴 Костерёво / 30 км",
+      "inKta": false,
+      "lat": 55.9287862,
+      "lon": 39.6201571
     }
   ],
   "forecasts": []
