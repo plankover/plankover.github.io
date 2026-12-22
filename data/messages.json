@@ -57178,5 +57178,28 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6325,
+    "timestamp": "2026-12-22T16:41:58+00:00",
+    "text": "🔴🛩️ Саранск, UWPS / 50 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6325",
+    "events": [
+      {
+        "id": "a1a51cd2281333e0",
+        "action": "ADD",
+        "name": "Саранск",
+        "icao": "UWPS",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-22T16:41:58+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6325",
+        "text": "🔴🛩️ Саранск, UWPS / 50 км",
+        "inKta": true
+      }
+    ]
   }
 ]
