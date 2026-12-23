@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:14:27.281121+00:00",
+  "updatedAt": "2026-12-23T09:22:31.386462+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -218,19 +218,28 @@
       "lon": 32.3276803
     },
     {
-      "id": "36de75c3e2883c41",
+      "id": "da9811db27e0b59b",
       "action": "ADD",
-      "name": "Пулково",
-      "icao": "ULLI",
-      "kind": "airport",
+      "name": "Громово",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 100.0,
       "messageTimestamp": "2026-12-23T09:13:58+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6341",
-      "text": "🔴🛩️ Пулково, ULLI",
-      "inKta": true,
-      "lat": 59.8016986,
-      "lon": 30.2676011
+      "text": "🔴 Громово (🛩️ Пулково, ULLI) / 100 км",
+      "affectedAirports": [
+        {
+          "name": "Пулково",
+          "icao": "ULLI",
+          "kind": "airport",
+          "lat": 59.8016986,
+          "lon": 30.2676011
+        }
+      ],
+      "inKta": false,
+      "lat": 58.5167531,
+      "lon": 33.5477018
     }
   ],
   "forecasts": []
