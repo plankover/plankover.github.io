@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:02:35.782161+00:00",
+  "updatedAt": "2026-12-23T09:06:26.390637+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -202,7 +202,7 @@
       "lon": 33.5418624
     },
     {
-      "id": "6bb0741a35906b35",
+      "id": "7a99b0173b3b1a33",
       "action": "ADD",
       "name": "Новый Уренгой",
       "icao": "USMU",
@@ -217,16 +217,16 @@
       "lon": 76.5260643
     },
     {
-      "id": "5b758d5924682b3d",
+      "id": "a5e24b8b4297ebf7",
       "action": "ADD",
       "name": "Волхов",
       "icao": null,
       "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 100.0,
       "messageTimestamp": "2026-12-23T08:59:26+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6340",
-      "text": "🔴 Волхов",
+      "text": "🔴 Волхов / 100 км",
       "inKta": false,
       "notamText": "КОВЕР РАЙОН АЭРОПОРТ НОВЫЙ УРЕНГОЙ ПРЕКРАТИЛИ ПРИЕМ/ВЫПУСК ВС",
       "lat": 59.9275868,

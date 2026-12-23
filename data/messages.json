@@ -57991,7 +57991,7 @@
     "chatId": -1003822338715,
     "messageId": 6340,
     "timestamp": "2026-12-23T08:59:26+00:00",
-    "text": "🔴🛩️ Новый Уренгой, USMU / 50 км\nКОВЕР РАЙОН АЭРОПОРТ НОВЫЙ УРЕНГОЙ ПРЕКРАТИЛИ ПРИЕМ/ВЫПУСК ВС\n\n🔴 Волхов",
+    "text": "🔴🛩️ Новый Уренгой, USMU / 50 км\nКОВЕР РАЙОН АЭРОПОРТ НОВЫЙ УРЕНГОЙ ПРЕКРАТИЛИ ПРИЕМ/ВЫПУСК ВС\n\n🔴 Волхов / 100 км",
     "entities": [
       {
         "offset": 34,
@@ -58002,7 +58002,7 @@
     "sourceUrl": "https://t.me/PlanKoverTDay/6340",
     "events": [
       {
-        "id": "6bb0741a35906b35",
+        "id": "7a99b0173b3b1a33",
         "action": "ADD",
         "name": "Новый Уренгой",
         "icao": "USMU",
@@ -58015,16 +58015,16 @@
         "inKta": true
       },
       {
-        "id": "5b758d5924682b3d",
+        "id": "a5e24b8b4297ebf7",
         "action": "ADD",
         "name": "Волхов",
         "icao": null,
         "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 100.0,
         "messageTimestamp": "2026-12-23T08:59:26+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6340",
-        "text": "🔴 Волхов",
+        "text": "🔴 Волхов / 100 км",
         "inKta": false,
         "notamText": "КОВЕР РАЙОН АЭРОПОРТ НОВЫЙ УРЕНГОЙ ПРЕКРАТИЛИ ПРИЕМ/ВЫПУСК ВС"
       }
