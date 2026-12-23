@@ -57986,5 +57986,28 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6340,
+    "timestamp": "2026-12-23T08:59:26+00:00",
+    "text": "🔴 Волхов",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6340",
+    "events": [
+      {
+        "id": "842fb8e8ab45ea77",
+        "action": "ADD",
+        "name": "Волхов",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-23T08:59:26+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6340",
+        "text": "🔴 Волхов",
+        "inKta": false
+      }
+    ]
   }
 ]

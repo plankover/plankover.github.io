@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:58:30.909477+00:00",
+  "updatedAt": "2026-12-23T09:01:14.536854+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -200,6 +200,21 @@
       "inKta": false,
       "lat": 59.644323,
       "lon": 33.5418624
+    },
+    {
+      "id": "842fb8e8ab45ea77",
+      "action": "ADD",
+      "name": "Волхов",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-23T08:59:26+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6340",
+      "text": "🔴 Волхов",
+      "inKta": false,
+      "lat": 59.9275868,
+      "lon": 32.3276803
     }
   ],
   "forecasts": []
