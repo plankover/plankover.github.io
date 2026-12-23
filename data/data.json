@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T16:28:27.324878+00:00",
+  "updatedAt": "2026-12-23T16:32:28.958817+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -87,16 +87,16 @@
       "lon": 39.9347532
     },
     {
-      "id": "3c8ec5374bc0a717",
+      "id": "dbf7942e7d8ef8a4",
       "action": "ADD",
       "name": "Невинномыск",
       "icao": null,
       "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 30.0,
       "messageTimestamp": "2026-12-23T16:26:47+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6349",
-      "text": "🔴 Невинномыск / 30 см",
+      "text": "🔴 Невинномыск / 30 км",
       "inKta": false
     }
   ],
