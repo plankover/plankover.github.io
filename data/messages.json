@@ -57817,5 +57817,69 @@
         "snapshot": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6335,
+    "timestamp": "2026-12-23T07:27:25+00:00",
+    "text": "🟢🛩️ Домодедово, UUDD",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6335",
+    "events": [
+      {
+        "id": "c198f6ded6e67d2d",
+        "action": "REMOVE",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-23T07:27:25+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6335",
+        "text": "🟢🛩️ Домодедово, UUDD",
+        "inKta": true
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6336,
+    "timestamp": "2026-12-23T07:27:49+00:00",
+    "text": "🟡🛩️ Шереметьево, UUEE / 100 км (азимуты 270-030)\n\n🔴 а/д Старая Русса / 100 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6336",
+    "events": [
+      {
+        "id": "ed38f49726ad9711",
+        "action": "ADD",
+        "name": "Шереметьево",
+        "icao": "UUEE",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-23T07:27:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6336",
+        "text": "🟡🛩️ Шереметьево, UUEE / 100 км (азимуты 270-030)",
+        "sector": {
+          "radiusKm": 100.0,
+          "startAzimuth": 270,
+          "endAzimuth": 30
+        },
+        "inKta": true
+      },
+      {
+        "id": "f9be9e51cef7a8e7",
+        "action": "ADD",
+        "name": "Старая Русса",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-23T07:27:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6336",
+        "text": "🔴 а/д Старая Русса / 100 км",
+        "inKta": false
+      }
+    ]
   }
 ]
