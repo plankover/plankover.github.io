@@ -1,37 +1,7 @@
 {
-  "updatedAt": "2026-12-23T16:50:48.352929+00:00",
+  "updatedAt": "2026-12-23T17:06:25.954232+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "55c3fea03aea9c66",
-      "action": "ADD",
-      "name": "Пашковский",
-      "icao": "URKK",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 30.0,
-      "messageTimestamp": "2026-12-23T16:11:16+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6347",
-      "text": "🔴🛩️ Краснодар - Пашковский, URKK / 30 км",
-      "inKta": true,
-      "lat": 45.033714,
-      "lon": 39.1814429
-    },
-    {
-      "id": "9b7295b0c4e311d4",
-      "action": "ADD",
-      "name": "Афипский",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 30.0,
-      "messageTimestamp": "2026-12-23T16:11:16+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6347",
-      "text": "🔴 Афипский / 30 км",
-      "inKta": false,
-      "lat": 44.9040435,
-      "lon": 38.8426821
-    },
     {
       "id": "b5e2a0d4533bbe81",
       "action": "ADD",

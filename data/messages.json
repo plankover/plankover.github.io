@@ -58396,5 +58396,54 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6351,
+    "timestamp": "2026-12-23T17:06:21+00:00",
+    "text": "🟢🛩️ Краснодар - Пашковский URKK\n🟢 Афипский\n🟢 Невинномысск",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6351",
+    "events": [
+      {
+        "id": "3d3c369d8b51e487",
+        "action": "REMOVE",
+        "name": "Пашковский",
+        "icao": "URKK",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-23T17:06:21+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6351",
+        "text": "🟢🛩️ Краснодар - Пашковский URKK",
+        "inKta": true
+      },
+      {
+        "id": "c949e222b4654c76",
+        "action": "REMOVE",
+        "name": "Афипский",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-23T17:06:21+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6351",
+        "text": "🟢 Афипский",
+        "inKta": false
+      },
+      {
+        "id": "99e1c0b518bfd9c6",
+        "action": "REMOVE",
+        "name": "Невинномысск",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-23T17:06:21+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6351",
+        "text": "🟢 Невинномысск",
+        "inKta": false
+      }
+    ]
   }
 ]
