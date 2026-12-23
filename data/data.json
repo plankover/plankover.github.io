@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:22:31.386462+00:00",
+  "updatedAt": "2026-12-23T09:38:27.808441+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -167,26 +167,6 @@
       "lon": 37.2735752
     },
     {
-      "id": "17f8922835ec90ca",
-      "action": "ADD",
-      "name": "Пулково",
-      "icao": "ULLI",
-      "kind": "airport",
-      "type": "partial",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-23T08:57:39+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6339",
-      "text": "🟡🛩️ Санкт-Петербург - Пулково, ULLI / 100 км (азимуты 000-180)",
-      "sector": {
-        "radiusKm": 100.0,
-        "startAzimuth": 0,
-        "endAzimuth": 180
-      },
-      "inKta": true,
-      "lat": 59.8016986,
-      "lon": 30.2676011
-    },
-    {
       "id": "1b1e5a8743f5e20f",
       "action": "ADD",
       "name": "Тихвин",
@@ -216,30 +196,6 @@
       "notamText": "КОВЕР РАЙОН АЭРОПОРТ НОВЫЙ УРЕНГОЙ ПРЕКРАТИЛИ ПРИЕМ/ВЫПУСК ВС",
       "lat": 59.9275868,
       "lon": 32.3276803
-    },
-    {
-      "id": "da9811db27e0b59b",
-      "action": "ADD",
-      "name": "Громово",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-23T09:13:58+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6341",
-      "text": "🔴 Громово (🛩️ Пулково, ULLI) / 100 км",
-      "affectedAirports": [
-        {
-          "name": "Пулково",
-          "icao": "ULLI",
-          "kind": "airport",
-          "lat": 59.8016986,
-          "lon": 30.2676011
-        }
-      ],
-      "inKta": false,
-      "lat": 58.5167531,
-      "lon": 33.5477018
     }
   ],
   "forecasts": []
