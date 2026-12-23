@@ -58343,5 +58343,28 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6349,
+    "timestamp": "2026-12-23T16:26:47+00:00",
+    "text": "🔴 Невинномыск / 30 см",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6349",
+    "events": [
+      {
+        "id": "3c8ec5374bc0a717",
+        "action": "ADD",
+        "name": "Невинномыск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-23T16:26:47+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6349",
+        "text": "🔴 Невинномыск / 30 см",
+        "inKta": false
+      }
+    ]
   }
 ]
