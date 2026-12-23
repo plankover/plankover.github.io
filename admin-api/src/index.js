@@ -52,8 +52,45 @@ function response(body, status = 200, headers = {}) {
   return new Response(body, { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...headers } });
 }
 function json(data, status = 200, headers = {}) { return response(JSON.stringify(data), status, headers); }
-function cors(env) {
-  return { "Access-Control-Allow-Origin": env.CORS_ORIGIN, "Access-Control-Allow-Credentials": "true", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Allow-Methods": "GET,POST,OPTIONS", "Vary": "Origin" };
+const SITE_ORIGIN = "https://plankover.github.io";
+function allowedOrigin(origin, env) {
+  return origin === env.CORS_ORIGIN || origin === SITE_ORIGIN;
+}
+function cors(env, origin = env.CORS_ORIGIN) {
+  return { "Access-Control-Allow-Origin": allowedOrigin(origin, env) ? origin : env.CORS_ORIGIN, "Access-Control-Allow-Credentials": "true", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Allow-Methods": "GET,POST,OPTIONS", "Vary": "Origin" };
+}
+async function ensureRefreshTable(env) {
+  await env.DB.prepare("CREATE TABLE IF NOT EXISTS public_refresh (id INTEGER PRIMARY KEY CHECK (id = 1), requested_at INTEGER NOT NULL)").run();
+}
+async function publicRefreshRoute(request, env) {
+  await ensureRefreshTable(env);
+  if (request.method === "POST") {
+    const now = Date.now();
+    const claim = await env.DB.prepare(
+      "INSERT INTO public_refresh (id, requested_at) VALUES (1, ?) ON CONFLICT(id) DO UPDATE SET requested_at = excluded.requested_at WHERE public_refresh.requested_at <= ?"
+    ).bind(now, now - 60000).run();
+    if (!claim.meta?.changes) return json({ ok: true, status: "cooldown", retryAfter: 60 }, 429);
+    try {
+      await gh(env, "/repos/" + REPO + "/actions/workflows/" + WORKFLOW + "/dispatches", {
+        method: "POST", body: JSON.stringify({ ref: "main" })
+      });
+      return json({ ok: true, requestedAt: now, status: "queued" }, 202);
+    } catch (error) {
+      await env.DB.prepare("UPDATE public_refresh SET requested_at = 0 WHERE id = 1 AND requested_at = ?").bind(now).run();
+      throw error;
+    }
+  }
+  if (request.method === "GET") {
+    const row = await env.DB.prepare("SELECT requested_at FROM public_refresh WHERE id = 1").first();
+    if (!row?.requested_at) return json({ status: "idle" });
+    const requestedAt = Number(row.requested_at);
+    const runs = await gh(env, "/repos/" + REPO + "/actions/workflows/" + WORKFLOW + "/runs?event=workflow_dispatch&per_page=5");
+    const run = (runs.workflow_runs || []).find(item => Date.parse(item.created_at || "") >= requestedAt - 15000);
+    if (!run) return json({ status: "queued", requestedAt });
+    if (run.status === "completed") return json({ status: "completed", conclusion: run.conclusion, requestedAt, completedAt: run.updated_at });
+    return json({ status: run.status || "queued", requestedAt });
+  }
+  return json({ error: "Method not allowed" }, 405);
 }
 async function requireAdmin(request, env) {
   const token = cookies(request)[COOKIE];
@@ -209,9 +246,12 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const origin = request.headers.get("Origin");
-    const headers = cors(env);
-    if (request.method === "OPTIONS") return new Response(null, { status: 204, headers });
-    if (origin && origin !== env.CORS_ORIGIN) return json({ error: "Origin not allowed" }, 403);
+    const headers = cors(env, origin || env.CORS_ORIGIN);
+    if (request.method === "OPTIONS") {
+      if (origin && !allowedOrigin(origin, env)) return json({ error: "Origin not allowed" }, 403);
+      return new Response(null, { status: 204, headers });
+    }
+    if (origin && !allowedOrigin(origin, env)) return json({ error: "Origin not allowed" }, 403);
     try {
       if (url.pathname === "/admin") {
         return new Response(null, { status: 302, headers: { Location: env.ADMIN_URL, "Cache-Control": "no-store" } });
@@ -220,6 +260,16 @@ export default {
         const page = await fetch("https://raw.githubusercontent.com/" + REPO + "/main/admin/index.html", { cf: { cacheTtl: 60, cacheEverything: true } });
         if (!page.ok) return new Response("Admin interface unavailable", { status: 502 });
         return new Response(page.body, { status: 200, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } });
+      }
+      if (url.pathname === "/api/public-refresh") {
+        if (origin !== SITE_ORIGIN) return json({ error: "Origin not allowed" }, 403, headers);
+        if (request.method === "POST" && !request.headers.get("Content-Type")?.toLowerCase().startsWith("application/json")) {
+          return json({ error: "JSON required" }, 415, headers);
+        }
+        const result = await publicRefreshRoute(request, env);
+        const merged = new Headers(result.headers);
+        for (const [k, v] of Object.entries(headers)) merged.set(k, v);
+        return new Response(result.body, { status: result.status, headers: merged });
       }
       if (url.pathname === "/auth/login") {
         const state = b64url(crypto.getRandomValues(new Uint8Array(24)));
