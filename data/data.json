@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:10:44.625440+00:00",
+  "updatedAt": "2026-12-23T08:14:27.632219+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -65,22 +65,6 @@
       "snapshot": true,
       "lat": 54.2418249,
       "lon": 37.6000197
-    },
-    {
-      "id": "86ea09c0616644f9",
-      "action": "ADD",
-      "name": "Дягилево, Рязань",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-23T06:12:54+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6334",
-      "text": "🔴 а/д Дягилево, Рязань / 70 км",
-      "inKta": false,
-      "snapshot": true,
-      "lat": 54.6571958,
-      "lon": 39.6308884
     },
     {
       "id": "78f7dae9fff50bf3",

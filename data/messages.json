@@ -57886,12 +57886,12 @@
     "chatId": -1003822338715,
     "messageId": 6337,
     "timestamp": "2026-12-23T08:10:12+00:00",
-    "text": "🟢🛩️ Шереметьево, UUEE",
+    "text": "🟢🛩️ Шереметьево, UUEE\n\n🟢 а/д Дягилево, Рязань",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6337",
     "events": [
       {
-        "id": "c021ad5cf7166db7",
+        "id": "c324bb68f97cb4ff",
         "action": "REMOVE",
         "name": "Шереметьево",
         "icao": "UUEE",
@@ -57902,6 +57902,19 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6337",
         "text": "🟢🛩️ Шереметьево, UUEE",
         "inKta": true
+      },
+      {
+        "id": "817eec81868e0cca",
+        "action": "REMOVE",
+        "name": "Дягилево, Рязань",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-23T08:10:12+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6337",
+        "text": "🟢 а/д Дягилево, Рязань",
+        "inKta": false
       }
     ]
   },
