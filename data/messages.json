@@ -58251,5 +58251,97 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6346"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6347,
+    "timestamp": "2026-12-23T16:11:16+00:00",
+    "text": "🔴🛩️ Краснодар - Пашковский, URKK / 30 км\n🔴 Афипский / 30 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6347",
+    "events": [
+      {
+        "id": "55c3fea03aea9c66",
+        "action": "ADD",
+        "name": "Пашковский",
+        "icao": "URKK",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-23T16:11:16+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6347",
+        "text": "🔴🛩️ Краснодар - Пашковский, URKK / 30 км",
+        "inKta": true
+      },
+      {
+        "id": "9b7295b0c4e311d4",
+        "action": "ADD",
+        "name": "Афипский",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-23T16:11:16+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6347",
+        "text": "🔴 Афипский / 30 км",
+        "inKta": false
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6348,
+    "timestamp": "2026-12-23T16:13:14+00:00",
+    "text": "🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 60 км\n🔴 а/д Борисоглебск / 50 км \n🔴 Новошахтинск / 30 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6348",
+    "events": [
+      {
+        "id": "b5e2a0d4533bbe81",
+        "action": "ADD",
+        "name": "Центральный, Ростов на-Дону",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 60.0,
+        "messageTimestamp": "2026-12-23T16:13:14+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6348",
+        "text": "🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 60 км",
+        "affectedAirports": [
+          {
+            "name": "Платов",
+            "icao": "URRP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "1894259239e03f29",
+        "action": "ADD",
+        "name": "Борисоглебск",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-23T16:13:14+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6348",
+        "text": "🔴 а/д Борисоглебск / 50 км ",
+        "inKta": false
+      },
+      {
+        "id": "13a42ddd79df5b77",
+        "action": "ADD",
+        "name": "Новошахтинск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-23T16:13:14+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6348",
+        "text": "🔴 Новошахтинск / 30 км",
+        "inKta": false
+      }
+    ]
   }
 ]
