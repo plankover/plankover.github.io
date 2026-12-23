@@ -58105,5 +58105,106 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6344,
+    "timestamp": "2026-12-23T10:20:27+00:00",
+    "text": "🕒 Актуальные ограничения на 13:20 мск\n\n🔴🛩️ Калуга - Грабцево, UUBC / 70 км\n🔴🛩️ Ярославль - Туношна, UUDL / 50 км\n🔴🛩️ Череповец, ULWC / 50 км \n\n🔴 а/д Клоково, Тула / 70 км\n🔴 а/д Плесецк / 70 км \n🔴 Конаково / 50 км",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6278477897321685413"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6344",
+    "events": [
+      {
+        "id": "eb39138ca291ba45",
+        "action": "ADD",
+        "name": "Грабцево",
+        "icao": "UUBC",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-23T10:20:27+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6344",
+        "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "ecac704fb22ba951",
+        "action": "ADD",
+        "name": "Туношна",
+        "icao": "UUDL",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-23T10:20:27+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6344",
+        "text": "🔴🛩️ Ярославль - Туношна, UUDL / 50 км",
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "7a90aa59fcb67a1f",
+        "action": "ADD",
+        "name": "Череповец",
+        "icao": "ULWC",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-23T10:20:27+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6344",
+        "text": "🔴🛩️ Череповец, ULWC / 50 км ",
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "e90fabd6a0cffce8",
+        "action": "ADD",
+        "name": "Клоково, Тула",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-23T10:20:27+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6344",
+        "text": "🔴 а/д Клоково, Тула / 70 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "5098d8d3fdaa42f4",
+        "action": "ADD",
+        "name": "Плесецк",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-23T10:20:27+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6344",
+        "text": "🔴 а/д Плесецк / 70 км ",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "87b610c0a3211c0c",
+        "action": "ADD",
+        "name": "Конаково",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-23T10:20:27+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6344",
+        "text": "🔴 Конаково / 50 км",
+        "inKta": false,
+        "snapshot": true
+      }
+    ]
   }
 ]
