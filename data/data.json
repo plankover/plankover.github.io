@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:14:27.632219+00:00",
+  "updatedAt": "2026-12-23T08:58:30.909477+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -165,6 +165,41 @@
       "snapshot": true,
       "lat": 55.5995278,
       "lon": 37.2735752
+    },
+    {
+      "id": "17f8922835ec90ca",
+      "action": "ADD",
+      "name": "Пулково",
+      "icao": "ULLI",
+      "kind": "airport",
+      "type": "partial",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-23T08:57:39+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6339",
+      "text": "🟡🛩️ Санкт-Петербург - Пулково, ULLI / 100 км (азимуты 000-180)",
+      "sector": {
+        "radiusKm": 100.0,
+        "startAzimuth": 0,
+        "endAzimuth": 180
+      },
+      "inKta": true,
+      "lat": 59.8016986,
+      "lon": 30.2676011
+    },
+    {
+      "id": "1b1e5a8743f5e20f",
+      "action": "ADD",
+      "name": "Тихвин",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-23T08:57:39+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6339",
+      "text": "🔴 Тихвин / 100 км",
+      "inKta": false,
+      "lat": 59.644323,
+      "lon": 33.5418624
     }
   ],
   "forecasts": []
