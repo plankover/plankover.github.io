@@ -58366,5 +58366,35 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6350,
+    "timestamp": "2026-12-23T16:49:05+00:00",
+    "text": "🔴 а/д Тамбов (🛩️ Донское, UUOT) / 50 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6350",
+    "events": [
+      {
+        "id": "8454d1dd529853f7",
+        "action": "ADD",
+        "name": "Тамбов",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-23T16:49:05+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6350",
+        "text": "🔴 а/д Тамбов (🛩️ Донское, UUOT) / 50 км",
+        "affectedAirports": [
+          {
+            "name": "Донское",
+            "icao": "UUOT",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]
