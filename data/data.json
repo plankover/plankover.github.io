@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:06:25.954232+00:00",
+  "updatedAt": "2026-12-23T20:02:27.995736+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -25,21 +25,6 @@
       "inKta": false,
       "lat": 47.2223323,
       "lon": 39.7096214
-    },
-    {
-      "id": "1894259239e03f29",
-      "action": "ADD",
-      "name": "Борисоглебск",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-23T16:13:14+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6348",
-      "text": "🔴 а/д Борисоглебск / 50 км ",
-      "inKta": false,
-      "lat": 51.3677214,
-      "lon": 42.1756878
     },
     {
       "id": "13a42ddd79df5b77",
@@ -68,30 +53,6 @@
       "sourceUrl": "https://t.me/PlanKoverTDay/6349",
       "text": "🔴 Невинномыск / 30 км",
       "inKta": false
-    },
-    {
-      "id": "8454d1dd529853f7",
-      "action": "ADD",
-      "name": "Тамбов",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-23T16:49:05+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6350",
-      "text": "🔴 а/д Тамбов (🛩️ Донское, UUOT) / 50 км",
-      "affectedAirports": [
-        {
-          "name": "Донское",
-          "icao": "UUOT",
-          "kind": "airport",
-          "lat": 52.8060125,
-          "lon": 41.4845129
-        }
-      ],
-      "inKta": false,
-      "lat": 52.7040093,
-      "lon": 41.3773864
     }
   ],
   "forecasts": []
