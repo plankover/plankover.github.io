@@ -1716,7 +1716,55 @@
   map.on("click", () => { $("map-help").hidden = true; });
 
   $("search").addEventListener("input", renderList);
-  $("refresh-btn").addEventListener("click", loadData);
+  async function refreshFromTelegram() {
+    const button = $("refresh-btn");
+    if (button.disabled) return;
+    button.disabled = true;
+    button.textContent = "↻ Запускаем…";
+    try {
+      const api = "https://plankover-admin-api.feofankorneplod.workers.dev/api/public-refresh";
+      const start = await fetch(api, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: "{}",
+        cache: "no-store"
+      });
+      const started = await start.json().catch(() => ({}));
+      if (!start.ok && start.status !== 429) {
+        throw new Error(started.error || "Не удалось запустить обновление.");
+      }
+      button.textContent = start.status === 429 ? "↻ Уже обновляется…" : "↻ Получаем Telegram…";
+
+      const deadline = Date.now() + 4 * 60 * 1000;
+      let completed = false;
+      while (Date.now() < deadline) {
+        await new Promise(resolve => setTimeout(resolve, 3000));
+        const statusResponse = await fetch(api, { cache: "no-store" });
+        if (!statusResponse.ok) throw new Error("Не удалось проверить статус обновления.");
+        const status = await statusResponse.json();
+        if (status.status === "completed") {
+          if (status.conclusion !== "success") throw new Error("Сборщик Telegram завершился с ошибкой. Старые данные сохранены.");
+          completed = true;
+          break;
+        }
+        if (status.status === "failed") throw new Error(status.error || "Не удалось запустить сборщик Telegram.");
+        button.textContent = status.status === "in_progress" ? "↻ Обновляем карту…" : "↻ Ожидаем сборщик…";
+      }
+      if (!completed) throw new Error("Обновление занимает больше обычного. Попробуйте проверить карту позже.");
+      button.textContent = "↻ Загружаем карту…";
+      await loadData();
+    } catch (error) {
+      console.error("Ошибка обновления из Telegram:", error);
+      button.textContent = "↻ Ошибка обновления";
+      $("updated-at").textContent = error.message || "Не удалось обновить данные из Telegram.";
+      await new Promise(resolve => setTimeout(resolve, 2500));
+    } finally {
+      button.textContent = "↻ Обновить";
+      button.disabled = false;
+    }
+  }
+
+  $("refresh-btn").addEventListener("click", refreshFromTelegram);
   $("export-btn").addEventListener("click", async () => {
     const options = await chooseScreenshotOptions();
     if (options) await exportMapScreenshot(options);
