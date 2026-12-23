@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:01:14.536854+00:00",
+  "updatedAt": "2026-12-23T09:02:35.782161+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -202,7 +202,22 @@
       "lon": 33.5418624
     },
     {
-      "id": "842fb8e8ab45ea77",
+      "id": "6bb0741a35906b35",
+      "action": "ADD",
+      "name": "Новый Уренгой",
+      "icao": "USMU",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-23T08:59:26+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6340",
+      "text": "🔴🛩️ Новый Уренгой, USMU / 50 км",
+      "inKta": true,
+      "lat": 66.069848,
+      "lon": 76.5260643
+    },
+    {
+      "id": "5b758d5924682b3d",
       "action": "ADD",
       "name": "Волхов",
       "icao": null,
@@ -213,6 +228,7 @@
       "sourceUrl": "https://t.me/PlanKoverTDay/6340",
       "text": "🔴 Волхов",
       "inKta": false,
+      "notamText": "КОВЕР РАЙОН АЭРОПОРТ НОВЫЙ УРЕНГОЙ ПРЕКРАТИЛИ ПРИЕМ/ВЫПУСК ВС",
       "lat": 59.9275868,
       "lon": 32.3276803
     }
