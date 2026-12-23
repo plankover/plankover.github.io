@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:20:44.994345+00:00",
+  "updatedAt": "2026-12-23T10:28:00.702665+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -35,18 +35,22 @@
       "lon": 40.1579512
     },
     {
-      "id": "7a90aa59fcb67a1f",
+      "id": "94db4d64ec548909",
       "action": "ADD",
       "name": "Череповец",
       "icao": "ULWC",
       "kind": "airport",
-      "type": "full",
+      "type": "partial",
       "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-23T10:20:27+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6344",
-      "text": "🔴🛩️ Череповец, ULWC / 50 км ",
+      "messageTimestamp": "2026-12-23T10:26:37+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6345",
+      "text": "🟡🛩️ Череповец, ULWC / 50 км (азимуты 120-300)",
+      "sector": {
+        "radiusKm": 50.0,
+        "startAzimuth": 120,
+        "endAzimuth": 300
+      },
       "inKta": true,
-      "snapshot": true,
       "lat": 59.2778367,
       "lon": 38.0206535
     },

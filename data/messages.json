@@ -58206,5 +58206,33 @@
         "snapshot": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6345,
+    "timestamp": "2026-12-23T10:26:37+00:00",
+    "text": "🟡🛩️ Череповец, ULWC / 50 км (азимуты 120-300)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6345",
+    "events": [
+      {
+        "id": "94db4d64ec548909",
+        "action": "ADD",
+        "name": "Череповец",
+        "icao": "ULWC",
+        "kind": "airport",
+        "type": "partial",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-23T10:26:37+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6345",
+        "text": "🟡🛩️ Череповец, ULWC / 50 км (азимуты 120-300)",
+        "sector": {
+          "radiusKm": 50.0,
+          "startAzimuth": 120,
+          "endAzimuth": 300
+        },
+        "inKta": true
+      }
+    ]
   }
 ]
