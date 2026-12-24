@@ -58450,42 +58450,16 @@
     "chatId": -1003822338715,
     "messageId": 6352,
     "timestamp": "2026-12-23T20:01:57+00:00",
-    "text": "🟢 а/д Тамбов (🛩️ Донское, UUOT)\n🟢 а/д Борисоглебск",
+    "text": "🟢 а/д Тамбов (🛩️ Донское, UUOT)\n🟢 а/д Борисоглебск\n\n✅ Ранее объявленные",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6352",
     "events": [
       {
-        "id": "dda2adb56c72c988",
-        "action": "REMOVE",
-        "name": "Тамбов",
-        "icao": null,
-        "kind": "airport",
-        "type": null,
-        "radiusKm": null,
+        "id": "e5be6fa3593d564b",
+        "action": "CLEAR",
         "messageTimestamp": "2026-12-23T20:01:57+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6352",
-        "text": "🟢 а/д Тамбов (🛩️ Донское, UUOT)",
-        "affectedAirports": [
-          {
-            "name": "Донское",
-            "icao": "UUOT",
-            "kind": "airport"
-          }
-        ],
-        "inKta": false
-      },
-      {
-        "id": "c0a2b925904a433b",
-        "action": "REMOVE",
-        "name": "Борисоглебск",
-        "icao": null,
-        "kind": "airport",
-        "type": null,
-        "radiusKm": null,
-        "messageTimestamp": "2026-12-23T20:01:57+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6352",
-        "text": "🟢 а/д Борисоглебск",
-        "inKta": false
+        "text": "🟢 а/д Тамбов (🛩️ Донское, UUOT)\n🟢 а/д Борисоглебск\n\n✅ Ранее объявленные",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6352"
       }
     ]
   },

@@ -1,59 +1,6 @@
 {
-  "updatedAt": "2026-12-23T20:02:27.995736+00:00",
+  "updatedAt": "2026-12-24T05:04:40.936867+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [
-    {
-      "id": "b5e2a0d4533bbe81",
-      "action": "ADD",
-      "name": "Центральный, Ростов на-Дону",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 60.0,
-      "messageTimestamp": "2026-12-23T16:13:14+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6348",
-      "text": "🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 60 км",
-      "affectedAirports": [
-        {
-          "name": "Платов",
-          "icao": "URRP",
-          "kind": "airport",
-          "lat": 47.4879227,
-          "lon": 39.9295997
-        }
-      ],
-      "inKta": false,
-      "lat": 47.2223323,
-      "lon": 39.7096214
-    },
-    {
-      "id": "13a42ddd79df5b77",
-      "action": "ADD",
-      "name": "Новошахтинск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 30.0,
-      "messageTimestamp": "2026-12-23T16:13:14+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6348",
-      "text": "🔴 Новошахтинск / 30 км",
-      "inKta": false,
-      "lat": 47.7542512,
-      "lon": 39.9347532
-    },
-    {
-      "id": "dbf7942e7d8ef8a4",
-      "action": "ADD",
-      "name": "Невинномыск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 30.0,
-      "messageTimestamp": "2026-12-23T16:26:47+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6349",
-      "text": "🔴 Невинномыск / 30 км",
-      "inKta": false
-    }
-  ],
+  "restrictions": [],
   "forecasts": []
 }
