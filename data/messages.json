@@ -58491,12 +58491,12 @@
     "chatId": -1003822338715,
     "messageId": 6354,
     "timestamp": "2026-12-24T18:10:19+00:00",
-    "text": "🔴 а/д Капустин Яр / 40 км\n\nВозможно учения, уточняем",
+    "text": "🔴 а/д Капустин Яр / 40 км\n\nУчения",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6354",
     "events": [
       {
-        "id": "8ac610076007a6f1",
+        "id": "dcddbefa3d13ea27",
         "action": "ADD",
         "name": "Капустин Яр",
         "icao": null,
