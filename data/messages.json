@@ -58509,5 +58509,28 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6355,
+    "timestamp": "2026-12-24T18:46:55+00:00",
+    "text": "🟢 а/д Капустин Яр",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6355",
+    "events": [
+      {
+        "id": "9333657ffea04ef1",
+        "action": "REMOVE",
+        "name": "Капустин Яр",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-24T18:46:55+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6355",
+        "text": "🟢 а/д Капустин Яр",
+        "inKta": false
+      }
+    ]
   }
 ]
