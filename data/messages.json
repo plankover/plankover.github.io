@@ -59473,12 +59473,12 @@
     "chatId": -1003822338715,
     "messageId": 6371,
     "timestamp": "2026-12-26T06:04:27+00:00",
-    "text": "🟢🛩️ Тамбов - Донское, UUOT",
+    "text": "🟢🛩️ Тамбов - Донское, UUOT\n🟢 а/д Мичуринск",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6371",
     "events": [
       {
-        "id": "1f4b01900f8d32c8",
+        "id": "daa9e8c8ca63252d",
         "action": "REMOVE",
         "name": "Донское",
         "icao": "UUOT",
@@ -59489,6 +59489,19 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6371",
         "text": "🟢🛩️ Тамбов - Донское, UUOT",
         "inKta": true
+      },
+      {
+        "id": "b10081b06bc1d15f",
+        "action": "REMOVE",
+        "name": "Мичуринск",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T06:04:27+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6371",
+        "text": "🟢 а/д Мичуринск",
+        "inKta": false
       }
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:20:54.517236+00:00",
+  "updatedAt": "2026-12-26T06:24:27.242837+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -350,22 +350,6 @@
       "snapshot": true,
       "lat": 58.5021703,
       "lon": 49.3399536
-    },
-    {
-      "id": "35b73213dd2f6a51",
-      "action": "ADD",
-      "name": "Мичуринск",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 а/д Мичуринск / 50 км",
-      "inKta": false,
-      "snapshot": true,
-      "lat": 52.9173281,
-      "lon": 40.3702679
     },
     {
       "id": "33d86421ed0ea856",
