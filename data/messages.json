@@ -58548,5 +58548,54 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6357,
+    "timestamp": "2026-12-26T00:57:31+00:00",
+    "text": "🔴🛩️ Волгоград, URWW\n🔴🛩️ Саратов - Гагарин, UWSG\n🔴🛩️ Пенза, UWPP",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6357",
+    "events": [
+      {
+        "id": "61d738672a19ff9e",
+        "action": "ADD",
+        "name": "Волгоград",
+        "icao": "URWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T00:57:31+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6357",
+        "text": "🔴🛩️ Волгоград, URWW",
+        "inKta": true
+      },
+      {
+        "id": "909112e70a1ccf7d",
+        "action": "ADD",
+        "name": "Гагарин",
+        "icao": "UWSG",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T00:57:31+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6357",
+        "text": "🔴🛩️ Саратов - Гагарин, UWSG",
+        "inKta": true
+      },
+      {
+        "id": "002aa88246019577",
+        "action": "ADD",
+        "name": "Пенза",
+        "icao": "UWPP",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T00:57:31+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6357",
+        "text": "🔴🛩️ Пенза, UWPP",
+        "inKta": true
+      }
+    ]
   }
 ]
