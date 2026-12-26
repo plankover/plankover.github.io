@@ -1,32 +1,7 @@
 {
-  "updatedAt": "2026-12-26T09:34:25.396124+00:00",
+  "updatedAt": "2026-12-26T11:46:29.653829+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "2991cc9d862196ad",
-      "action": "ADD",
-      "name": "Березовка (Сюмсинский район, Удмуртская Республика)",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-26T08:12:49+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6377",
-      "text": "🔴 Березовка (Сюмсинский район, Удмуртская Республика) (🛩️ Ижевск, USII) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Ижевск",
-          "icao": "USII",
-          "kind": "airport",
-          "lat": 56.8361905,
-          "lon": 53.4631283
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 57.2977748,
-      "lon": 51.1877584
-    },
     {
       "id": "11e6a0587f18effc",
       "action": "ADD",
@@ -42,22 +17,6 @@
       "snapshot": true,
       "lat": 58.5021703,
       "lon": 49.3399536
-    },
-    {
-      "id": "db064a8ab260d0ff",
-      "action": "ADD",
-      "name": "Ижевск",
-      "icao": "USII",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-26T08:12:49+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6377",
-      "text": "🔴🛩️ Ижевск, USII / 150 км",
-      "inKta": true,
-      "snapshot": true,
-      "lat": 56.8361905,
-      "lon": 53.4631283
     },
     {
       "id": "c5944154a8d19e89",

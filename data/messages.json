@@ -60483,5 +60483,48 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6382,
+    "timestamp": "2026-12-26T11:45:41+00:00",
+    "text": "🟢🛩️ Ижевск, USII\n🟢 Березовка (Сюмсинский район, Удмуртская Республика) (🛩️ Ижевск, USII)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6382",
+    "events": [
+      {
+        "id": "8542b4a8f0cae8c7",
+        "action": "REMOVE",
+        "name": "Ижевск",
+        "icao": "USII",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T11:45:41+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6382",
+        "text": "🟢🛩️ Ижевск, USII",
+        "inKta": true
+      },
+      {
+        "id": "72a402fd6a4d204e",
+        "action": "REMOVE",
+        "name": "Березовка (Сюмсинский район, Удмуртская Республика)",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T11:45:41+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6382",
+        "text": "🟢 Березовка (Сюмсинский район, Удмуртская Республика) (🛩️ Ижевск, USII)",
+        "affectedAirports": [
+          {
+            "name": "Ижевск",
+            "icao": "USII",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]
