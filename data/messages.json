@@ -59927,5 +59927,79 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6376,
+    "timestamp": "2026-12-26T08:06:58+00:00",
+    "text": "🟢 Студёнка (🛩️ Казань, UWKD; 🛩️ Чебоксары, UWKS)\n🟢 Чебоксары (🛩️ Чебоксары, UWKS)\n\n🟢 Оренбург (🛩️ Оренбург, UWOO)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6376",
+    "events": [
+      {
+        "id": "530b6e15ee1c8628",
+        "action": "REMOVE",
+        "name": "Казань",
+        "icao": "UWKD",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T08:06:58+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6376",
+        "text": "🟢 🛩️ Казань, UWKD"
+      },
+      {
+        "id": "ef83e2901d77e1a9",
+        "action": "REMOVE",
+        "name": "Чебоксары",
+        "icao": "UWKS",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T08:06:58+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6376",
+        "text": "🟢 🛩️ Чебоксары, UWKS"
+      },
+      {
+        "id": "0abd70907d1d8683",
+        "action": "REMOVE",
+        "name": "Чебоксары",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T08:06:58+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6376",
+        "text": "🟢 Чебоксары (🛩️ Чебоксары, UWKS)",
+        "affectedAirports": [
+          {
+            "name": "Чебоксары",
+            "icao": "UWKS",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "be9060ec44a1a2d7",
+        "action": "REMOVE",
+        "name": "Оренбург",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T08:06:58+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6376",
+        "text": "🟢 Оренбург (🛩️ Оренбург, UWOO)",
+        "affectedAirports": [
+          {
+            "name": "Оренбург",
+            "icao": "UWOO",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:06:20.279587+00:00",
+  "updatedAt": "2026-12-26T08:07:43.522629+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -42,88 +42,6 @@
       "snapshot": true,
       "lat": 46.3968308,
       "lon": 47.8939462
-    },
-    {
-      "id": "f50858a1c36c990e",
-      "action": "ADD",
-      "name": "Оренбург",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Оренбург (🛩️ Оренбург, UWOO) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Оренбург",
-          "icao": "UWOO",
-          "kind": "airport",
-          "lat": 51.7957696,
-          "lon": 55.455575
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 51.7671248,
-      "lon": 55.0978517
-    },
-    {
-      "id": "c10faf76e511360a",
-      "action": "ADD",
-      "name": "Чебоксары",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Чебоксары (🛩️ Чебоксары, UWKS) / 50 км",
-      "affectedAirports": [
-        {
-          "name": "Чебоксары",
-          "icao": "UWKS",
-          "kind": "airport",
-          "lat": 56.0880752,
-          "lon": 47.3382761
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 56.1399598,
-      "lon": 47.2480999
-    },
-    {
-      "id": "edade3c39faf35a0",
-      "action": "ADD",
-      "name": "Студёнка",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Студёнка (🛩️ Казань, UWKD; 🛩️ Чебоксары, UWKS) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Казань",
-          "icao": "UWKD",
-          "kind": "airport",
-          "lat": 55.6074098,
-          "lon": 49.2855138
-        },
-        {
-          "name": "Чебоксары",
-          "icao": "UWKS",
-          "kind": "airport",
-          "lat": 56.0880752,
-          "lon": 47.3382761
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 56.436073,
-      "lon": 47.843987
     },
     {
       "id": "af85b451463128df",
@@ -248,76 +166,6 @@
       "inKta": false,
       "lat": 47.4215909,
       "lon": 47.9270016
-    },
-    {
-      "id": "999883708a194510",
-      "action": "ADD",
-      "name": "Новошешминск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-26T05:09:27+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6368",
-      "text": "❔🔴 Новошешминск (🛩️ Казань, UWKD; 🛩️ Нижнекамск - Бегишево, UWKE; 🛩️ Бугульма, UWKB) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Казань",
-          "icao": "UWKD",
-          "kind": "airport",
-          "lat": 55.6074098,
-          "lon": 49.2855138
-        },
-        {
-          "name": "Бегишево",
-          "icao": "UWKE",
-          "kind": "airport",
-          "lat": 55.5655378,
-          "lon": 52.0988028
-        },
-        {
-          "name": "Бугульма",
-          "icao": "UWKB",
-          "kind": "airport",
-          "lat": 54.6375722,
-          "lon": 52.7976418
-        }
-      ],
-      "inKta": false,
-      "uncertain": true,
-      "lat": 55.0616447,
-      "lon": 51.224884
-    },
-    {
-      "id": "b7ee899f5136a993",
-      "action": "ADD",
-      "name": "Нижнекамск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-26T05:40:56+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6370",
-      "text": "🔴 Нижнекамск (🛩️ Бугульма, UWKB; 🛩️ Бегишево, UWKD) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Бугульма",
-          "icao": "UWKB",
-          "kind": "airport",
-          "lat": 54.6375722,
-          "lon": 52.7976418
-        },
-        {
-          "name": "Бегишево",
-          "icao": "UWKD",
-          "kind": "airport",
-          "lat": 55.6074098,
-          "lon": 49.2855138
-        }
-      ],
-      "inKta": false,
-      "lat": 55.6412879,
-      "lon": 51.8160376
     },
     {
       "id": "778d88be6635d713",
