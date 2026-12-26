@@ -60001,5 +60001,328 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6377,
+    "timestamp": "2026-12-26T08:12:49+00:00",
+    "text": "🕒 Актуальные ограничения на 11:10 мск\n\n🔴 а/д Приволжский (🛩️ Астрахань - Нариманово, URWA) / 30 км\n🔴 Нижнекамск (🛩️ Бугульма, UWKB; 🛩️  Бегишево, UWKD) / 150 км\n🔴 Уфа (🛩️ Уфа, UWUU) / 150 км\n🔴 Березовка (Сюмсинский район, Удмуртская Республика) (🛩️ Ижевск, USII) / 150 км\n🔴🛩️ Киров - Победилово, USKK / 150 км\n🔴🛩️ Ижевск, USII / 150 км\n🔴🛩️ Пермь - Большое Савино, USPP / 100 км\n🔴 Зюкайка (🛩️ Пермь - Большое Савино, USPP) / 150 км\n🔴 Верх-турка (🛩️ Пермь - Большое Савино, USPP) / 150 км\n\n🔴 а/д Капустин Яр / 40 км\n🔴 а/д Ахтубинск / 20 км\n🔴 а/д Ашулук / 20 км\n🔴 Стерлитамак / 70 км\n🔴 Березники / 70 км\n🔴 Юрла / 150 км",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6278477897321685413"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6377",
+    "events": [
+      {
+        "id": "483a88dd6dfb9ba5",
+        "action": "ADD",
+        "name": "Приволжский",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-26T08:12:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6377",
+        "text": "🔴 а/д Приволжский (🛩️ Астрахань - Нариманово, URWA) / 30 км",
+        "affectedAirports": [
+          {
+            "name": "Нариманово",
+            "icao": "URWA",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "7215ea54696dcfe8",
+        "action": "ADD",
+        "name": "Нижнекамск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T08:12:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6377",
+        "text": "🔴 Нижнекамск (🛩️ Бугульма, UWKB; 🛩️ Бегишево, UWKD) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Бугульма",
+            "icao": "UWKB",
+            "kind": "airport"
+          },
+          {
+            "name": "Бегишево",
+            "icao": "UWKD",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "75c22280b2c672da",
+        "action": "ADD",
+        "name": "Уфа",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T08:12:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6377",
+        "text": "🔴 Уфа (🛩️ Уфа, UWUU) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Уфа",
+            "icao": "UWUU",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "2991cc9d862196ad",
+        "action": "ADD",
+        "name": "Березовка (Сюмсинский район, Удмуртская Республика)",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T08:12:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6377",
+        "text": "🔴 Березовка (Сюмсинский район, Удмуртская Республика) (🛩️ Ижевск, USII) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Ижевск",
+            "icao": "USII",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "11e6a0587f18effc",
+        "action": "ADD",
+        "name": "Победилово",
+        "icao": "USKK",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T08:12:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6377",
+        "text": "🔴🛩️ Киров - Победилово, USKK / 150 км",
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "db064a8ab260d0ff",
+        "action": "ADD",
+        "name": "Ижевск",
+        "icao": "USII",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T08:12:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6377",
+        "text": "🔴🛩️ Ижевск, USII / 150 км",
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "c5944154a8d19e89",
+        "action": "ADD",
+        "name": "Большое Савино",
+        "icao": "USPP",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-26T08:12:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6377",
+        "text": "🔴🛩️ Пермь - Большое Савино, USPP / 100 км",
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "81b1fd98da0c4565",
+        "action": "ADD",
+        "name": "Зюкайка",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T08:12:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6377",
+        "text": "🔴 Зюкайка (🛩️ Пермь - Большое Савино, USPP) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Большое Савино",
+            "icao": "USPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "69b8cb22ac12adfd",
+        "action": "ADD",
+        "name": "Верх-турка",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T08:12:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6377",
+        "text": "🔴 Верх-турка (🛩️ Пермь - Большое Савино, USPP) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Большое Савино",
+            "icao": "USPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "d2d35155d09bd02c",
+        "action": "ADD",
+        "name": "Капустин Яр",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 40.0,
+        "messageTimestamp": "2026-12-26T08:12:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6377",
+        "text": "🔴 а/д Капустин Яр / 40 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "bf330c57ff96b1d4",
+        "action": "ADD",
+        "name": "Ахтубинск",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 20.0,
+        "messageTimestamp": "2026-12-26T08:12:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6377",
+        "text": "🔴 а/д Ахтубинск / 20 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "a7dd9ccaeb192acd",
+        "action": "ADD",
+        "name": "Ашулук",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 20.0,
+        "messageTimestamp": "2026-12-26T08:12:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6377",
+        "text": "🔴 а/д Ашулук / 20 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "4c009b243e3c24fc",
+        "action": "ADD",
+        "name": "Стерлитамак",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-26T08:12:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6377",
+        "text": "🔴 Стерлитамак / 70 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "270dce4fa177fdbc",
+        "action": "ADD",
+        "name": "Березники",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-26T08:12:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6377",
+        "text": "🔴 Березники / 70 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "f5e8a6ad0ab6027e",
+        "action": "ADD",
+        "name": "Юрла",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T08:12:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6377",
+        "text": "🔴 Юрла / 150 км",
+        "inKta": false,
+        "snapshot": true
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6378,
+    "timestamp": "2026-12-26T08:13:56+00:00",
+    "text": "🟢🛩️ Казань, UWKD\n🟢🛩️ Оренбург - Центральный, UWWW\n🟢🛩️ Чебоксары, UWKS",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6378",
+    "events": [
+      {
+        "id": "2641a9b05eb7b7ab",
+        "action": "REMOVE",
+        "name": "Казань",
+        "icao": "UWKD",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T08:13:56+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6378",
+        "text": "🟢🛩️ Казань, UWKD",
+        "inKta": true
+      },
+      {
+        "id": "1b42f905c97e3c32",
+        "action": "REMOVE",
+        "name": "Центральный",
+        "icao": "UWWW",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T08:13:56+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6378",
+        "text": "🟢🛩️ Оренбург - Центральный, UWWW",
+        "inKta": true
+      },
+      {
+        "id": "e7a805a14531766e",
+        "action": "REMOVE",
+        "name": "Чебоксары",
+        "icao": "UWKS",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T08:13:56+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6378",
+        "text": "🟢🛩️ Чебоксары, UWKS",
+        "inKta": true
+      }
+    ]
   }
 ]
