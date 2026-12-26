@@ -60880,5 +60880,99 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6399,
+    "timestamp": "2026-12-26T21:44:38+00:00",
+    "text": "🟢 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6399",
+    "events": [
+      {
+        "id": "c03641dbacf81e3f",
+        "action": "REMOVE",
+        "name": "Шереметьево",
+        "icao": "UUEE",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T21:44:38+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6399",
+        "text": "🟢 🛩️ Шереметьево, UUEE"
+      },
+      {
+        "id": "ea00146f17a8219a",
+        "action": "REMOVE",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T21:44:38+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6399",
+        "text": "🟢 🛩️ Домодедово, UUDD"
+      },
+      {
+        "id": "cc43518d6d6a0b81",
+        "action": "REMOVE",
+        "name": "Внуково",
+        "icao": "UUWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T21:44:38+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6399",
+        "text": "🟢 🛩️ Внуково, UUWW"
+      },
+      {
+        "id": "f3e5ce7124d1f695",
+        "action": "REMOVE",
+        "name": "Жуковский",
+        "icao": "UUBW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T21:44:38+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6399",
+        "text": "🟢 🛩️ Жуковский, UUBW"
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6400,
+    "timestamp": "2026-12-26T21:45:25+00:00",
+    "text": "🟢🛩️ Калуга - Грабцево, UUBC\n🟢 а/д Клоково, Тула",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6400",
+    "events": [
+      {
+        "id": "e79f5644eaa8e2db",
+        "action": "REMOVE",
+        "name": "Грабцево",
+        "icao": "UUBC",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T21:45:25+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6400",
+        "text": "🟢🛩️ Калуга - Грабцево, UUBC",
+        "inKta": true
+      },
+      {
+        "id": "54251cd6422fd43a",
+        "action": "REMOVE",
+        "name": "Клоково, Тула",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T21:45:25+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6400",
+        "text": "🟢 а/д Клоково, Тула",
+        "inKta": false
+      }
+    ]
   }
 ]
