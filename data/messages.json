@@ -60526,5 +60526,22 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6383,
+    "timestamp": "2026-12-26T11:56:58+00:00",
+    "text": "✅ Ранее объявленные. \n\nВсем хорошего дня!",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6383",
+    "events": [
+      {
+        "id": "914bbcb5729af7d4",
+        "action": "CLEAR",
+        "messageTimestamp": "2026-12-26T11:56:58+00:00",
+        "text": "✅ Ранее объявленные. \n\nВсем хорошего дня!",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6383"
+      }
+    ]
   }
 ]
