@@ -60757,5 +60757,30 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6391,
+    "timestamp": "2026-12-26T21:06:34+00:00",
+    "text": "⚠️ В ближайшее время возможен ряд ограничений.\nЦФО",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6275948470821987795"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6391",
+    "events": [
+      {
+        "id": "6bbed8b0a1396fda",
+        "action": "FORECAST",
+        "label": "Оперативный",
+        "messageTimestamp": "2026-12-26T21:06:34+00:00",
+        "text": "⚠️ В ближайшее время возможен ряд ограничений.\nЦФО",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6391"
+      }
+    ]
   }
 ]
