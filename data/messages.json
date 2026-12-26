@@ -60931,21 +60931,21 @@
     "chatId": -1003822338715,
     "messageId": 6397,
     "timestamp": "2026-12-26T21:23:35+00:00",
-    "text": "🔴 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW) / 100 км",
+    "text": "🔴 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW) / 150 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6397",
     "events": [
       {
-        "id": "e2b1cdb2cf02e971",
+        "id": "a720912cb79348b0",
         "action": "ADD",
         "name": "Москва",
         "icao": null,
         "kind": "city",
         "type": "full",
-        "radiusKm": 100.0,
+        "radiusKm": 150.0,
         "messageTimestamp": "2026-12-26T21:23:35+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6397",
-        "text": "🔴 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW) / 100 км",
+        "text": "🔴 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW) / 150 км",
         "affectedAirports": [
           {
             "name": "Шереметьево",

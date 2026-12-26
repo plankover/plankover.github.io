@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:23:44.716495+00:00",
+  "updatedAt": "2026-12-26T21:26:28.699142+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -195,16 +195,61 @@
       "lon": 39.6308884
     },
     {
-      "id": "e2b1cdb2cf02e971",
+      "id": "5e1964d31c3fc343",
       "action": "ADD",
       "name": "Москва",
       "icao": null,
       "kind": "city",
       "type": "full",
       "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-26T21:22:01+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6396",
+      "text": "🔴 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW) / 100 км",
+      "affectedAirports": [
+        {
+          "name": "Шереметьево",
+          "icao": "UUEE",
+          "kind": "airport",
+          "lat": 55.9760876,
+          "lon": 37.4238008
+        },
+        {
+          "name": "Домодедово",
+          "icao": "UUDD",
+          "kind": "airport",
+          "lat": 55.4087122,
+          "lon": 37.9094307
+        },
+        {
+          "name": "Внуково",
+          "icao": "UUWW",
+          "kind": "airport",
+          "lat": 55.5995278,
+          "lon": 37.2735752
+        },
+        {
+          "name": "Жуковский",
+          "icao": "UUBW",
+          "kind": "airport",
+          "lat": 55.5496554,
+          "lon": 38.1547897
+        }
+      ],
+      "inKta": false,
+      "lat": 55.7522,
+      "lon": 37.6156
+    },
+    {
+      "id": "a720912cb79348b0",
+      "action": "ADD",
+      "name": "Москва",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
       "messageTimestamp": "2026-12-26T21:23:35+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6397",
-      "text": "🔴 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW) / 100 км",
+      "text": "🔴 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW) / 150 км",
       "affectedAirports": [
         {
           "name": "Шереметьево",
