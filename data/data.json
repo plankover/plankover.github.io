@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:06:28.503240+00:00",
+  "updatedAt": "2026-12-26T06:20:54.517236+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -669,6 +669,69 @@
       "inKta": false,
       "lat": 55.6412879,
       "lon": 51.8160376
+    },
+    {
+      "id": "778d88be6635d713",
+      "action": "ADD",
+      "name": "Уфа",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-26T06:20:19+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6372",
+      "text": "🔴 Уфа (🛩️ Уфа, UWUU) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Уфа",
+          "icao": "UWUU",
+          "kind": "airport",
+          "lat": 54.5543582,
+          "lon": 55.8822099
+        }
+      ],
+      "inKta": false,
+      "lat": 54.7261409,
+      "lon": 55.947499
+    },
+    {
+      "id": "4adcd3a0914089b4",
+      "action": "ADD",
+      "name": "Березовка (Удмуртская Республика)",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-26T06:20:19+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6372",
+      "text": "🔴 Березовка (Удмуртская Республика) (🛩️ Ижевск, USII) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Ижевск",
+          "icao": "USII",
+          "kind": "airport",
+          "lat": 56.8361905,
+          "lon": 53.4631283
+        }
+      ],
+      "inKta": false,
+      "lat": 56.7651258,
+      "lon": 52.4428316
+    },
+    {
+      "id": "0af25c6cee417ff7",
+      "action": "ADD",
+      "name": "Стерлитамак",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-26T06:20:19+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6372",
+      "text": "🔴 Стерлитамак / 70 км",
+      "inKta": false,
+      "lat": 53.6194416,
+      "lon": 55.9616172
     }
   ],
   "forecasts": []
