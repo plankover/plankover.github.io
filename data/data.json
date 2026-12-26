@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-26T11:58:28.052068+00:00",
+  "updatedAt": "2026-12-26T16:38:26.796888+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [],
+  "restrictions": [
+    {
+      "id": "a4d265b8acc7ffeb",
+      "action": "ADD",
+      "name": "Агой",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-26T16:37:02+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6384",
+      "text": "🔴 Агой",
+      "inKta": false,
+      "lat": 44.1454417,
+      "lon": 39.0380211
+    }
+  ],
   "forecasts": []
 }
