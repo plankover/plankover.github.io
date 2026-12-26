@@ -58751,5 +58751,437 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6363,
+    "timestamp": "2026-12-26T04:12:34+00:00",
+    "text": "🕒 Актуальные ограничения на 7:00 мск\n\n🔴 а/д Тамбов (🛩️ Донское, UUOT) / 50 км\n🔴🛩️ Волгоград - Гумрак, URWW / 60 км\n🔴 Новосёловка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км\n🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км\n🔴 Плёс (🛩️ Саратов - Гагарин, UWSG) / 150 км\n🔴 Ильмино (🛩️ Саранск, UWPS; 🛩️ Пенза, UWPP) / 150 км\n🔴 Биринск (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 км\n🔴 Александровка (Самарская область) (🛩️ Самара - Курумоч, UWWW) / 150 км\n🔴 Тёплый Стан (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 км\n🔴 Оренбург (🛩️ Оренбург, UWOO) / 150 км\n🔴 Чебоксары (🛩️ Чебоксары, UWKS) / 50 км\n🔴 Студёнка (🛩️ Казань, UWKD; 🛩️ Чебоксары, UWKS) / 150 км\n🔴🛩️ Киров - Победилово, USKK / 50 км\n\n🔴 а/д Мичуринск / 50 км\n🔴 а/д Капустин Яр / 40 км\n🔴 а/д Ахтубинск / 20 км\n🔴 а/д Дягилево, Рязань / 70 км\n🔴 а/д Саваслейка / 50 км\n🔴 Кузнецк / 100 км\n🔴 Сызрань / 50 км \n🔴 Дзержинск / 20 км\n🔴 Кстово / 20 км",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6278477897321685413"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+    "events": [
+      {
+        "id": "e8305485bbac69c7",
+        "action": "ADD",
+        "name": "Тамбов",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 а/д Тамбов (🛩️ Донское, UUOT) / 50 км",
+        "affectedAirports": [
+          {
+            "name": "Донское",
+            "icao": "UUOT",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "245dea987692aacd",
+        "action": "ADD",
+        "name": "Гумрак",
+        "icao": "URWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 60.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴🛩️ Волгоград - Гумрак, URWW / 60 км",
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "22c5a5e84925f431",
+        "action": "ADD",
+        "name": "Новосёловка",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 Новосёловка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Гагарин",
+            "icao": "UWSG",
+            "kind": "airport"
+          },
+          {
+            "name": "Пенза",
+            "icao": "UWPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "a5b43583efb96076",
+        "action": "ADD",
+        "name": "Леляевка",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Гагарин",
+            "icao": "UWSG",
+            "kind": "airport"
+          },
+          {
+            "name": "Пенза",
+            "icao": "UWPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "0b930eb4b79dbf79",
+        "action": "ADD",
+        "name": "Плёс",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 Плёс (🛩️ Саратов - Гагарин, UWSG) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Гагарин",
+            "icao": "UWSG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "1671c618d5a24a11",
+        "action": "ADD",
+        "name": "Ильмино",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 Ильмино (🛩️ Саранск, UWPS; 🛩️ Пенза, UWPP) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Саранск",
+            "icao": "UWPS",
+            "kind": "airport"
+          },
+          {
+            "name": "Пенза",
+            "icao": "UWPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "649247eff4a7e631",
+        "action": "ADD",
+        "name": "Биринск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 Биринск (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Баратаевка",
+            "icao": "UWLL",
+            "kind": "airport"
+          },
+          {
+            "name": "Курумоч",
+            "icao": "UWWW",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "bdc3744d844b0d0b",
+        "action": "ADD",
+        "name": "Александровка (Самарская область)",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 Александровка (Самарская область) (🛩️ Самара - Курумоч, UWWW) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Курумоч",
+            "icao": "UWWW",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "52d27b43d70190b0",
+        "action": "ADD",
+        "name": "Тёплый Стан",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 Тёплый Стан (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Баратаевка",
+            "icao": "UWLL",
+            "kind": "airport"
+          },
+          {
+            "name": "Курумоч",
+            "icao": "UWWW",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "64b9a146aacbc654",
+        "action": "ADD",
+        "name": "Оренбург",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 Оренбург (🛩️ Оренбург, UWOO) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Оренбург",
+            "icao": "UWOO",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "56e0ec7653fe056d",
+        "action": "ADD",
+        "name": "Чебоксары",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 Чебоксары (🛩️ Чебоксары, UWKS) / 50 км",
+        "affectedAirports": [
+          {
+            "name": "Чебоксары",
+            "icao": "UWKS",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "2a697df933f5ae8b",
+        "action": "ADD",
+        "name": "Студёнка",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 Студёнка (🛩️ Казань, UWKD; 🛩️ Чебоксары, UWKS) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Казань",
+            "icao": "UWKD",
+            "kind": "airport"
+          },
+          {
+            "name": "Чебоксары",
+            "icao": "UWKS",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "869c1eea6a10865d",
+        "action": "ADD",
+        "name": "Победилово",
+        "icao": "USKK",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴🛩️ Киров - Победилово, USKK / 50 км",
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "43795e067585fb40",
+        "action": "ADD",
+        "name": "Мичуринск",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 а/д Мичуринск / 50 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "d35d07c7092bd58d",
+        "action": "ADD",
+        "name": "Капустин Яр",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 40.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 а/д Капустин Яр / 40 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "f07378e83c48acdc",
+        "action": "ADD",
+        "name": "Ахтубинск",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 20.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 а/д Ахтубинск / 20 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "6bb75a483ad41638",
+        "action": "ADD",
+        "name": "Дягилево, Рязань",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 а/д Дягилево, Рязань / 70 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "82af2442f461fdc1",
+        "action": "ADD",
+        "name": "Саваслейка",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 а/д Саваслейка / 50 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "92be49845e27af17",
+        "action": "ADD",
+        "name": "Кузнецк",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 Кузнецк / 100 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "46da0af616eafad3",
+        "action": "ADD",
+        "name": "Сызрань",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 Сызрань / 50 км ",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "e72f2ca5b53148c6",
+        "action": "ADD",
+        "name": "Дзержинск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 20.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 Дзержинск / 20 км",
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "d005db527769f324",
+        "action": "ADD",
+        "name": "Кстово",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 20.0,
+        "messageTimestamp": "2026-12-26T04:12:34+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+        "text": "🔴 Кстово / 20 км",
+        "inKta": false,
+        "snapshot": true
+      }
+    ]
   }
 ]
