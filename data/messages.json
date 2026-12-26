@@ -60886,21 +60886,21 @@
     "chatId": -1003822338715,
     "messageId": 6396,
     "timestamp": "2026-12-26T21:22:01+00:00",
-    "text": "❔🔴 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW)",
+    "text": "🔴 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW) / 100 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6396",
     "events": [
       {
-        "id": "588943fb8df816e9",
+        "id": "5e1964d31c3fc343",
         "action": "ADD",
         "name": "Москва",
         "icao": null,
         "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 100.0,
         "messageTimestamp": "2026-12-26T21:22:01+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6396",
-        "text": "❔🔴 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW)",
+        "text": "🔴 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW) / 100 км",
         "affectedAirports": [
           {
             "name": "Шереметьево",
@@ -60923,8 +60923,52 @@
             "kind": "airport"
           }
         ],
-        "inKta": false,
-        "uncertain": true
+        "inKta": false
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6397,
+    "timestamp": "2026-12-26T21:23:35+00:00",
+    "text": "🔴 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW) / 100 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6397",
+    "events": [
+      {
+        "id": "e2b1cdb2cf02e971",
+        "action": "ADD",
+        "name": "Москва",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-26T21:23:35+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6397",
+        "text": "🔴 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW) / 100 км",
+        "affectedAirports": [
+          {
+            "name": "Шереметьево",
+            "icao": "UUEE",
+            "kind": "airport"
+          },
+          {
+            "name": "Домодедово",
+            "icao": "UUDD",
+            "kind": "airport"
+          },
+          {
+            "name": "Внуково",
+            "icao": "UUWW",
+            "kind": "airport"
+          },
+          {
+            "name": "Жуковский",
+            "icao": "UUBW",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:22:28.282557+00:00",
+  "updatedAt": "2026-12-26T21:23:44.716495+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -195,16 +195,16 @@
       "lon": 39.6308884
     },
     {
-      "id": "588943fb8df816e9",
+      "id": "e2b1cdb2cf02e971",
       "action": "ADD",
       "name": "Москва",
       "icao": null,
       "kind": "city",
       "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-26T21:22:01+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6396",
-      "text": "❔🔴 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW)",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-26T21:23:35+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6397",
+      "text": "🔴 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW) / 100 км",
       "affectedAirports": [
         {
           "name": "Шереметьево",
@@ -236,7 +236,6 @@
         }
       ],
       "inKta": false,
-      "uncertain": true,
       "lat": 55.7522,
       "lon": 37.6156
     }
