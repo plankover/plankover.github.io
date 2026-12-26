@@ -7,9 +7,71 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import collector
-from collector import build_data_payload, build_active, cache_coords, fetch_updates, polling_timeout, resolve_event_coords, apply_admin_overrides
+from collector import build_data_payload, build_active, cache_coords, fetch_updates, polling_timeout, resolve_event_coords, apply_admin_overrides, check_public_message, check_public_history_deletions
 from parser import parse_message
 
+
+
+class PublicMessageDeletionCheckTests(unittest.TestCase):
+    def feed(self, *ids):
+        posts = "".join(
+            f'<div class="tgme_widget_message_wrap" data-post="PlanKoverTDay/{mid}"></div>'
+            for mid in ids
+        )
+        return f'<html><body><div class="tgme_channel_history">{posts}</div></body></html>'
+
+    def test_existing_post_is_present(self):
+        seen = {}
+        def fetch(url):
+            seen["url"] = url
+            return 200, self.feed(123, 122, 121)
+
+        self.assertEqual(check_public_message("PlanKoverTDay", 123, fetch), "present")
+        self.assertIn("before=124", seen["url"])
+
+    def test_missing_post_is_confirmed_only_when_older_posts_are_visible(self):
+        self.assertEqual(
+            check_public_message(
+                "@PlanKoverTDay", 123,
+                lambda url: (200, self.feed(122, 121, 120)),
+            ),
+            "missing",
+        )
+
+    def test_empty_or_unavailable_preview_is_inconclusive(self):
+        self.assertEqual(check_public_message("PlanKoverTDay", 123, lambda url: (200, "<html></html>")), "unknown")
+        self.assertEqual(check_public_message("PlanKoverTDay", 123, lambda url: (503, self.feed(122))), "unknown")
+        self.assertEqual(check_public_message("PlanKoverTDay", 123, lambda url: (_ for _ in ()).throw(TimeoutError())), "unknown")
+
+    def test_ignored_before_cursor_is_inconclusive(self):
+        self.assertEqual(
+            check_public_message(
+                "PlanKoverTDay", 123,
+                lambda url: (200, self.feed(130, 129, 128)),
+            ),
+            "unknown",
+        )
+
+    def test_only_confirmed_missing_active_source_is_removed(self):
+        history = [
+            {"messageId": 123, "text": "deleted"},
+            {"messageId": 124, "text": "still here"},
+        ]
+        active = [
+            {"sourceUrl": "https://t.me/PlanKoverTDay/123"},
+            {"sourceUrl": "https://t.me/PlanKoverTDay/124"},
+        ]
+
+        def check(channel, message_id):
+            return "missing" if message_id == 123 else "unknown"
+
+        kept, deleted, checked, unknown = check_public_history_deletions(
+            history, active, "PlanKoverTDay", checker=check
+        )
+        self.assertEqual([item["messageId"] for item in kept], [124])
+        self.assertEqual(deleted, [123])
+        self.assertEqual(checked, 2)
+        self.assertEqual(unknown, 1)
 
 
 class TelegramUpdateMarkerTests(unittest.TestCase):
