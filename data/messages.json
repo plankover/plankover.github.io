@@ -58633,5 +58633,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6359,
+    "timestamp": "2026-12-26T03:14:38+00:00",
+    "text": "🔴🛩️ Астрахань - Нариманово, URWA",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6359",
+    "events": [
+      {
+        "id": "b66cf1e779e70cef",
+        "action": "ADD",
+        "name": "Нариманово",
+        "icao": "URWA",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T03:14:38+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6359",
+        "text": "🔴🛩️ Астрахань - Нариманово, URWA",
+        "inKta": true
+      }
+    ]
   }
 ]

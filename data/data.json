@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:08:38.320817+00:00",
+  "updatedAt": "2026-12-26T03:16:27.471552+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -91,6 +91,21 @@
       "inKta": true,
       "lat": 54.2690213,
       "lon": 48.2248287
+    },
+    {
+      "id": "b66cf1e779e70cef",
+      "action": "ADD",
+      "name": "Нариманово",
+      "icao": "URWA",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-26T03:14:38+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6359",
+      "text": "🔴🛩️ Астрахань - Нариманово, URWA",
+      "inKta": true,
+      "lat": 46.2801671,
+      "lon": 48.0189072
     }
   ],
   "forecasts": []
