@@ -59815,35 +59815,77 @@
     "chatId": -1003822338715,
     "messageId": 6375,
     "timestamp": "2026-12-26T07:45:36+00:00",
-    "text": "🟢🛩️ Самара - Курумоч, UWWW\n🟢🛩️ Ульяновск - Баратаевка, UWLW",
+    "text": "🟢 Биринск (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW)\n🟢 Александровка (Самарская область) (🛩️ Самара - Курумоч, UWWW)\n🟢 Тёплый Стан (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW)",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6375",
     "events": [
       {
-        "id": "52e1b594d86122af",
+        "id": "690b2d07cb08a964",
+        "action": "REMOVE",
+        "name": "Баратаевка",
+        "icao": "UWLL",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T07:45:36+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6375",
+        "text": "🟢 🛩️ Ульяновск - Баратаевка, UWLL"
+      },
+      {
+        "id": "c4c339fffb40367e",
         "action": "REMOVE",
         "name": "Курумоч",
         "icao": "UWWW",
         "kind": "airport",
-        "type": null,
+        "type": "full",
         "radiusKm": null,
         "messageTimestamp": "2026-12-26T07:45:36+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6375",
-        "text": "🟢🛩️ Самара - Курумоч, UWWW",
-        "inKta": true
+        "text": "🟢 🛩️ Самара - Курумоч, UWWW"
       },
       {
-        "id": "8c5971e1d66e470b",
+        "id": "5927ae6c57edf097",
         "action": "REMOVE",
-        "name": "Баратаевка",
-        "icao": "UWLW",
-        "kind": "airport",
+        "name": "Александровка (Самарская область)",
+        "icao": null,
+        "kind": "city",
         "type": null,
         "radiusKm": null,
         "messageTimestamp": "2026-12-26T07:45:36+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6375",
-        "text": "🟢🛩️ Ульяновск - Баратаевка, UWLW",
-        "inKta": true
+        "text": "🟢 Александровка (Самарская область) (🛩️ Самара - Курумоч, UWWW)",
+        "affectedAirports": [
+          {
+            "name": "Курумоч",
+            "icao": "UWWW",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "9c44f1a714a00a85",
+        "action": "REMOVE",
+        "name": "Баратаевка",
+        "icao": "UWLL",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T07:45:36+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6375",
+        "text": "🟢 🛩️ Ульяновск - Баратаевка, UWLL"
+      },
+      {
+        "id": "04e725b0652308cb",
+        "action": "REMOVE",
+        "name": "Курумоч",
+        "icao": "UWWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T07:45:36+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6375",
+        "text": "🟢 🛩️ Самара - Курумоч, UWWW"
       }
     ]
   }
