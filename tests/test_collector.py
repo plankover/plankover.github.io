@@ -7,7 +7,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import collector
-from collector import build_data_payload, build_active, cache_coords, fetch_updates, polling_timeout, resolve_event_coords, apply_admin_overrides, check_public_message, check_public_history_deletions
+from collector import build_data_payload, build_active, cache_coords, fetch_updates, polling_timeout, resolve_event_coords, apply_admin_overrides, check_public_message, check_public_history_deletions, public_history_check_due
 from parser import parse_message
 
 
@@ -72,6 +72,23 @@ class PublicMessageDeletionCheckTests(unittest.TestCase):
         self.assertEqual(deleted, [123])
         self.assertEqual(checked, 2)
         self.assertEqual(unknown, 1)
+
+
+class PublicHistoryCheckScheduleTests(unittest.TestCase):
+    def test_missing_previous_check_runs_immediately(self):
+        self.assertTrue(public_history_check_due({}, "2026-12-27T12:00:00+00:00"))
+
+    def test_check_is_skipped_inside_fifteen_minute_window(self):
+        state = {"lastPublicHistoryCheckAt": "2026-12-27T11:50:00+00:00"}
+        self.assertFalse(public_history_check_due(state, "2026-12-27T12:04:59+00:00"))
+
+    def test_check_runs_after_fifteen_minutes(self):
+        state = {"lastPublicHistoryCheckAt": "2026-12-27T11:50:00+00:00"}
+        self.assertTrue(public_history_check_due(state, "2026-12-27T12:05:00+00:00"))
+
+    def test_invalid_previous_timestamp_runs_safely(self):
+        state = {"lastPublicHistoryCheckAt": "not-a-date"}
+        self.assertTrue(public_history_check_due(state, "2026-12-27T12:00:00+00:00"))
 
 
 class TelegramUpdateMarkerTests(unittest.TestCase):
