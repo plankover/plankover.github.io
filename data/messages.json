@@ -59572,12 +59572,12 @@
     "chatId": -1003822338715,
     "messageId": 6373,
     "timestamp": "2026-12-26T06:38:31+00:00",
-    "text": "🟢 Новосёловка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP)\n🟢 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP)\n🟢 Плёс (🛩️ Саратов - Гагарин, UWSG)\n🟢 Ильмино (🛩️ Саранск, UWPS; 🛩️ Пенза, UWPP)\n🟢🛩️ Ухта, UUYH",
+    "text": "🟢 Новосёловка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP)\n🟢 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP)\n🟢 Плёс (🛩️ Саратов - Гагарин, UWSG)\n🟢 Ильмино (🛩️ Саранск, UWPS; 🛩️ Пенза, UWPP)\n🟢🛩️ Ухта, UUYH\n\n🟢 а/д Плесецк",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6373",
     "events": [
       {
-        "id": "0d40b7e2875ec6d3",
+        "id": "e9c43cdef3fedc86",
         "action": "REMOVE",
         "name": "Гагарин",
         "icao": "UWSG",
@@ -59589,7 +59589,7 @@
         "text": "🟢 🛩️ Саратов - Гагарин, UWSG"
       },
       {
-        "id": "edd3bb475f73a3fa",
+        "id": "56fe82d447bf87ce",
         "action": "REMOVE",
         "name": "Пенза",
         "icao": "UWPP",
@@ -59601,7 +59601,7 @@
         "text": "🟢 🛩️ Пенза, UWPP"
       },
       {
-        "id": "6387852416d6834c",
+        "id": "04178d882bed8898",
         "action": "REMOVE",
         "name": "Гагарин",
         "icao": "UWSG",
@@ -59613,7 +59613,7 @@
         "text": "🟢 🛩️ Саратов - Гагарин, UWSG"
       },
       {
-        "id": "ff3279d78b13e8a0",
+        "id": "31009e83dfb75eee",
         "action": "REMOVE",
         "name": "Пенза",
         "icao": "UWPP",
@@ -59625,7 +59625,7 @@
         "text": "🟢 🛩️ Пенза, UWPP"
       },
       {
-        "id": "564f8ce101df41ef",
+        "id": "cb4c9b5fc0aa196c",
         "action": "REMOVE",
         "name": "Плёс",
         "icao": null,
@@ -59645,7 +59645,7 @@
         "inKta": false
       },
       {
-        "id": "6850afde66ca0a76",
+        "id": "d5af00ed9e3069a5",
         "action": "REMOVE",
         "name": "Саранск",
         "icao": "UWPS",
@@ -59657,7 +59657,7 @@
         "text": "🟢 🛩️ Саранск, UWPS"
       },
       {
-        "id": "fd9f4eec2b2081f4",
+        "id": "ae303e0455f6ad3e",
         "action": "REMOVE",
         "name": "Пенза",
         "icao": "UWPP",
@@ -59669,7 +59669,7 @@
         "text": "🟢 🛩️ Пенза, UWPP"
       },
       {
-        "id": "77e6e0bfe496fe60",
+        "id": "500356513c55393b",
         "action": "REMOVE",
         "name": "Ухта",
         "icao": "UUYH",
@@ -59680,6 +59680,19 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6373",
         "text": "🟢🛩️ Ухта, UUYH",
         "inKta": true
+      },
+      {
+        "id": "1d53b9d969745267",
+        "action": "REMOVE",
+        "name": "Плесецк",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T06:38:31+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6373",
+        "text": "🟢 а/д Плесецк",
+        "inKta": false
       }
     ]
   }
