@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:42:28.678244+00:00",
+  "updatedAt": "2026-12-26T20:34:28.485683+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -79,6 +79,21 @@
       "inKta": false,
       "lat": 52.7040093,
       "lon": 41.3773864
+    },
+    {
+      "id": "450c341949eb8c8f",
+      "action": "ADD",
+      "name": "Пенза",
+      "icao": "UWPP",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-26T20:33:49+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6389",
+      "text": "🔴🛩️ Пенза, UWPP",
+      "inKta": true,
+      "lat": 53.110734,
+      "lon": 45.023455
     }
   ],
   "forecasts": []
