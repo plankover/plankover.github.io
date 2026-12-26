@@ -59316,5 +59316,28 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6366,
+    "timestamp": "2026-12-26T04:48:30+00:00",
+    "text": "🟢 а/д Дягилево, Рязань",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6366",
+    "events": [
+      {
+        "id": "4b39a0aca24f6845",
+        "action": "REMOVE",
+        "name": "Дягилево, Рязань",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T04:48:30+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6366",
+        "text": "🟢 а/д Дягилево, Рязань",
+        "inKta": false
+      }
+    ]
   }
 ]
