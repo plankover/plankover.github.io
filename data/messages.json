@@ -59321,12 +59321,12 @@
     "chatId": -1003822338715,
     "messageId": 6366,
     "timestamp": "2026-12-26T04:48:30+00:00",
-    "text": "🟢 а/д Дягилево, Рязань",
+    "text": "🟢 а/д Дягилево, Рязань\n🟢 Новошешминск",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6366",
     "events": [
       {
-        "id": "4b39a0aca24f6845",
+        "id": "42bee86d97ad7bd9",
         "action": "REMOVE",
         "name": "Дягилево, Рязань",
         "icao": null,
@@ -59336,6 +59336,19 @@
         "messageTimestamp": "2026-12-26T04:48:30+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6366",
         "text": "🟢 а/д Дягилево, Рязань",
+        "inKta": false
+      },
+      {
+        "id": "ffd069d0def41e05",
+        "action": "REMOVE",
+        "name": "Новошешминск",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T04:48:30+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6366",
+        "text": "🟢 Новошешминск",
         "inKta": false
       }
     ]
@@ -59815,12 +59828,12 @@
     "chatId": -1003822338715,
     "messageId": 6375,
     "timestamp": "2026-12-26T07:45:36+00:00",
-    "text": "🟢 Биринск (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW)\n🟢 Александровка (Самарская область) (🛩️ Самара - Курумоч, UWWW)\n🟢 Тёплый Стан (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW)",
+    "text": "🟢 Биринск (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW)\n🟢 Александровка (Самарская область) (🛩️ Самара - Курумоч, UWWW)\n🟢 Тёплый Стан (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW)\n\n🟢 Сызрань\n🟢 Кузнецк",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6375",
     "events": [
       {
-        "id": "690b2d07cb08a964",
+        "id": "ecb15de0160e09d8",
         "action": "REMOVE",
         "name": "Баратаевка",
         "icao": "UWLL",
@@ -59832,7 +59845,7 @@
         "text": "🟢 🛩️ Ульяновск - Баратаевка, UWLL"
       },
       {
-        "id": "c4c339fffb40367e",
+        "id": "e10959f975c80ffd",
         "action": "REMOVE",
         "name": "Курумоч",
         "icao": "UWWW",
@@ -59844,7 +59857,7 @@
         "text": "🟢 🛩️ Самара - Курумоч, UWWW"
       },
       {
-        "id": "5927ae6c57edf097",
+        "id": "566c59c2ce0c82c2",
         "action": "REMOVE",
         "name": "Александровка (Самарская область)",
         "icao": null,
@@ -59864,7 +59877,7 @@
         "inKta": false
       },
       {
-        "id": "9c44f1a714a00a85",
+        "id": "de0447be353bd809",
         "action": "REMOVE",
         "name": "Баратаевка",
         "icao": "UWLL",
@@ -59876,7 +59889,7 @@
         "text": "🟢 🛩️ Ульяновск - Баратаевка, UWLL"
       },
       {
-        "id": "04e725b0652308cb",
+        "id": "f06e450c503fb014",
         "action": "REMOVE",
         "name": "Курумоч",
         "icao": "UWWW",
@@ -59886,6 +59899,32 @@
         "messageTimestamp": "2026-12-26T07:45:36+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6375",
         "text": "🟢 🛩️ Самара - Курумоч, UWWW"
+      },
+      {
+        "id": "6ed9b39bd37d3c3c",
+        "action": "REMOVE",
+        "name": "Сызрань",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T07:45:36+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6375",
+        "text": "🟢 Сызрань",
+        "inKta": false
+      },
+      {
+        "id": "989f05ebf5ea7d02",
+        "action": "REMOVE",
+        "name": "Кузнецк",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T07:45:36+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6375",
+        "text": "🟢 Кузнецк",
+        "inKta": false
       }
     ]
   }

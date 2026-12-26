@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:46:32.755928+00:00",
+  "updatedAt": "2026-12-26T08:06:20.279587+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -172,38 +172,6 @@
       "snapshot": true,
       "lat": 48.3085786,
       "lon": 46.2481942
-    },
-    {
-      "id": "c98aaa0102c2a434",
-      "action": "ADD",
-      "name": "Кузнецк",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Кузнецк / 100 км",
-      "inKta": false,
-      "snapshot": true,
-      "lat": 53.112514,
-      "lon": 46.600727
-    },
-    {
-      "id": "738de937386d0cbd",
-      "action": "ADD",
-      "name": "Сызрань",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Сызрань / 50 км ",
-      "inKta": false,
-      "snapshot": true,
-      "lat": 53.15538,
-      "lon": 48.474121
     },
     {
       "id": "3737798089f120c4",
