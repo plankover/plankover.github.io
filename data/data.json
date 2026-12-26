@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:38:26.890634+00:00",
+  "updatedAt": "2026-12-26T04:42:29.927712+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -537,22 +537,22 @@
       "lon": 48.0205
     },
     {
-      "id": "701f0922a52b7fe9",
+      "id": "6605603b888d5921",
       "action": "ADD",
       "name": "Ижевск",
       "icao": "USII",
       "kind": "airport",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 150.0,
       "messageTimestamp": "2026-12-26T04:33:15+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6364",
-      "text": "🔴🛩️ Ижевск, USII",
+      "text": "🔴🛩️ Ижевск, USII / 150 км",
       "inKta": true,
       "lat": 56.8361905,
       "lon": 53.4631283
     },
     {
-      "id": "4dc2e4a8edc5adb9",
+      "id": "96f76e48b0eac0ff",
       "action": "ADD",
       "name": "Большое Савино",
       "icao": "USPP",
@@ -567,7 +567,7 @@
       "lon": 56.0283146
     },
     {
-      "id": "0acfe85aac2e7f16",
+      "id": "bdd9ae270a35daec",
       "action": "ADD",
       "name": "Березники",
       "icao": null,
@@ -580,6 +580,51 @@
       "inKta": false,
       "lat": 59.4084171,
       "lon": 56.8036958
+    },
+    {
+      "id": "d38c583b853ef168",
+      "action": "ADD",
+      "name": "Плесецк",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-26T04:42:24+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6365",
+      "text": "🔴 а/д Плесецк / 100 км",
+      "inKta": false,
+      "lat": 62.7245312,
+      "lon": 40.5049019
+    },
+    {
+      "id": "09bbbbef9c9d0886",
+      "action": "ADD",
+      "name": "Ашулук",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 20.0,
+      "messageTimestamp": "2026-12-26T04:42:24+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6365",
+      "text": "🔴 а/д Ашулук / 20 км",
+      "inKta": false,
+      "lat": 47.4215909,
+      "lon": 47.9270016
+    },
+    {
+      "id": "5b5cd11181434a11",
+      "action": "ADD",
+      "name": "Городец",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 30.0,
+      "messageTimestamp": "2026-12-26T04:42:24+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6365",
+      "text": "🔴 Городец / 30 км",
+      "inKta": false,
+      "lat": 56.647141,
+      "lon": 43.476002
     }
   ],
   "forecasts": []
