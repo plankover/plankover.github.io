@@ -172,14 +172,15 @@ def check_public_history_deletions(history, active, channel, checker=None):
             time.sleep(0.35)
 
     if deleted:
-        history = [
-            record for record in history
-            if not (
-                isinstance(record, dict)
-                and record.get("messageId") is not None
-                and int(record.get("messageId")) in deleted
-            )
-        ]
+        def keep_record(record):
+            if not isinstance(record, dict) or record.get("messageId") is None:
+                return True
+            try:
+                return int(record.get("messageId")) not in deleted
+            except (TypeError, ValueError):
+                return True
+
+        history = [record for record in history if keep_record(record)]
     return history, sorted(deleted), checked, inconclusive
 # Manually verified coordinates for ambiguous place names and airports.
 # Novoselovka is in Ekaterinovsky District, Saratov Oblast; its 150 km
