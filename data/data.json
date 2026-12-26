@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:56:29.361361+00:00",
+  "updatedAt": "2026-12-26T03:58:25.803605+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -63,16 +63,16 @@
       "lon": 45.023455
     },
     {
-      "id": "631fa3118ab2cc29",
+      "id": "d9d9416fe3d83365",
       "action": "ADD",
-      "name": "Курумоч",
+      "name": "Центральный",
       "icao": "UWWW",
       "kind": "airport",
       "type": "full",
       "radiusKm": null,
-      "messageTimestamp": "2026-12-26T03:07:01+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6358",
-      "text": "🔴🛩️ Самара - Курумоч, UWWW",
+      "messageTimestamp": "2026-12-26T03:57:40+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6362",
+      "text": "🔴🛩️ Оренбург - Центральный, UWWW",
       "inKta": true,
       "lat": 53.5057511,
       "lon": 50.1569939
@@ -166,6 +166,21 @@
       "inKta": true,
       "lat": 51.7957696,
       "lon": 55.455575
+    },
+    {
+      "id": "58acde39fa23acbb",
+      "action": "ADD",
+      "name": "Победилово",
+      "icao": "USKK",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-26T03:57:40+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6362",
+      "text": "🔴🛩️ Киров - Победилово, USKK",
+      "inKta": true,
+      "lat": 58.5021703,
+      "lon": 49.3399536
     }
   ],
   "forecasts": []
