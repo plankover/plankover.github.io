@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:32:31.417689+00:00",
+  "updatedAt": "2026-12-26T21:38:19.982897+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -120,21 +120,6 @@
       "lon": 44.2029162
     },
     {
-      "id": "b7f99f3a2c26edd5",
-      "action": "ADD",
-      "name": "Пенза",
-      "icao": "USWW",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-26T20:42:58+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6390",
-      "text": "🔴🛩️ Пенза, USWW",
-      "inKta": true,
-      "lat": 53.110734,
-      "lon": 45.023455
-    },
-    {
       "id": "5114c787d2095fc2",
       "action": "ADD",
       "name": "Грабцево",
@@ -163,81 +148,6 @@
       "inKta": false,
       "lat": 54.2418249,
       "lon": 37.6000197
-    },
-    {
-      "id": "bb280244e8267d8f",
-      "action": "ADD",
-      "name": "Грабцево",
-      "icao": "UUBC",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-26T21:10:25+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6393",
-      "text": "🔴🛩️ Калуга - Грабцево, UUBC",
-      "inKta": true,
-      "lat": 54.5488708,
-      "lon": 36.3697725
-    },
-    {
-      "id": "65add35a81619806",
-      "action": "ADD",
-      "name": "Дягилево, Рязань",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-26T21:19:47+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6395",
-      "text": "🔴 а/д Дягилево, Рязань / 70 км",
-      "inKta": false,
-      "lat": 54.6571958,
-      "lon": 39.6308884
-    },
-    {
-      "id": "5e1964d31c3fc343",
-      "action": "ADD",
-      "name": "Москва",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-26T21:22:01+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6396",
-      "text": "🔴 Москва (🛩️ Шереметьево, UUEE ; 🛩️ Домодедово, UUDD ; 🛩️ Внуково, UUWW ; 🛩️ Жуковский, UUBW) / 100 км",
-      "affectedAirports": [
-        {
-          "name": "Шереметьево",
-          "icao": "UUEE",
-          "kind": "airport",
-          "lat": 55.9760876,
-          "lon": 37.4238008
-        },
-        {
-          "name": "Домодедово",
-          "icao": "UUDD",
-          "kind": "airport",
-          "lat": 55.4087122,
-          "lon": 37.9094307
-        },
-        {
-          "name": "Внуково",
-          "icao": "UUWW",
-          "kind": "airport",
-          "lat": 55.5995278,
-          "lon": 37.2735752
-        },
-        {
-          "name": "Жуковский",
-          "icao": "UUBW",
-          "kind": "airport",
-          "lat": 55.5496554,
-          "lon": 38.1547897
-        }
-      ],
-      "inKta": false,
-      "lat": 55.7522,
-      "lon": 37.6156
     },
     {
       "id": "a720912cb79348b0",
