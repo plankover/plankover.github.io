@@ -59410,5 +59410,28 @@
         "uncertain": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6369,
+    "timestamp": "2026-12-26T05:31:35+00:00",
+    "text": "🔴🛩️ Ухта, UUYH",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6369",
+    "events": [
+      {
+        "id": "afb39c963592f5d4",
+        "action": "ADD",
+        "name": "Ухта",
+        "icao": "UUYH",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T05:31:35+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6369",
+        "text": "🔴🛩️ Ухта, UUYH",
+        "inKta": true
+      }
+    ]
   }
 ]
