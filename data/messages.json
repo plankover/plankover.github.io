@@ -59572,12 +59572,12 @@
     "chatId": -1003822338715,
     "messageId": 6373,
     "timestamp": "2026-12-26T06:38:31+00:00",
-    "text": "🟢 Новосёловка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP)\n🟢 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP)\n🟢 Плёс (🛩️ Саратов - Гагарин, UWSG)\n🟢 Ильмино (🛩️ Саранск, UWPS; 🛩️ Пенза, UWPP)\n🟢🛩️ Ухта, UUYH\n\n🟢 а/д Плесецк",
+    "text": "🟢 Новосёловка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP)\n🟢 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP)\n🟢 Плёс (🛩️ Саратов - Гагарин, UWSG)\n🟢 Ильмино (🛩️ Саранск, UWPS; 🛩️ Пенза, UWPP)\n🟢🛩️ Ухта, UUYH\n\n🟢 а/д Плесецк\n🟢 а/д Саваслейка\n🟢 Городец\n🟢 Дзержинск\n🟢 Кстово",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6373",
     "events": [
       {
-        "id": "e9c43cdef3fedc86",
+        "id": "010fa7e70d37fda9",
         "action": "REMOVE",
         "name": "Гагарин",
         "icao": "UWSG",
@@ -59589,7 +59589,7 @@
         "text": "🟢 🛩️ Саратов - Гагарин, UWSG"
       },
       {
-        "id": "56fe82d447bf87ce",
+        "id": "c0e64c87f271e049",
         "action": "REMOVE",
         "name": "Пенза",
         "icao": "UWPP",
@@ -59601,7 +59601,7 @@
         "text": "🟢 🛩️ Пенза, UWPP"
       },
       {
-        "id": "04178d882bed8898",
+        "id": "d0a54a957e7dba8f",
         "action": "REMOVE",
         "name": "Гагарин",
         "icao": "UWSG",
@@ -59613,7 +59613,7 @@
         "text": "🟢 🛩️ Саратов - Гагарин, UWSG"
       },
       {
-        "id": "31009e83dfb75eee",
+        "id": "c4ae42e4c9c0e76f",
         "action": "REMOVE",
         "name": "Пенза",
         "icao": "UWPP",
@@ -59625,7 +59625,7 @@
         "text": "🟢 🛩️ Пенза, UWPP"
       },
       {
-        "id": "cb4c9b5fc0aa196c",
+        "id": "cf42a1798247dd6f",
         "action": "REMOVE",
         "name": "Плёс",
         "icao": null,
@@ -59645,7 +59645,7 @@
         "inKta": false
       },
       {
-        "id": "d5af00ed9e3069a5",
+        "id": "da76bc54c1abf91d",
         "action": "REMOVE",
         "name": "Саранск",
         "icao": "UWPS",
@@ -59657,7 +59657,7 @@
         "text": "🟢 🛩️ Саранск, UWPS"
       },
       {
-        "id": "ae303e0455f6ad3e",
+        "id": "2c9e452f406c24aa",
         "action": "REMOVE",
         "name": "Пенза",
         "icao": "UWPP",
@@ -59669,7 +59669,7 @@
         "text": "🟢 🛩️ Пенза, UWPP"
       },
       {
-        "id": "500356513c55393b",
+        "id": "b7479433432d5c0a",
         "action": "REMOVE",
         "name": "Ухта",
         "icao": "UUYH",
@@ -59682,7 +59682,7 @@
         "inKta": true
       },
       {
-        "id": "1d53b9d969745267",
+        "id": "23f6f4e4f1f09943",
         "action": "REMOVE",
         "name": "Плесецк",
         "icao": null,
@@ -59692,6 +59692,58 @@
         "messageTimestamp": "2026-12-26T06:38:31+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6373",
         "text": "🟢 а/д Плесецк",
+        "inKta": false
+      },
+      {
+        "id": "8730d11394b08053",
+        "action": "REMOVE",
+        "name": "Саваслейка",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T06:38:31+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6373",
+        "text": "🟢 а/д Саваслейка",
+        "inKta": false
+      },
+      {
+        "id": "00b2f19ae8f672b6",
+        "action": "REMOVE",
+        "name": "Городец",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T06:38:31+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6373",
+        "text": "🟢 Городец",
+        "inKta": false
+      },
+      {
+        "id": "b2280068adcab72b",
+        "action": "REMOVE",
+        "name": "Дзержинск",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T06:38:31+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6373",
+        "text": "🟢 Дзержинск",
+        "inKta": false
+      },
+      {
+        "id": "d070cae3404542d2",
+        "action": "REMOVE",
+        "name": "Кстово",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T06:38:31+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6373",
+        "text": "🟢 Кстово",
         "inKta": false
       }
     ]

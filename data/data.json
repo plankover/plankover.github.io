@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:50:42.798527+00:00",
+  "updatedAt": "2026-12-26T06:52:26.766848+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -263,22 +263,6 @@
       "lon": 46.2481942
     },
     {
-      "id": "05bccef23c3d8814",
-      "action": "ADD",
-      "name": "Саваслейка",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 а/д Саваслейка / 50 км",
-      "inKta": false,
-      "snapshot": true,
-      "lat": 55.439058,
-      "lon": 42.3063935
-    },
-    {
       "id": "c98aaa0102c2a434",
       "action": "ADD",
       "name": "Кузнецк",
@@ -309,38 +293,6 @@
       "snapshot": true,
       "lat": 53.15538,
       "lon": 48.474121
-    },
-    {
-      "id": "9cadd5d26c185124",
-      "action": "ADD",
-      "name": "Дзержинск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 20.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Дзержинск / 20 км",
-      "inKta": false,
-      "snapshot": true,
-      "lat": 56.2382157,
-      "lon": 43.4617405
-    },
-    {
-      "id": "17f1678f24d132f5",
-      "action": "ADD",
-      "name": "Кстово",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 20.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Кстово / 20 км",
-      "inKta": false,
-      "snapshot": true,
-      "lat": 56.149551,
-      "lon": 44.198032
     },
     {
       "id": "3737798089f120c4",
@@ -417,21 +369,6 @@
       "inKta": false,
       "lat": 47.4215909,
       "lon": 47.9270016
-    },
-    {
-      "id": "5b5cd11181434a11",
-      "action": "ADD",
-      "name": "Городец",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 30.0,
-      "messageTimestamp": "2026-12-26T04:42:24+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6365",
-      "text": "🔴 Городец / 30 км",
-      "inKta": false,
-      "lat": 56.647141,
-      "lon": 43.476002
     },
     {
       "id": "999883708a194510",
