@@ -59339,5 +59339,35 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6367,
+    "timestamp": "2026-12-26T04:56:50+00:00",
+    "text": "🕒 Актуальные ограничения на ~7:50 мск.\n\n29 ограничений. \n\nРекорд ~65",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6278477897321685413"
+      },
+      {
+        "offset": 59,
+        "length": 10,
+        "type": "text_link",
+        "url": "https://t.me/PlanKoverTDay/1125"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6367",
+    "events": [
+      {
+        "id": "8fe9c3c307539090",
+        "action": "SNAPSHOT_UNRESOLVED",
+        "messageTimestamp": "2026-12-26T04:56:50+00:00",
+        "text": "🕒 Актуальные ограничения на 7:50 мск.\n\n29 ограничений. \n\nРекорд 65",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6367"
+      }
+    ]
   }
 ]
