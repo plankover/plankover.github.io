@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:16:27.471552+00:00",
+  "updatedAt": "2026-12-26T03:20:41.814645+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -106,6 +106,51 @@
       "inKta": true,
       "lat": 46.2801671,
       "lon": 48.0189072
+    },
+    {
+      "id": "1cb8a907beeb618d",
+      "action": "ADD",
+      "name": "Казань",
+      "icao": "UWKD",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-26T03:20:32+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6360",
+      "text": "🔴🛩️ Казань, UWKD",
+      "inKta": true,
+      "lat": 55.6074098,
+      "lon": 49.2855138
+    },
+    {
+      "id": "822ea0268001faf1",
+      "action": "ADD",
+      "name": "Саранск",
+      "icao": "UWPS",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-26T03:20:32+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6360",
+      "text": "🔴🛩️ Саранск, UWPS",
+      "inKta": true,
+      "lat": 54.1274695,
+      "lon": 45.2152086
+    },
+    {
+      "id": "71d235e28ac27e5d",
+      "action": "ADD",
+      "name": "Чебоксары",
+      "icao": "UWKS",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-26T03:20:32+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6360",
+      "text": "🔴🛩️ Чебоксары, UWKS",
+      "inKta": true,
+      "lat": 56.0880752,
+      "lon": 47.3382761
     }
   ],
   "forecasts": []

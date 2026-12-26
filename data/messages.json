@@ -58656,5 +58656,54 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6360,
+    "timestamp": "2026-12-26T03:20:32+00:00",
+    "text": "🔴🛩️ Казань, UWKD\n🔴🛩️ Саранск, UWPS\n🔴🛩️ Чебоксары, UWKS",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6360",
+    "events": [
+      {
+        "id": "1cb8a907beeb618d",
+        "action": "ADD",
+        "name": "Казань",
+        "icao": "UWKD",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T03:20:32+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6360",
+        "text": "🔴🛩️ Казань, UWKD",
+        "inKta": true
+      },
+      {
+        "id": "822ea0268001faf1",
+        "action": "ADD",
+        "name": "Саранск",
+        "icao": "UWPS",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T03:20:32+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6360",
+        "text": "🔴🛩️ Саранск, UWPS",
+        "inKta": true
+      },
+      {
+        "id": "71d235e28ac27e5d",
+        "action": "ADD",
+        "name": "Чебоксары",
+        "icao": "UWKS",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T03:20:32+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6360",
+        "text": "🔴🛩️ Чебоксары, UWKS",
+        "inKta": true
+      }
+    ]
   }
 ]
