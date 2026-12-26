@@ -58733,12 +58733,12 @@
     "chatId": -1003822338715,
     "messageId": 6362,
     "timestamp": "2026-12-26T03:57:40+00:00",
-    "text": "🔴🛩️ Киров - Победилово, USKK\n🔴🛩️ Оренбург - Центральный, UWWW",
+    "text": "🔴🛩️ Киров - Победилово, USKK",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6362",
     "events": [
       {
-        "id": "58acde39fa23acbb",
+        "id": "927d7f5945fff2d3",
         "action": "ADD",
         "name": "Победилово",
         "icao": "USKK",
@@ -58748,19 +58748,6 @@
         "messageTimestamp": "2026-12-26T03:57:40+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6362",
         "text": "🔴🛩️ Киров - Победилово, USKK",
-        "inKta": true
-      },
-      {
-        "id": "d9d9416fe3d83365",
-        "action": "ADD",
-        "name": "Центральный",
-        "icao": "UWWW",
-        "kind": "airport",
-        "type": "full",
-        "radiusKm": null,
-        "messageTimestamp": "2026-12-26T03:57:40+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6362",
-        "text": "🔴🛩️ Оренбург - Центральный, UWWW",
         "inKta": true
       }
     ]
