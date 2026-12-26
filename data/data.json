@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:14:26.257503+00:00",
+  "updatedAt": "2026-12-26T09:01:11.515842+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -26,31 +26,6 @@
       "snapshot": true,
       "lat": 46.3968308,
       "lon": 47.8939462
-    },
-    {
-      "id": "75c22280b2c672da",
-      "action": "ADD",
-      "name": "Уфа",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-26T08:12:49+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6377",
-      "text": "🔴 Уфа (🛩️ Уфа, UWUU) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Уфа",
-          "icao": "UWUU",
-          "kind": "airport",
-          "lat": 54.5543582,
-          "lon": 55.8822099
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 54.7261409,
-      "lon": 55.947499
     },
     {
       "id": "2991cc9d862196ad",
@@ -222,22 +197,6 @@
       "snapshot": true,
       "lat": 47.4215909,
       "lon": 47.9270016
-    },
-    {
-      "id": "4c009b243e3c24fc",
-      "action": "ADD",
-      "name": "Стерлитамак",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-26T08:12:49+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6377",
-      "text": "🔴 Стерлитамак / 70 км",
-      "inKta": false,
-      "snapshot": true,
-      "lat": 53.6194416,
-      "lon": 55.9616172
     },
     {
       "id": "270dce4fa177fdbc",

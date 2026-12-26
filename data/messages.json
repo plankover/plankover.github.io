@@ -60358,5 +60358,48 @@
         "text": "🟢 🛩️ Бугульма, UWKB"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6380,
+    "timestamp": "2026-12-26T08:58:43+00:00",
+    "text": "🟢 Уфа (🛩️ Уфа, UWUU)\n🟢 Стерлитамак",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6380",
+    "events": [
+      {
+        "id": "3ba2fee404d70d39",
+        "action": "REMOVE",
+        "name": "Уфа",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T08:58:43+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6380",
+        "text": "🟢 Уфа (🛩️ Уфа, UWUU)",
+        "affectedAirports": [
+          {
+            "name": "Уфа",
+            "icao": "UWUU",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "95417f47cb26f038",
+        "action": "REMOVE",
+        "name": "Стерлитамак",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T08:58:43+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6380",
+        "text": "🟢 Стерлитамак",
+        "inKta": false
+      }
+    ]
   }
 ]
