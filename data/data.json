@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T05:12:35.779018+00:00",
+  "updatedAt": "2026-12-26T05:26:27.027717+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "296b8168aa3da41e",
+      "id": "26e7bf53a44bd996",
       "action": "ADD",
       "name": "Тамбов",
       "icao": null,
@@ -28,7 +28,7 @@
       "lon": 41.3773864
     },
     {
-      "id": "980b72534478c417",
+      "id": "8b9c4ad9c722b813",
       "action": "ADD",
       "name": "Гумрак",
       "icao": "URWW",
@@ -44,7 +44,7 @@
       "lon": 44.3472901
     },
     {
-      "id": "85764a1a8fbc965b",
+      "id": "df611b4bfb61e469",
       "action": "ADD",
       "name": "Приволжский",
       "icao": null,
@@ -69,7 +69,7 @@
       "lon": 47.8939462
     },
     {
-      "id": "cdad430c99ecebcd",
+      "id": "1395925f0393d985",
       "action": "ADD",
       "name": "Новоселовка",
       "icao": null,
@@ -101,7 +101,7 @@
       "lon": 44.2678
     },
     {
-      "id": "f899ded2be1b9c99",
+      "id": "afc4311fd3a63705",
       "action": "ADD",
       "name": "Леляевка",
       "icao": null,
@@ -133,7 +133,7 @@
       "lon": 45.885208
     },
     {
-      "id": "e62b54eeff6acc41",
+      "id": "5f7be4aa338ae2a8",
       "action": "ADD",
       "name": "Плёс",
       "icao": null,
@@ -158,7 +158,7 @@
       "lon": 47.777662
     },
     {
-      "id": "da2e90565efee8db",
+      "id": "19136d23ef5726da",
       "action": "ADD",
       "name": "Ильмино",
       "icao": null,
@@ -190,7 +190,7 @@
       "lon": 45.6592781
     },
     {
-      "id": "8056afe61345e29c",
+      "id": "01b238e88f6eada6",
       "action": "ADD",
       "name": "Биринск",
       "icao": null,
@@ -222,7 +222,7 @@
       "lon": 48.6498061
     },
     {
-      "id": "644957dc90e28c1d",
+      "id": "2103e90fce348e4d",
       "action": "ADD",
       "name": "Александровка (Самарская область)",
       "icao": null,
@@ -247,7 +247,7 @@
       "lon": 49.1209026
     },
     {
-      "id": "c3f226fa0533c68d",
+      "id": "7948147a8af2e671",
       "action": "ADD",
       "name": "Тёплый Стан (Самарская область)",
       "icao": null,
@@ -279,7 +279,7 @@
       "lon": 50.1686572
     },
     {
-      "id": "22443f4b204434e3",
+      "id": "f50858a1c36c990e",
       "action": "ADD",
       "name": "Оренбург",
       "icao": null,
@@ -304,7 +304,7 @@
       "lon": 55.0978517
     },
     {
-      "id": "6ae81550c70dd2d0",
+      "id": "c10faf76e511360a",
       "action": "ADD",
       "name": "Чебоксары",
       "icao": null,
@@ -329,7 +329,7 @@
       "lon": 47.2480999
     },
     {
-      "id": "5277ae0d219c1b15",
+      "id": "edade3c39faf35a0",
       "action": "ADD",
       "name": "Студёнка",
       "icao": null,
@@ -361,23 +361,23 @@
       "lon": 47.843987
     },
     {
-      "id": "6449bc3063783493",
+      "id": "af85b451463128df",
       "action": "ADD",
       "name": "Победилово",
       "icao": "USKK",
       "kind": "airport",
       "type": "full",
-      "radiusKm": 100.0,
+      "radiusKm": 150.0,
       "messageTimestamp": "2026-12-26T04:12:34+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴🛩️ Киров - Победилово, USKK / 100 км",
+      "text": "🔴🛩️ Киров - Победилово, USKK / 150 км",
       "inKta": true,
       "snapshot": true,
       "lat": 58.5021703,
       "lon": 49.3399536
     },
     {
-      "id": "0e7b5a4d69694043",
+      "id": "35b73213dd2f6a51",
       "action": "ADD",
       "name": "Мичуринск",
       "icao": null,
@@ -393,7 +393,7 @@
       "lon": 40.3702679
     },
     {
-      "id": "01a634131ac25d0c",
+      "id": "33d86421ed0ea856",
       "action": "ADD",
       "name": "Капустин Яр",
       "icao": null,
@@ -409,7 +409,7 @@
       "lon": 45.7293891
     },
     {
-      "id": "677eac9357930bc0",
+      "id": "4758fb0d32364e1b",
       "action": "ADD",
       "name": "Ахтубинск",
       "icao": null,
@@ -425,7 +425,7 @@
       "lon": 46.2481942
     },
     {
-      "id": "7e4bbb161923720f",
+      "id": "05bccef23c3d8814",
       "action": "ADD",
       "name": "Саваслейка",
       "icao": null,
@@ -441,7 +441,7 @@
       "lon": 42.3063935
     },
     {
-      "id": "77ef6eedbaed2bf7",
+      "id": "c98aaa0102c2a434",
       "action": "ADD",
       "name": "Кузнецк",
       "icao": null,
@@ -457,7 +457,7 @@
       "lon": 46.600727
     },
     {
-      "id": "1a11e90aad5e6e25",
+      "id": "738de937386d0cbd",
       "action": "ADD",
       "name": "Сызрань",
       "icao": null,
@@ -473,7 +473,7 @@
       "lon": 48.474121
     },
     {
-      "id": "1c13192a03808cf9",
+      "id": "9cadd5d26c185124",
       "action": "ADD",
       "name": "Дзержинск",
       "icao": null,
@@ -489,7 +489,7 @@
       "lon": 43.4617405
     },
     {
-      "id": "0ae60a5fc62e28ae",
+      "id": "17f1678f24d132f5",
       "action": "ADD",
       "name": "Кстово",
       "icao": null,
@@ -505,7 +505,7 @@
       "lon": 44.198032
     },
     {
-      "id": "3473fa505ddf4686",
+      "id": "3737798089f120c4",
       "action": "ADD",
       "name": "Аксарайский",
       "icao": null,
