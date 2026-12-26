@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T04:14:45.748438+00:00",
+  "updatedAt": "2026-12-26T04:18:28.460942+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "e8305485bbac69c7",
+      "id": "73fecf5da3be7439",
       "action": "ADD",
       "name": "Тамбов",
       "icao": null,
@@ -28,7 +28,7 @@
       "lon": 41.3773864
     },
     {
-      "id": "245dea987692aacd",
+      "id": "3868e01fb67ac728",
       "action": "ADD",
       "name": "Гумрак",
       "icao": "URWW",
@@ -44,7 +44,32 @@
       "lon": 44.3472901
     },
     {
-      "id": "22c5a5e84925f431",
+      "id": "c7eaf0d8ca13c410",
+      "action": "ADD",
+      "name": "Приволжский",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 30.0,
+      "messageTimestamp": "2026-12-26T04:12:34+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+      "text": "🔴 а/д Приволжский (🛩️ Астрахань - Нариманово, URWA) / 30 км",
+      "affectedAirports": [
+        {
+          "name": "Нариманово",
+          "icao": "URWA",
+          "kind": "airport",
+          "lat": 46.2801671,
+          "lon": 48.0189072
+        }
+      ],
+      "inKta": false,
+      "snapshot": true,
+      "lat": 46.3968308,
+      "lon": 47.8939462
+    },
+    {
+      "id": "dac27a1bae784ed2",
       "action": "ADD",
       "name": "Новосёловка",
       "icao": null,
@@ -76,7 +101,7 @@
       "lon": 35.2383155
     },
     {
-      "id": "a5b43583efb96076",
+      "id": "9f5a925b43c458e7",
       "action": "ADD",
       "name": "Леляевка",
       "icao": null,
@@ -108,7 +133,7 @@
       "lon": 45.885208
     },
     {
-      "id": "0b930eb4b79dbf79",
+      "id": "18f287cd55ab1796",
       "action": "ADD",
       "name": "Плёс",
       "icao": null,
@@ -133,7 +158,7 @@
       "lon": 47.777662
     },
     {
-      "id": "1671c618d5a24a11",
+      "id": "6ac05eac07ef6aed",
       "action": "ADD",
       "name": "Ильмино",
       "icao": null,
@@ -165,7 +190,7 @@
       "lon": 45.6592781
     },
     {
-      "id": "649247eff4a7e631",
+      "id": "a6cfaab07b4867eb",
       "action": "ADD",
       "name": "Биринск",
       "icao": null,
@@ -197,7 +222,7 @@
       "lon": 48.6498061
     },
     {
-      "id": "bdc3744d844b0d0b",
+      "id": "f03f6b35e17763f1",
       "action": "ADD",
       "name": "Александровка (Самарская область)",
       "icao": null,
@@ -222,16 +247,16 @@
       "lon": 49.1209026
     },
     {
-      "id": "52d27b43d70190b0",
+      "id": "ed34d21ac3452bbe",
       "action": "ADD",
-      "name": "Тёплый Стан",
+      "name": "Тёплый Стан (Самарская область)",
       "icao": null,
       "kind": "city",
       "type": "full",
       "radiusKm": 150.0,
       "messageTimestamp": "2026-12-26T04:12:34+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Тёплый Стан (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 км",
+      "text": "🔴 Тёплый Стан (Самарская область) (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 км",
       "affectedAirports": [
         {
           "name": "Баратаевка",
@@ -250,11 +275,11 @@
       ],
       "inKta": false,
       "snapshot": true,
-      "lat": 55.6259323,
-      "lon": 37.4938342
+      "lat": 53.9765356,
+      "lon": 50.1686572
     },
     {
-      "id": "64b9a146aacbc654",
+      "id": "bc6144059cef89fb",
       "action": "ADD",
       "name": "Оренбург",
       "icao": null,
@@ -279,7 +304,7 @@
       "lon": 55.0978517
     },
     {
-      "id": "56e0ec7653fe056d",
+      "id": "443e14e406134654",
       "action": "ADD",
       "name": "Чебоксары",
       "icao": null,
@@ -304,7 +329,7 @@
       "lon": 47.2480999
     },
     {
-      "id": "2a697df933f5ae8b",
+      "id": "22b83c8f6cf39983",
       "action": "ADD",
       "name": "Студёнка",
       "icao": null,
@@ -336,7 +361,7 @@
       "lon": 47.843987
     },
     {
-      "id": "869c1eea6a10865d",
+      "id": "2298463d9e7e0a00",
       "action": "ADD",
       "name": "Победилово",
       "icao": "USKK",
@@ -352,7 +377,7 @@
       "lon": 49.3399536
     },
     {
-      "id": "43795e067585fb40",
+      "id": "591d20a3719e42a3",
       "action": "ADD",
       "name": "Мичуринск",
       "icao": null,
@@ -368,7 +393,7 @@
       "lon": 40.3702679
     },
     {
-      "id": "d35d07c7092bd58d",
+      "id": "b6115277252baa49",
       "action": "ADD",
       "name": "Капустин Яр",
       "icao": null,
@@ -384,7 +409,7 @@
       "lon": 45.7293891
     },
     {
-      "id": "f07378e83c48acdc",
+      "id": "663a89baa4db38dd",
       "action": "ADD",
       "name": "Ахтубинск",
       "icao": null,
@@ -400,7 +425,7 @@
       "lon": 46.2481942
     },
     {
-      "id": "6bb75a483ad41638",
+      "id": "6a92237f8ddd2a4f",
       "action": "ADD",
       "name": "Дягилево, Рязань",
       "icao": null,
@@ -416,7 +441,7 @@
       "lon": 39.6308884
     },
     {
-      "id": "82af2442f461fdc1",
+      "id": "4b0624ed4dd13f87",
       "action": "ADD",
       "name": "Саваслейка",
       "icao": null,
@@ -432,7 +457,7 @@
       "lon": 42.3063935
     },
     {
-      "id": "92be49845e27af17",
+      "id": "1ef0c4fef7f6a290",
       "action": "ADD",
       "name": "Кузнецк",
       "icao": null,
@@ -448,7 +473,7 @@
       "lon": 46.600727
     },
     {
-      "id": "46da0af616eafad3",
+      "id": "9f98cf5683e4ef02",
       "action": "ADD",
       "name": "Сызрань",
       "icao": null,
@@ -464,7 +489,7 @@
       "lon": 48.474121
     },
     {
-      "id": "e72f2ca5b53148c6",
+      "id": "96555e8f1618a82c",
       "action": "ADD",
       "name": "Дзержинск",
       "icao": null,
@@ -480,7 +505,7 @@
       "lon": 43.4617405
     },
     {
-      "id": "d005db527769f324",
+      "id": "01ef03889c59cbd6",
       "action": "ADD",
       "name": "Кстово",
       "icao": null,
@@ -494,6 +519,22 @@
       "snapshot": true,
       "lat": 56.149551,
       "lon": 44.198032
+    },
+    {
+      "id": "b7caf1d8e9c9a315",
+      "action": "ADD",
+      "name": "Аксарайский",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 30.0,
+      "messageTimestamp": "2026-12-26T04:12:34+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
+      "text": "🔴 Аксарайский / 30 км",
+      "inKta": false,
+      "snapshot": true,
+      "lat": 46.792816,
+      "lon": 48.0205
     }
   ],
   "forecasts": []
