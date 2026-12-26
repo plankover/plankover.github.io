@@ -60406,12 +60406,12 @@
     "chatId": -1003822338715,
     "messageId": 6381,
     "timestamp": "2026-12-26T09:27:09+00:00",
-    "text": "🟢 а/д Приволжский (🛩️ Астрахань - Нариманово, URWA)\n🟢 а/д Капустин Яр\n🟢 а/д Ахтубинск\n🟢 а/д Ашулук",
+    "text": "🟢 а/д Приволжский (🛩️ Астрахань - Нариманово, URWA)\n🟢 а/д Капустин Яр\n🟢 а/д Ахтубинск\n🟢 а/д Ашулук\n🟢 Аксарайский",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6381",
     "events": [
       {
-        "id": "3e723b2d9e192489",
+        "id": "04324f25ba50f30e",
         "action": "REMOVE",
         "name": "Приволжский",
         "icao": null,
@@ -60431,7 +60431,7 @@
         "inKta": false
       },
       {
-        "id": "12a705862f5aebe8",
+        "id": "9265b940b9f5fc13",
         "action": "REMOVE",
         "name": "Капустин Яр",
         "icao": null,
@@ -60444,7 +60444,7 @@
         "inKta": false
       },
       {
-        "id": "49d857705f1a27ac",
+        "id": "73a0cf8e1f9cde50",
         "action": "REMOVE",
         "name": "Ахтубинск",
         "icao": null,
@@ -60457,7 +60457,7 @@
         "inKta": false
       },
       {
-        "id": "577aaea290fe99a5",
+        "id": "93b2f67a81b78f8d",
         "action": "REMOVE",
         "name": "Ашулук",
         "icao": null,
@@ -60467,6 +60467,19 @@
         "messageTimestamp": "2026-12-26T09:27:09+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6381",
         "text": "🟢 а/д Ашулук",
+        "inKta": false
+      },
+      {
+        "id": "bba7e2d10c7dfd0c",
+        "action": "REMOVE",
+        "name": "Аксарайский",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T09:27:09+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6381",
+        "text": "🟢 Аксарайский",
         "inKta": false
       }
     ]
