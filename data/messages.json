@@ -60548,22 +60548,27 @@
     "chatId": -1003822338715,
     "messageId": 6384,
     "timestamp": "2026-12-26T16:37:02+00:00",
-    "text": "🔴 Агой",
-    "entities": [],
+    "text": "🔴 Агой\n\nНе подтвердилось",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 7,
+        "type": "strikethrough"
+      }
+    ],
     "sourceUrl": "https://t.me/PlanKoverTDay/6384",
     "events": [
       {
-        "id": "a4d265b8acc7ffeb",
-        "action": "ADD",
+        "id": "e3fc4f4d1b8f8f98",
+        "action": "REMOVE",
         "name": "Агой",
         "icao": null,
         "kind": "city",
         "type": "full",
-        "radiusKm": null,
         "messageTimestamp": "2026-12-26T16:37:02+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6384",
         "text": "🔴 Агой",
-        "inKta": false
+        "strikethrough": true
       }
     ]
   }
