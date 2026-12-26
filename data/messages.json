@@ -60329,12 +60329,25 @@
     "chatId": -1003822338715,
     "messageId": 6379,
     "timestamp": "2026-12-26T08:47:50+00:00",
-    "text": "🟢🛩️ Нижнекамск - Бегишево, UWKE",
+    "text": "🟢🛩️ БугуЛЬма, UWKB\n🟢🛩️ Нижнекамск - Бегишево, UWKE",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6379",
     "events": [
       {
-        "id": "7e3ce53c4be5c01b",
+        "id": "e49dcb8342f7930b",
+        "action": "REMOVE",
+        "name": "БугуЛЬма",
+        "icao": "UWKB",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T08:47:50+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6379",
+        "text": "🟢🛩️ БугуЛЬма, UWKB",
+        "inKta": true
+      },
+      {
+        "id": "ec5c37ec8aea576c",
         "action": "REMOVE",
         "name": "Бегишево",
         "icao": "UWKE",
