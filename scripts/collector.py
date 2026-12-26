@@ -147,6 +147,18 @@ def _event_source_message_id(event, channel):
         return None
 
 
+PUBLIC_HISTORY_CHECK_INTERVAL_SECONDS = 15 * 60
+
+
+def public_history_check_due(state, current=None, interval_seconds=PUBLIC_HISTORY_CHECK_INTERVAL_SECONDS):
+    """Run the expensive Telegram public-history audit at most once per interval."""
+    last_check = dt(state.get("lastPublicHistoryCheckAt")) if isinstance(state, dict) else None
+    current_time = dt(current or now())
+    if last_check is None or current_time is None:
+        return True
+    return (current_time - last_check).total_seconds() >= interval_seconds
+
+
 def check_public_history_deletions(history, active, channel, checker=None):
     """Remove archived records only when a public preview proves their ID is absent."""
     source_ids = set()
@@ -519,15 +531,21 @@ def main():
     if canonical(history)!=original_history_json:
         write(HISTORY_FILE,history)
     if new_offset!=offset or processed:
-        write(STATE_FILE,{"lastUpdateId":new_offset,"lastRunAt":now()})
+        state.update({"lastUpdateId":new_offset,"lastRunAt":now()})
+        write(STATE_FILE,state)
     active,forecasts=build_active(history)
-    history,deleted_ids,deletion_checks,deletion_unknown=check_public_history_deletions(
-        history,active,CHANNEL
-    )
-    if deleted_ids:
-        write(HISTORY_FILE,history)
-        active,forecasts=build_active(history)
-    print(f"Public history checks: {deletion_checks}; inconclusive: {deletion_unknown}; deleted: {len(deleted_ids)}")
+    if public_history_check_due(state):
+        history,deleted_ids,deletion_checks,deletion_unknown=check_public_history_deletions(
+            history,active,CHANNEL
+        )
+        state["lastPublicHistoryCheckAt"] = now()
+        write(STATE_FILE,state)
+        if deleted_ids:
+            write(HISTORY_FILE,history)
+            active,forecasts=build_active(history)
+        print(f"Public history checks: {deletion_checks}; inconclusive: {deletion_unknown}; deleted: {len(deleted_ids)}")
+    else:
+        print("Public history deletion check skipped: last check is still within the 15-minute interval.")
     cache=read(CACHE_FILE,{})
     public=[]
     for e in active:
