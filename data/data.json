@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:24:27.242837+00:00",
+  "updatedAt": "2026-12-26T06:40:43.636392+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -42,127 +42,6 @@
       "snapshot": true,
       "lat": 46.3968308,
       "lon": 47.8939462
-    },
-    {
-      "id": "1395925f0393d985",
-      "action": "ADD",
-      "name": "Новоселовка",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Новоселовка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Гагарин",
-          "icao": "UWSG",
-          "kind": "airport",
-          "lat": 51.7139093,
-          "lon": 46.1672319
-        },
-        {
-          "name": "Пенза",
-          "icao": "UWPP",
-          "kind": "airport",
-          "lat": 53.110734,
-          "lon": 45.023455
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 51.9489,
-      "lon": 44.2678
-    },
-    {
-      "id": "afc4311fd3a63705",
-      "action": "ADD",
-      "name": "Леляевка",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Гагарин",
-          "icao": "UWSG",
-          "kind": "airport",
-          "lat": 51.7139093,
-          "lon": 46.1672319
-        },
-        {
-          "name": "Пенза",
-          "icao": "UWPP",
-          "kind": "airport",
-          "lat": 53.110734,
-          "lon": 45.023455
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 52.392879,
-      "lon": 45.885208
-    },
-    {
-      "id": "5f7be4aa338ae2a8",
-      "action": "ADD",
-      "name": "Плёс",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Плёс (🛩️ Саратов - Гагарин, UWSG) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Гагарин",
-          "icao": "UWSG",
-          "kind": "airport",
-          "lat": 51.7139093,
-          "lon": 46.1672319
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 51.292837,
-      "lon": 47.777662
-    },
-    {
-      "id": "19136d23ef5726da",
-      "action": "ADD",
-      "name": "Ильмино",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Ильмино (🛩️ Саранск, UWPS; 🛩️ Пенза, UWPP) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Саранск",
-          "icao": "UWPS",
-          "kind": "airport",
-          "lat": 54.1274695,
-          "lon": 45.2152086
-        },
-        {
-          "name": "Пенза",
-          "icao": "UWPP",
-          "kind": "airport",
-          "lat": 53.110734,
-          "lon": 45.023455
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 53.7897621,
-      "lon": 45.6592781
     },
     {
       "id": "01b238e88f6eada6",
@@ -277,63 +156,6 @@
       "snapshot": true,
       "lat": 51.7671248,
       "lon": 55.0978517
-    },
-    {
-      "id": "c10faf76e511360a",
-      "action": "ADD",
-      "name": "Чебоксары",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Чебоксары (🛩️ Чебоксары, UWKS) / 50 км",
-      "affectedAirports": [
-        {
-          "name": "Чебоксары",
-          "icao": "UWKS",
-          "kind": "airport",
-          "lat": 56.0880752,
-          "lon": 47.3382761
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 56.1399598,
-      "lon": 47.2480999
-    },
-    {
-      "id": "edade3c39faf35a0",
-      "action": "ADD",
-      "name": "Студёнка",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Студёнка (🛩️ Казань, UWKD; 🛩️ Чебоксары, UWKS) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Казань",
-          "icao": "UWKD",
-          "kind": "airport",
-          "lat": 55.6074098,
-          "lon": 49.2855138
-        },
-        {
-          "name": "Чебоксары",
-          "icao": "UWKS",
-          "kind": "airport",
-          "lat": 56.0880752,
-          "lon": 47.3382761
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 56.436073,
-      "lon": 47.843987
     },
     {
       "id": "af85b451463128df",
@@ -607,21 +429,6 @@
       "uncertain": true,
       "lat": 55.0616447,
       "lon": 51.224884
-    },
-    {
-      "id": "b8f63c3e6fc93be2",
-      "action": "ADD",
-      "name": "Ухта",
-      "icao": "UUYH",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2026-12-26T05:31:35+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6369",
-      "text": "🔴🛩️ Ухта, UUYH / 70 км",
-      "inKta": true,
-      "lat": 63.5654979,
-      "lon": 53.807875
     },
     {
       "id": "b7ee899f5136a993",
