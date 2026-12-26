@@ -1,4 +1,5 @@
 import json, os, re, time, urllib.error, urllib.parse, urllib.request
+from html.parser import HTMLParser
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from parser import parse_message
@@ -60,6 +61,126 @@ def fetch_updates(offset):
         m=u.get("channel_post") or u.get("edited_channel_post")
         if m:msgs.append(m)
     return msgs,new_offset
+
+
+class _PublicFeedPostParser(HTMLParser):
+    """Extract message IDs from Telegram's public channel preview HTML."""
+    def __init__(self, channel):
+        super().__init__(convert_charrefs=True)
+        self.channel = channel.casefold().lstrip("@")
+        self.ids = []
+
+    def handle_starttag(self, tag, attrs):
+        values = dict(attrs)
+        post = values.get("data-post", "")
+        if "/" not in post:
+            return
+        username, raw_id = post.rsplit("/", 1)
+        if username.casefold().lstrip("@") == self.channel and raw_id.isdigit():
+            self.ids.append(int(raw_id))
+
+
+def fetch_public_feed_page(url):
+    request = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; PlanKoverToday/1.0; public channel check)",
+            "Accept": "text/html,application/xhtml+xml",
+        },
+    )
+    with urllib.request.urlopen(request, timeout=20) as response:
+        return getattr(response, "status", 200), response.read().decode("utf-8", errors="replace")
+
+
+def check_public_message(channel, message_id, fetch_page=None):
+    """Return present, missing, or unknown; unknown must never remove history.
+
+    The query is positioned immediately after message_id. A valid preview page
+    containing only older posts proves the requested ID is absent. Empty pages,
+    errors, malformed HTML, and ignored pagination are inconclusive.
+    """
+    try:
+        message_id = int(message_id)
+    except (TypeError, ValueError):
+        return "unknown"
+    username = str(channel or "").strip().lstrip("@")
+    if not username or message_id < 1:
+        return "unknown"
+
+    query = urllib.parse.urlencode({"before": message_id + 1})
+    url = f"https://t.me/s/{urllib.parse.quote(username)}?{query}"
+    try:
+        status, page = (fetch_page or fetch_public_feed_page)(url)
+        if status != 200 or not isinstance(page, str) or not page:
+            return "unknown"
+        parser = _PublicFeedPostParser(username)
+        parser.feed(page)
+        ids = parser.ids
+        if not ids:
+            return "unknown"
+        # If Telegram ignored the before= cursor, the response is not evidence.
+        if max(ids) > message_id:
+            return "unknown"
+        if message_id in ids:
+            return "present"
+        if max(ids) < message_id:
+            return "missing"
+    except Exception as error:
+        print(f"Public history check inconclusive for message {message_id}: {error}")
+    return "unknown"
+
+
+def _event_source_message_id(event, channel):
+    source = event.get("sourceUrl") if isinstance(event, dict) else None
+    if not isinstance(source, str):
+        return None
+    try:
+        parsed = urllib.parse.urlparse(source)
+        if parsed.netloc.casefold() not in {"t.me", "www.t.me", "telegram.me", "www.telegram.me"}:
+            return None
+        parts = [part for part in parsed.path.split("/") if part]
+        username = str(channel or "").strip().lstrip("@")
+        if len(parts) != 2 or parts[0].casefold() != username.casefold() or not parts[1].isdigit():
+            return None
+        return int(parts[1])
+    except (TypeError, ValueError):
+        return None
+
+
+def check_public_history_deletions(history, active, channel, checker=None):
+    """Remove archived records only when a public preview proves their ID is absent."""
+    source_ids = set()
+    for event in active:
+        message_id = _event_source_message_id(event, channel)
+        if message_id is not None:
+            source_ids.add(message_id)
+
+    check = checker or check_public_message
+    deleted = set()
+    checked = 0
+    inconclusive = 0
+    for message_id in sorted(source_ids, reverse=True):
+        status = check(channel, message_id)
+        checked += 1
+        if status == "missing":
+            deleted.add(message_id)
+            print(f"Deleted Telegram post confirmed: {message_id}")
+        elif status != "present":
+            inconclusive += 1
+        # Public preview is a shared endpoint. Keep requests comfortably spaced.
+        if len(source_ids) > 1:
+            time.sleep(0.35)
+
+    if deleted:
+        history = [
+            record for record in history
+            if not (
+                isinstance(record, dict)
+                and record.get("messageId") is not None
+                and int(record.get("messageId")) in deleted
+            )
+        ]
+    return history, sorted(deleted), checked, inconclusive
 # Manually verified coordinates for ambiguous place names and airports.
 # Novoselovka is in Ekaterinovsky District, Saratov Oblast; its 150 km
 # restriction explicitly references Saratov and Penza airports.
@@ -398,7 +519,15 @@ def main():
         write(HISTORY_FILE,history)
     if new_offset!=offset or processed:
         write(STATE_FILE,{"lastUpdateId":new_offset,"lastRunAt":now()})
-    active,forecasts=build_active(history);cache=read(CACHE_FILE,{})
+    active,forecasts=build_active(history)
+    history,deleted_ids,deletion_checks,deletion_unknown=check_public_history_deletions(
+        history,active,CHANNEL
+    )
+    if deleted_ids:
+        write(HISTORY_FILE,history)
+        active,forecasts=build_active(history)
+    print(f"Public history checks: {deletion_checks}; inconclusive: {deletion_unknown}; deleted: {len(deleted_ids)}")
+    cache=read(CACHE_FILE,{})
     public=[]
     for e in active:
         # Polygonal KOVRs already contain their complete geographic geometry;
