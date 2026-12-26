@@ -59747,5 +59747,104 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6374,
+    "timestamp": "2026-12-26T07:44:54+00:00",
+    "text": "🔴 Зюкайка (🛩️ Пермь - Большое Савино, USPP) / 150 км\n🔴 Верх-турка (🛩️ Пермь - Большое Савино, USPP) / 150 км\n🔴 Юрла / 150 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6374",
+    "events": [
+      {
+        "id": "d74a578c9fe17f47",
+        "action": "ADD",
+        "name": "Зюкайка",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T07:44:54+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6374",
+        "text": "🔴 Зюкайка (🛩️ Пермь - Большое Савино, USPP) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Большое Савино",
+            "icao": "USPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "94f83ae4ca1b3e1a",
+        "action": "ADD",
+        "name": "Верх-турка",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T07:44:54+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6374",
+        "text": "🔴 Верх-турка (🛩️ Пермь - Большое Савино, USPP) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Большое Савино",
+            "icao": "USPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "22f2e0f8e59bdee7",
+        "action": "ADD",
+        "name": "Юрла",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-26T07:44:54+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6374",
+        "text": "🔴 Юрла / 150 км",
+        "inKta": false
+      }
+    ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6375,
+    "timestamp": "2026-12-26T07:45:36+00:00",
+    "text": "🟢🛩️ Самара - Курумоч, UWWW\n🟢🛩️ Ульяновск - Баратаевка, UWLW",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6375",
+    "events": [
+      {
+        "id": "52e1b594d86122af",
+        "action": "REMOVE",
+        "name": "Курумоч",
+        "icao": "UWWW",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T07:45:36+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6375",
+        "text": "🟢🛩️ Самара - Курумоч, UWWW",
+        "inKta": true
+      },
+      {
+        "id": "8c5971e1d66e470b",
+        "action": "REMOVE",
+        "name": "Баратаевка",
+        "icao": "UWLW",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-26T07:45:36+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6375",
+        "text": "🟢🛩️ Ульяновск - Баратаевка, UWLW",
+        "inKta": true
+      }
+    ]
   }
 ]

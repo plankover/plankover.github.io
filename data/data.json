@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:52:26.766848+00:00",
+  "updatedAt": "2026-12-26T07:46:32.755928+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -42,95 +42,6 @@
       "snapshot": true,
       "lat": 46.3968308,
       "lon": 47.8939462
-    },
-    {
-      "id": "01b238e88f6eada6",
-      "action": "ADD",
-      "name": "Биринск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Биринск (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Баратаевка",
-          "icao": "UWLL",
-          "kind": "airport",
-          "lat": 54.2690213,
-          "lon": 48.2248287
-        },
-        {
-          "name": "Курумоч",
-          "icao": "UWWW",
-          "kind": "airport",
-          "lat": 53.5057511,
-          "lon": 50.1569939
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 53.5798818,
-      "lon": 48.6498061
-    },
-    {
-      "id": "2103e90fce348e4d",
-      "action": "ADD",
-      "name": "Александровка (Самарская область)",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Александровка (Самарская область) (🛩️ Самара - Курумоч, UWWW) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Курумоч",
-          "icao": "UWWW",
-          "kind": "airport",
-          "lat": 53.5057511,
-          "lon": 50.1569939
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 53.1673553,
-      "lon": 49.1209026
-    },
-    {
-      "id": "7948147a8af2e671",
-      "action": "ADD",
-      "name": "Тёплый Стан (Самарская область)",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 150.0,
-      "messageTimestamp": "2026-12-26T04:12:34+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6363",
-      "text": "🔴 Тёплый Стан (Самарская область) (🛩️ Ульяновск - Баратаевка, UWLL; 🛩️ Самара - Курумоч, UWWW) / 150 км",
-      "affectedAirports": [
-        {
-          "name": "Баратаевка",
-          "icao": "UWLL",
-          "kind": "airport",
-          "lat": 54.2690213,
-          "lon": 48.2248287
-        },
-        {
-          "name": "Курумоч",
-          "icao": "UWWW",
-          "kind": "airport",
-          "lat": 53.5057511,
-          "lon": 50.1569939
-        }
-      ],
-      "inKta": false,
-      "snapshot": true,
-      "lat": 53.9765356,
-      "lon": 50.1686572
     },
     {
       "id": "f50858a1c36c990e",
@@ -502,6 +413,69 @@
       "inKta": false,
       "lat": 53.6194416,
       "lon": 55.9616172
+    },
+    {
+      "id": "d74a578c9fe17f47",
+      "action": "ADD",
+      "name": "Зюкайка",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-26T07:44:54+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6374",
+      "text": "🔴 Зюкайка (🛩️ Пермь - Большое Савино, USPP) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Большое Савино",
+          "icao": "USPP",
+          "kind": "airport",
+          "lat": 57.9153712,
+          "lon": 56.0283146
+        }
+      ],
+      "inKta": false,
+      "lat": 58.205242,
+      "lon": 54.710258
+    },
+    {
+      "id": "94f83ae4ca1b3e1a",
+      "action": "ADD",
+      "name": "Верх-турка",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-26T07:44:54+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6374",
+      "text": "🔴 Верх-турка (🛩️ Пермь - Большое Савино, USPP) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Большое Савино",
+          "icao": "USPP",
+          "kind": "airport",
+          "lat": 57.9153712,
+          "lon": 56.0283146
+        }
+      ],
+      "inKta": false,
+      "lat": 57.191681,
+      "lon": 56.0162448
+    },
+    {
+      "id": "22f2e0f8e59bdee7",
+      "action": "ADD",
+      "name": "Юрла",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-26T07:44:54+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6374",
+      "text": "🔴 Юрла / 150 км",
+      "inKta": false,
+      "lat": 59.3286875,
+      "lon": 54.3246555
     }
   ],
   "forecasts": []
