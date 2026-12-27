@@ -61072,5 +61072,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6403,
+    "timestamp": "2026-12-27T02:15:30+00:00",
+    "text": "🔴🛩️ Пенза, USWW",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6403",
+    "events": [
+      {
+        "id": "050cc267485fcb1e",
+        "action": "ADD",
+        "name": "Пенза",
+        "icao": "USWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-27T02:15:30+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6403",
+        "text": "🔴🛩️ Пенза, USWW",
+        "inKta": true
+      }
+    ]
   }
 ]
