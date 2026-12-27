@@ -61461,12 +61461,12 @@
     "chatId": -1003822338715,
     "messageId": 6414,
     "timestamp": "2026-12-27T11:35:35+00:00",
-    "text": "🟢🛩️ Нижний Новгород - Чкалов, UWGG",
+    "text": "🟢🛩️ Нижний Новгород - Чкалов, UWGG\n🟢 Кстово",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6414",
     "events": [
       {
-        "id": "9118e177d87ec700",
+        "id": "4a23cd30e2331de3",
         "action": "REMOVE",
         "name": "Чкалов",
         "icao": "UWGG",
@@ -61477,6 +61477,19 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6414",
         "text": "🟢🛩️ Нижний Новгород - Чкалов, UWGG",
         "inKta": true
+      },
+      {
+        "id": "73ae69062c64ce0f",
+        "action": "REMOVE",
+        "name": "Кстово",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-27T11:35:35+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6414",
+        "text": "🟢 Кстово",
+        "inKta": false
       }
     ]
   }
