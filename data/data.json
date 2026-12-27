@@ -1,46 +1,7 @@
 {
-  "updatedAt": "2026-12-27T06:06:29.066304+00:00",
+  "updatedAt": "2026-12-27T07:36:46.557923+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "07cd978892f1fa93",
-      "action": "ADD",
-      "name": "Геленджик",
-      "icao": "URKG",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 20.0,
-      "messageTimestamp": "2026-12-26T17:36:57+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6385",
-      "text": "🔴🛩️ Геленджик, URKG / 20 км",
-      "inKta": true,
-      "lat": 44.58209,
-      "lon": 38.01248
-    },
-    {
-      "id": "aa919c75c651dca2",
-      "action": "ADD",
-      "name": "Новороссийск",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 30.0,
-      "messageTimestamp": "2026-12-26T17:36:57+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6385",
-      "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
-      "affectedAirports": [
-        {
-          "name": "Геленджик",
-          "icao": "URKG",
-          "kind": "airport",
-          "lat": 44.58209,
-          "lon": 38.01248
-        }
-      ],
-      "inKta": false,
-      "lat": 44.7239578,
-      "lon": 37.7690711
-    },
     {
       "id": "debad118aab5146c",
       "action": "ADD",
@@ -109,21 +70,6 @@
       "inKta": true,
       "lat": 48.7833547,
       "lon": 44.3472901
-    },
-    {
-      "id": "a585fc20469da4b3",
-      "action": "ADD",
-      "name": "Пашковский",
-      "icao": "URKK",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-27T01:56:25+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6402",
-      "text": "🔴🛩️ Краснодар - Пашковский, URKK",
-      "inKta": true,
-      "lat": 45.033714,
-      "lon": 39.1814429
     }
   ],
   "forecasts": [
