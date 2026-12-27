@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-27T11:04:28.172796+00:00",
+  "updatedAt": "2026-12-27T11:08:29.821350+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "8c079ff5723b9b93",
+      "id": "5db0fca2ce0d811c",
       "action": "ADD",
-      "name": "Чкалов",
+      "name": "Стригино",
       "icao": "UWGG",
       "kind": "airport",
       "type": "full",
       "radiusKm": null,
       "messageTimestamp": "2026-12-27T11:04:07+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6413",
-      "text": "🔴🛩️ Нижний Новгород - Чкалов, UWGG",
+      "text": "🔴🛩️ Нижний Новгород - Стригино, UWGG",
       "inKta": true,
       "lat": 56.2295198,
       "lon": 43.7840064
