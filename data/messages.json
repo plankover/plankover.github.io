@@ -61418,12 +61418,18 @@
     "chatId": -1003822338715,
     "messageId": 6413,
     "timestamp": "2026-12-27T11:04:07+00:00",
-    "text": "🔴🛩️ Нижний Новгород - Стригино, UWGG",
-    "entities": [],
+    "text": "🔴🛩️ Нижний Новгород - Стригино, UWGG\n\n🔴 Кстово / 20 км\nКОВЕР КСТОВО 20",
+    "entities": [
+      {
+        "offset": 58,
+        "length": 15,
+        "type": "blockquote"
+      }
+    ],
     "sourceUrl": "https://t.me/PlanKoverTDay/6413",
     "events": [
       {
-        "id": "5db0fca2ce0d811c",
+        "id": "eec81e006bccd1e8",
         "action": "ADD",
         "name": "Стригино",
         "icao": "UWGG",
@@ -61434,6 +61440,20 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6413",
         "text": "🔴🛩️ Нижний Новгород - Стригино, UWGG",
         "inKta": true
+      },
+      {
+        "id": "5647ff42fe5180aa",
+        "action": "ADD",
+        "name": "Кстово",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 20.0,
+        "messageTimestamp": "2026-12-27T11:04:07+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6413",
+        "text": "🔴 Кстово / 20 км",
+        "inKta": false,
+        "notamText": "КОВЕР КСТОВО 20"
       }
     ]
   }
