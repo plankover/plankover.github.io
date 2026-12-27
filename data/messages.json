@@ -61167,5 +61167,41 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6406,
+    "timestamp": "2026-12-27T02:38:17+00:00",
+    "text": "🔴🛩️ Ижевск, USII\n🔴🛩️ Пермь - Большое Савино, USPP",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6406",
+    "events": [
+      {
+        "id": "8714a22012cd2290",
+        "action": "ADD",
+        "name": "Ижевск",
+        "icao": "USII",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-27T02:38:17+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6406",
+        "text": "🔴🛩️ Ижевск, USII",
+        "inKta": true
+      },
+      {
+        "id": "d62dee4b91fb2b43",
+        "action": "ADD",
+        "name": "Большое Савино",
+        "icao": "USPP",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-27T02:38:17+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6406",
+        "text": "🔴🛩️ Пермь - Большое Савино, USPP",
+        "inKta": true
+      }
+    ]
   }
 ]
