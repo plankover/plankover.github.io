@@ -61650,5 +61650,28 @@
         "notamText": "КОВЕР СМОЛЕНСК 70"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6420,
+    "timestamp": "2026-12-27T20:09:58+00:00",
+    "text": "🔴 а/д Двоевка, Вязьма / 70 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6420",
+    "events": [
+      {
+        "id": "e07a0ba442be95fd",
+        "action": "ADD",
+        "name": "Двоевка, Вязьма",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-27T20:09:58+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6420",
+        "text": "🔴 а/д Двоевка, Вязьма / 70 км",
+        "inKta": false
+      }
+    ]
   }
 ]

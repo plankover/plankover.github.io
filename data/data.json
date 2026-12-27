@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:01:18.872122+00:00",
+  "updatedAt": "2026-12-27T20:10:47.784143+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -96,6 +96,21 @@
       "notamText": "КОВЕР СМОЛЕНСК 70",
       "lat": 54.823085,
       "lon": 32.0231288
+    },
+    {
+      "id": "e07a0ba442be95fd",
+      "action": "ADD",
+      "name": "Двоевка, Вязьма",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-27T20:09:58+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6420",
+      "text": "🔴 а/д Двоевка, Вязьма / 70 км",
+      "inKta": false,
+      "lat": 55.1468584,
+      "lon": 34.3776834
     }
   ],
   "forecasts": [
