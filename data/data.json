@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:02:28.147963+00:00",
+  "updatedAt": "2026-12-27T06:02:28.500318+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -124,51 +124,6 @@
       "inKta": true,
       "lat": 45.033714,
       "lon": 39.1814429
-    },
-    {
-      "id": "1a8da495610fa083",
-      "action": "ADD",
-      "name": "Центральный",
-      "icao": "UWWW",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-27T02:22:04+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6404",
-      "text": "🔴🛩️ Оренбург - Центральный, UWWW",
-      "inKta": true,
-      "lat": 53.5057511,
-      "lon": 50.1569939
-    },
-    {
-      "id": "acb8ec5791daeade",
-      "action": "ADD",
-      "name": "Орск",
-      "icao": "UWOR",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-27T02:22:04+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6404",
-      "text": "🔴🛩️ Орск, UWOR",
-      "inKta": true,
-      "lat": 51.0736434,
-      "lon": 58.5985748
-    },
-    {
-      "id": "bb40abb1976d9c6c",
-      "action": "ADD",
-      "name": "Уфа",
-      "icao": "UWUU",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-27T02:22:04+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6404",
-      "text": "🔴🛩️ Уфа, UWUU",
-      "inKta": true,
-      "lat": 54.5543582,
-      "lon": 55.8822099
     },
     {
       "id": "8714a22012cd2290",
