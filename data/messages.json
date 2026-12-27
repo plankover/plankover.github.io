@@ -61673,5 +61673,54 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6421,
+    "timestamp": "2026-12-27T21:11:02+00:00",
+    "text": "🟢 а/д Северный, Смоленск\n🟢 а/д Двоевка, Вязьма\n🟢 а/д Борисоглебск",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6421",
+    "events": [
+      {
+        "id": "c92cccaa491ab57e",
+        "action": "REMOVE",
+        "name": "Северный, Смоленск",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-27T21:11:02+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6421",
+        "text": "🟢 а/д Северный, Смоленск",
+        "inKta": false
+      },
+      {
+        "id": "3c3e83623f4930f9",
+        "action": "REMOVE",
+        "name": "Двоевка, Вязьма",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-27T21:11:02+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6421",
+        "text": "🟢 а/д Двоевка, Вязьма",
+        "inKta": false
+      },
+      {
+        "id": "eb77036cd75644da",
+        "action": "REMOVE",
+        "name": "Борисоглебск",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-27T21:11:02+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6421",
+        "text": "🟢 а/д Борисоглебск",
+        "inKta": false
+      }
+    ]
   }
 ]
