@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:40:49.278401+00:00",
+  "updatedAt": "2026-12-27T19:36:36.845286+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -40,6 +40,31 @@
       "inKta": true,
       "lat": 44.58209,
       "lon": 38.01248
+    },
+    {
+      "id": "818a26d68933f5fa",
+      "action": "ADD",
+      "name": "Центральный, Ростов на-Дону",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 60.0,
+      "messageTimestamp": "2026-12-27T19:35:17+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6416",
+      "text": "🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 60 км",
+      "affectedAirports": [
+        {
+          "name": "Платов",
+          "icao": "URRP",
+          "kind": "airport",
+          "lat": 47.4879227,
+          "lon": 39.9295997
+        }
+      ],
+      "inKta": false,
+      "notamText": "КОВЕР РОСТОВ (ЦЕНТРАЛЬНЫЙ) АЭР. РОСТОВ (ПЛАТОВ) ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС.",
+      "lat": 47.2223323,
+      "lon": 39.7096214
     }
   ],
   "forecasts": []
