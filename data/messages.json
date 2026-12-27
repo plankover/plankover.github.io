@@ -60979,25 +60979,25 @@
     "chatId": -1003822338715,
     "messageId": 6401,
     "timestamp": "2026-12-27T01:52:25+00:00",
-    "text": "🔴🛩️ БугульМА, UWKB\n🔴🛩️ Казань, UWKD\n🔴🛩️ Киров - Победилово, USKK\n🔴🛩️ Нижнекамск - Бегишево, UWKD\n🔴🛩️ Чебоксары, UWKS",
+    "text": "🔴🛩️ Бугульма, UWKB\n🔴🛩️ Казань, UWKD\n🔴🛩️ Киров - Победилово, USKK\n🔴🛩️ Нижнекамск - Бегишево, UWKD\n🔴🛩️ Чебоксары, UWKS",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6401",
     "events": [
       {
-        "id": "1ba6fd8410ff4054",
+        "id": "9805928a6347832e",
         "action": "ADD",
-        "name": "БугульМА",
+        "name": "Бугульма",
         "icao": "UWKB",
         "kind": "airport",
         "type": "full",
         "radiusKm": null,
         "messageTimestamp": "2026-12-27T01:52:25+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6401",
-        "text": "🔴🛩️ БугульМА, UWKB",
+        "text": "🔴🛩️ Бугульма, UWKB",
         "inKta": true
       },
       {
-        "id": "15c0466a0105a45e",
+        "id": "7c8a1da92cb077ac",
         "action": "ADD",
         "name": "Казань",
         "icao": "UWKD",
@@ -61010,7 +61010,7 @@
         "inKta": true
       },
       {
-        "id": "05058be69797fc84",
+        "id": "90ab6a1f60681473",
         "action": "ADD",
         "name": "Победилово",
         "icao": "USKK",
@@ -61023,7 +61023,7 @@
         "inKta": true
       },
       {
-        "id": "39de44504d26da50",
+        "id": "12410e1457284bcf",
         "action": "ADD",
         "name": "Бегишево",
         "icao": "UWKD",
@@ -61036,7 +61036,7 @@
         "inKta": true
       },
       {
-        "id": "b186c8fb608b18b8",
+        "id": "137afc59fb8e61e7",
         "action": "ADD",
         "name": "Чебоксары",
         "icao": "UWKS",
