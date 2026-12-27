@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:12:50.311293+00:00",
+  "updatedAt": "2026-12-27T22:46:41.275464+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -65,6 +65,21 @@
       "notamText": "КОВЕР РОСТОВ (ЦЕНТРАЛЬНЫЙ) АЭР. РОСТОВ (ПЛАТОВ) ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС.",
       "lat": 47.2223323,
       "lon": 39.7096214
+    },
+    {
+      "id": "a1a0d7b4d4657c3a",
+      "action": "ADD",
+      "name": "Сочи",
+      "icao": "URSS",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-27T22:44:47+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6422",
+      "text": "🔴🛩️ Сочи, URSS",
+      "inKta": true,
+      "lat": 43.4439715,
+      "lon": 39.9400928
     }
   ],
   "forecasts": [
