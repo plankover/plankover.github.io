@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:36:36.845286+00:00",
+  "updatedAt": "2026-12-27T19:54:26.314265+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -65,7 +65,29 @@
       "notamText": "КОВЕР РОСТОВ (ЦЕНТРАЛЬНЫЙ) АЭР. РОСТОВ (ПЛАТОВ) ЗАКРЫТ НА ПРИЕМ И ВЫПУСК ВС.",
       "lat": 47.2223323,
       "lon": 39.7096214
+    },
+    {
+      "id": "48bb4814f9814d68",
+      "action": "ADD",
+      "name": "Борисоглебск",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-27T19:54:16+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6418",
+      "text": "🔴 а/д Борисоглебск / 50 км",
+      "inKta": false,
+      "lat": 51.3677214,
+      "lon": 42.1756878
     }
   ],
-  "forecasts": []
+  "forecasts": [
+    {
+      "label": "Оперативный",
+      "timestamp": "2026-12-27T19:51:09+00:00",
+      "text": "⚠️ В ближайшее время возможен ряд ограничений (ЦФО). \n\nАналогично вчерашним",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6417"
+    }
+  ]
 }
