@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-27T11:36:26.799585+00:00",
+  "updatedAt": "2026-12-27T11:38:43.454480+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [],
+  "restrictions": [
+    {
+      "id": "5647ff42fe5180aa",
+      "action": "ADD",
+      "name": "Кстово",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 20.0,
+      "messageTimestamp": "2026-12-27T11:04:07+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6413",
+      "text": "🔴 Кстово / 20 км",
+      "inKta": false,
+      "notamText": "КОВЕР КСТОВО 20",
+      "lat": 56.149551,
+      "lon": 44.198032
+    }
+  ],
   "forecasts": []
 }
