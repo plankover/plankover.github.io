@@ -61095,5 +61095,54 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6404,
+    "timestamp": "2026-12-27T02:22:04+00:00",
+    "text": "🔴🛩️ Оренбург - Центральный, UWWW\n🔴🛩️ Орск, UWOR\n🔴🛩️ Уфа, UWUU",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6404",
+    "events": [
+      {
+        "id": "1a8da495610fa083",
+        "action": "ADD",
+        "name": "Центральный",
+        "icao": "UWWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-27T02:22:04+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6404",
+        "text": "🔴🛩️ Оренбург - Центральный, UWWW",
+        "inKta": true
+      },
+      {
+        "id": "acb8ec5791daeade",
+        "action": "ADD",
+        "name": "Орск",
+        "icao": "UWOR",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-27T02:22:04+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6404",
+        "text": "🔴🛩️ Орск, UWOR",
+        "inKta": true
+      },
+      {
+        "id": "bb40abb1976d9c6c",
+        "action": "ADD",
+        "name": "Уфа",
+        "icao": "UWUU",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-27T02:22:04+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6404",
+        "text": "🔴🛩️ Уфа, UWUU",
+        "inKta": true
+      }
+    ]
   }
 ]
