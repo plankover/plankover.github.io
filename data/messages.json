@@ -61265,5 +61265,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6408,
+    "timestamp": "2026-12-27T02:58:15+00:00",
+    "text": "🟢🛩️ Киров - Победилово, USKK",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6408",
+    "events": [
+      {
+        "id": "aebe289530be515f",
+        "action": "REMOVE",
+        "name": "Победилово",
+        "icao": "USKK",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-27T02:58:15+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6408",
+        "text": "🟢🛩️ Киров - Победилово, USKK",
+        "inKta": true
+      }
+    ]
   }
 ]
