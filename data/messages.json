@@ -61981,5 +61981,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6431,
+    "timestamp": "2026-12-28T03:06:50+00:00",
+    "text": "🔴🛩️ Краснодар - Пашковский, URKK",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6431",
+    "events": [
+      {
+        "id": "b6264b36d48c7516",
+        "action": "ADD",
+        "name": "Пашковский",
+        "icao": "URKK",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-28T03:06:50+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6431",
+        "text": "🔴🛩️ Краснодар - Пашковский, URKK",
+        "inKta": true
+      }
+    ]
   }
 ]
