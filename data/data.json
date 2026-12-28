@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:01:18.860497+00:00",
+  "updatedAt": "2026-12-28T00:06:44.511371+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -95,6 +95,21 @@
       "inKta": true,
       "lat": 54.5488708,
       "lon": 36.3697725
+    },
+    {
+      "id": "48548bd2765a9409",
+      "action": "ADD",
+      "name": "Донское",
+      "icao": "UUOO",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-28T00:04:38+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6424",
+      "text": "🔴🛩️ Тамбов - Донское, UUOO",
+      "inKta": true,
+      "lat": 52.8060125,
+      "lon": 41.4845129
     }
   ],
   "forecasts": [
