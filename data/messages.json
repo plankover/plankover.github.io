@@ -62004,5 +62004,90 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6432,
+    "timestamp": "2026-12-28T04:08:05+00:00",
+    "text": "🕒 Актуальные ограничения на 7:05 мск\n\n🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км\n🔴🛩️ Геленджик, URKG / 30 км\n🔴🛩️ Краснодар - Пашковский, URKK\n🔴🛩️ Сочи, URSS\n\n(Предположительно)",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6278477897321685413"
+      },
+      {
+        "offset": 168,
+        "length": 18,
+        "type": "italic"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6432",
+    "events": [
+      {
+        "id": "badaffb2be5c5bdf",
+        "action": "ADD",
+        "name": "Новороссийск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-28T04:08:05+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6432",
+        "text": "🔴 Новороссийск (🛩️ Геленджик, URKG) / 30 км",
+        "affectedAirports": [
+          {
+            "name": "Геленджик",
+            "icao": "URKG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false,
+        "snapshot": true
+      },
+      {
+        "id": "c94c47de00684e3b",
+        "action": "ADD",
+        "name": "Геленджик",
+        "icao": "URKG",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2026-12-28T04:08:05+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6432",
+        "text": "🔴🛩️ Геленджик, URKG / 30 км",
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "80ebf7db26dbe83d",
+        "action": "ADD",
+        "name": "Пашковский",
+        "icao": "URKK",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-28T04:08:05+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6432",
+        "text": "🔴🛩️ Краснодар - Пашковский, URKK",
+        "inKta": true,
+        "snapshot": true
+      },
+      {
+        "id": "e7f52611e60fe11c",
+        "action": "ADD",
+        "name": "Сочи",
+        "icao": "URSS",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-28T04:08:05+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6432",
+        "text": "🔴🛩️ Сочи, URSS",
+        "inKta": true,
+        "snapshot": true
+      }
+    ]
   }
 ]
