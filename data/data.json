@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:46:32.864276+00:00",
+  "updatedAt": "2026-12-29T22:58:31.097994+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -70,21 +70,6 @@
       "inKta": false,
       "lat": 53.6194416,
       "lon": 55.9616172
-    },
-    {
-      "id": "543148a9f5975806",
-      "action": "ADD",
-      "name": "Большое Савино",
-      "icao": "USPP",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-29T20:50:02+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6457",
-      "text": "🔴🛩️ Пермь - Большое Савино, USPP / 100 км",
-      "inKta": true,
-      "lat": 57.9153712,
-      "lon": 56.0283146
     },
     {
       "id": "b910e7e3108a916c",
