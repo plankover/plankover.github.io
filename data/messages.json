@@ -62327,5 +62327,67 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6441,
+    "timestamp": "2026-12-29T01:32:31+00:00",
+    "text": "🔴🛩️ Казань, UWKD\n🔴🛩️ Саранск, UWPS\n🔴🛩️ Ульяновск - Баратаевка, UWLW\n🔴🛩️ Чебоксары, UWKS",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6441",
+    "events": [
+      {
+        "id": "7c0f3ca842eaeaca",
+        "action": "ADD",
+        "name": "Казань",
+        "icao": "UWKD",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T01:32:31+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6441",
+        "text": "🔴🛩️ Казань, UWKD",
+        "inKta": true
+      },
+      {
+        "id": "1f42e6cf44d47ea9",
+        "action": "ADD",
+        "name": "Саранск",
+        "icao": "UWPS",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T01:32:31+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6441",
+        "text": "🔴🛩️ Саранск, UWPS",
+        "inKta": true
+      },
+      {
+        "id": "01302671225cf0ac",
+        "action": "ADD",
+        "name": "Баратаевка",
+        "icao": "UWLW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T01:32:31+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6441",
+        "text": "🔴🛩️ Ульяновск - Баратаевка, UWLW",
+        "inKta": true
+      },
+      {
+        "id": "6afc21baa6f7f876",
+        "action": "ADD",
+        "name": "Чебоксары",
+        "icao": "UWKS",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T01:32:31+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6441",
+        "text": "🔴🛩️ Чебоксары, UWKS",
+        "inKta": true
+      }
+    ]
   }
 ]
