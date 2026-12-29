@@ -63314,5 +63314,106 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6459,
+    "timestamp": "2026-12-29T21:53:24+00:00",
+    "text": "🟢🛩️ Самара - Курумоч, UWWW\n🟢🛩️ Бугульма, UWKB\n🟢🛩️ Казань, UWKD\n🟢🛩️ Киров - Победилово, USKK\n🟢🛩️ Нижнекамск - Бегишево, UWKD\n🟢🛩️ Ульяновск - Баратаевка, UWLW\n🟢🛩️ Чебоксары, UWKS",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6459",
+    "events": [
+      {
+        "id": "0986a45eac08232f",
+        "action": "REMOVE",
+        "name": "Курумоч",
+        "icao": "UWWW",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T21:53:24+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6459",
+        "text": "🟢🛩️ Самара - Курумоч, UWWW",
+        "inKta": true
+      },
+      {
+        "id": "4542c8c3f8bdd51a",
+        "action": "REMOVE",
+        "name": "Бугульма",
+        "icao": "UWKB",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T21:53:24+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6459",
+        "text": "🟢🛩️ Бугульма, UWKB",
+        "inKta": true
+      },
+      {
+        "id": "757e7a1fe781e04d",
+        "action": "REMOVE",
+        "name": "Казань",
+        "icao": "UWKD",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T21:53:24+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6459",
+        "text": "🟢🛩️ Казань, UWKD",
+        "inKta": true
+      },
+      {
+        "id": "2040f03bef8660ef",
+        "action": "REMOVE",
+        "name": "Победилово",
+        "icao": "USKK",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T21:53:24+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6459",
+        "text": "🟢🛩️ Киров - Победилово, USKK",
+        "inKta": true
+      },
+      {
+        "id": "f17a605e11a00ca5",
+        "action": "REMOVE",
+        "name": "Бегишево",
+        "icao": "UWKD",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T21:53:24+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6459",
+        "text": "🟢🛩️ Нижнекамск - Бегишево, UWKD",
+        "inKta": true
+      },
+      {
+        "id": "acdd106bc3d77383",
+        "action": "REMOVE",
+        "name": "Баратаевка",
+        "icao": "UWLW",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T21:53:24+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6459",
+        "text": "🟢🛩️ Ульяновск - Баратаевка, UWLW",
+        "inKta": true
+      },
+      {
+        "id": "35715cbbfa4e4a70",
+        "action": "REMOVE",
+        "name": "Чебоксары",
+        "icao": "UWKS",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T21:53:24+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6459",
+        "text": "🟢🛩️ Чебоксары, UWKS",
+        "inKta": true
+      }
+    ]
   }
 ]
