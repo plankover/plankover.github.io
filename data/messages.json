@@ -62746,29 +62746,6 @@
   },
   {
     "chatId": -1003822338715,
-    "messageId": 6452,
-    "timestamp": "2026-12-29T20:07:43+00:00",
-    "text": "🔴🛩️ Самара - Курумоч, UWWW",
-    "entities": [],
-    "sourceUrl": "https://t.me/PlanKoverTDay/6452",
-    "events": [
-      {
-        "id": "1bb723daef6da694",
-        "action": "ADD",
-        "name": "Курумоч",
-        "icao": "UWWW",
-        "kind": "airport",
-        "type": "full",
-        "radiusKm": null,
-        "messageTimestamp": "2026-12-29T20:07:43+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6452",
-        "text": "🔴🛩️ Самара - Курумоч, UWWW",
-        "inKta": true
-      }
-    ]
-  },
-  {
-    "chatId": -1003822338715,
     "messageId": 6453,
     "timestamp": "2026-12-29T20:19:36+00:00",
     "text": "🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км\n🔴 Плёс (🛩️ Саратов - Гагарин, UWSG) / 150 км \n🔴 Александровка (Большеглушицкий район, Самарская область) (🛩️ Курумоч, UWWW) / 150 км\n🔴 Ульяновск (🛩️ Баратаевка, UWLW) / 50 км \n🔴 Самара (🛩️ Курумоч, UWWW) / 100 км \n\n🔴 Сердобск / 50 км\n🔴 Сызрань / 50 км\n🔴 Базарный Сызган / 50 км",
