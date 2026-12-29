@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-29T20:04:36.835214+00:00",
+  "updatedAt": "2026-12-29T20:08:28.657680+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "0d5eb4a94871748a",
+      "id": "21cd541f86812650",
       "action": "ADD",
       "name": "Энгельс",
       "icao": null,
       "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 100.0,
       "messageTimestamp": "2026-12-29T19:58:07+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6451",
-      "text": "🔴 Энгельс (🛩️ Саратов - Гагарин, UWSG) ",
+      "text": "🔴 Энгельс (🛩️ Саратов - Гагарин, UWSG) / 100 км ",
       "affectedAirports": [
         {
           "name": "Гагарин",
@@ -27,19 +27,43 @@
       "lon": 46.1233093
     },
     {
-      "id": "270fbce497de097a",
+      "id": "b584bebf4753f321",
       "action": "ADD",
       "name": "Пенза",
-      "icao": "UWPP",
-      "kind": "airport",
+      "icao": null,
+      "kind": "city",
       "type": "full",
       "radiusKm": null,
       "messageTimestamp": "2026-12-29T19:58:07+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6451",
-      "text": "🔴🛩️ Пенза, UWPP",
+      "text": "🔴 Пенза (🛩️ Пенза, UWPP)",
+      "affectedAirports": [
+        {
+          "name": "Пенза",
+          "icao": "UWPP",
+          "kind": "airport",
+          "lat": 53.110734,
+          "lon": 45.023455
+        }
+      ],
+      "inKta": false,
+      "lat": 53.1953477,
+      "lon": 45.0190437
+    },
+    {
+      "id": "1bb723daef6da694",
+      "action": "ADD",
+      "name": "Курумоч",
+      "icao": "UWWW",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-29T20:07:43+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6452",
+      "text": "🔴🛩️ Самара - Курумоч, UWWW",
       "inKta": true,
-      "lat": 53.110734,
-      "lon": 45.023455
+      "lat": 53.5057511,
+      "lon": 50.1569939
     }
   ],
   "forecasts": [
