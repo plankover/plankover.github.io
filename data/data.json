@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:54:26.624116+00:00",
+  "updatedAt": "2026-12-29T21:01:11.485796+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -519,19 +519,34 @@
       "lon": 55.9616172
     },
     {
-      "id": "7d3c6747978c36cb",
+      "id": "543148a9f5975806",
       "action": "ADD",
       "name": "Большое Савино",
       "icao": "USPP",
       "kind": "airport",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 100.0,
       "messageTimestamp": "2026-12-29T20:50:02+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6457",
-      "text": "🔴🛩️ Пермь - Большое Савино, USPP",
+      "text": "🔴🛩️ Пермь - Большое Савино, USPP / 100 км",
       "inKta": true,
       "lat": 57.9153712,
       "lon": 56.0283146
+    },
+    {
+      "id": "b910e7e3108a916c",
+      "action": "ADD",
+      "name": "Березники",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-29T20:50:02+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6457",
+      "text": "🔴 Березники / 50 км",
+      "inKta": false,
+      "lat": 59.4084171,
+      "lon": 56.8036958
     }
   ],
   "forecasts": [
