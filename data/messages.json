@@ -62771,12 +62771,12 @@
     "chatId": -1003822338715,
     "messageId": 6453,
     "timestamp": "2026-12-29T20:19:36+00:00",
-    "text": "🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км\n🔴 Плёс (🛩️ Саратов - Гагарин, UWSG) / 150 км \n🔴 Александровка (Большеглушицкий район, Самарская область) (🛩️ Курумоч, UWWW) / 150 км\n🔴 Ульяновск (🛩️ Баратаевка, UWLW) / 50 км \n\n🔴 Сердобск / 50 км",
+    "text": "🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км\n🔴 Плёс (🛩️ Саратов - Гагарин, UWSG) / 150 км \n🔴 Александровка (Большеглушицкий район, Самарская область) (🛩️ Курумоч, UWWW) / 150 км\n🔴 Ульяновск (🛩️ Баратаевка, UWLW) / 50 км \n🔴 Самара (🛩️ Курумоч, UWWW) / 100 км \n\n🔴 Сердобск / 50 км\n🔴 Сызрань / 50 км\n🔴 Базарный Сызган / 50 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6453",
     "events": [
       {
-        "id": "eea8f2ec5e3c1942",
+        "id": "aeb4650e3cfa0065",
         "action": "ADD",
         "name": "Леляевка",
         "icao": null,
@@ -62801,7 +62801,7 @@
         "inKta": false
       },
       {
-        "id": "0806fe6764dd69f4",
+        "id": "2455aa547def6fde",
         "action": "ADD",
         "name": "Плёс",
         "icao": null,
@@ -62821,7 +62821,7 @@
         "inKta": false
       },
       {
-        "id": "390e46c4de5309f0",
+        "id": "aeb9793f8c96125d",
         "action": "ADD",
         "name": "Александровка (Большеглушицкий район, Самарская область)",
         "icao": null,
@@ -62841,7 +62841,7 @@
         "inKta": false
       },
       {
-        "id": "a15f0cdf7dd1dac6",
+        "id": "5bc1a277858665c2",
         "action": "ADD",
         "name": "Ульяновск",
         "icao": null,
@@ -62861,7 +62861,27 @@
         "inKta": false
       },
       {
-        "id": "5038de79098e5414",
+        "id": "69967bb14309a0c3",
+        "action": "ADD",
+        "name": "Самара",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-29T20:19:36+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6453",
+        "text": "🔴 Самара (🛩️ Курумоч, UWWW) / 100 км ",
+        "affectedAirports": [
+          {
+            "name": "Курумоч",
+            "icao": "UWWW",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "b20619a4867092db",
         "action": "ADD",
         "name": "Сердобск",
         "icao": null,
@@ -62872,6 +62892,32 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6453",
         "text": "🔴 Сердобск / 50 км",
         "inKta": false
+      },
+      {
+        "id": "cfbeff788dbd2919",
+        "action": "ADD",
+        "name": "Сызрань",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-29T20:19:36+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6453",
+        "text": "🔴 Сызрань / 50 км",
+        "inKta": false
+      },
+      {
+        "id": "63f15f241a744312",
+        "action": "ADD",
+        "name": "Базарный Сызган",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 50.0,
+        "messageTimestamp": "2026-12-29T20:19:36+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6453",
+        "text": "🔴 Базарный Сызган / 50 км",
+        "inKta": false
       }
     ]
   },
@@ -62879,25 +62925,32 @@
     "chatId": -1003822338715,
     "messageId": 6454,
     "timestamp": "2026-12-29T20:24:15+00:00",
-    "text": "🔴🛩️ Чебоксары, UWKS\n🔴🛩️ Казань, UWKD\n🔴🛩️ Нижнекамск - Бегишево, UWKE\n🔴🛩️ Бугульма, UWKB",
+    "text": "🔴 Чебоксары (🛩️ Чебоксары, UWKS) / 50 км \n🔴🛩️ Казань, UWKD\n🔴🛩️ Нижнекамск - Бегишево, UWKE\n🔴🛩️ Бугульма, UWKB",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6454",
     "events": [
       {
-        "id": "51b4dd21f4e73ebe",
+        "id": "31194aabeeec4fe9",
         "action": "ADD",
         "name": "Чебоксары",
-        "icao": "UWKS",
-        "kind": "airport",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 50.0,
         "messageTimestamp": "2026-12-29T20:24:15+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6454",
-        "text": "🔴🛩️ Чебоксары, UWKS",
-        "inKta": true
+        "text": "🔴 Чебоксары (🛩️ Чебоксары, UWKS) / 50 км ",
+        "affectedAirports": [
+          {
+            "name": "Чебоксары",
+            "icao": "UWKS",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       },
       {
-        "id": "6e54ab6d15db9faf",
+        "id": "713af501a2a37fa4",
         "action": "ADD",
         "name": "Казань",
         "icao": "UWKD",
@@ -62910,7 +62963,7 @@
         "inKta": true
       },
       {
-        "id": "4ba1c2775f8a0a71",
+        "id": "0d88cb38d1e5e0a4",
         "action": "ADD",
         "name": "Бегишево",
         "icao": "UWKE",
@@ -62923,7 +62976,7 @@
         "inKta": true
       },
       {
-        "id": "007a9a7528be1217",
+        "id": "fe12e0dbbaef2262",
         "action": "ADD",
         "name": "Бугульма",
         "icao": "UWKB",
