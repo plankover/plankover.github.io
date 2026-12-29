@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:50:46.279303+00:00",
+  "updatedAt": "2026-12-29T20:54:26.624116+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -426,64 +426,97 @@
       "lon": 51.224884
     },
     {
-      "id": "b1c55cfdd38b8d1d",
+      "id": "dec1c1c56b3526ad",
       "action": "ADD",
       "name": "Ижевск",
       "icao": "USII",
       "kind": "airport",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 100.0,
       "messageTimestamp": "2026-12-29T20:47:06+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6456",
-      "text": "🔴🛩️ Ижевск, USII",
+      "text": "🔴🛩️ Ижевск, USII / 100 км ",
       "inKta": true,
       "lat": 56.8361905,
       "lon": 53.4631283
     },
     {
-      "id": "6b167074ebe40224",
+      "id": "275074eda60b040c",
       "action": "ADD",
       "name": "Победилово",
       "icao": "USKK",
       "kind": "airport",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 50.0,
       "messageTimestamp": "2026-12-29T20:47:06+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6456",
-      "text": "🔴🛩️ Киров - Победилово, USKK",
+      "text": "🔴🛩️ Киров - Победилово, USKK / 50 км ",
       "inKta": true,
       "lat": 58.5021703,
       "lon": 49.3399536
     },
     {
-      "id": "36aff3af546ed86c",
+      "id": "7f6b71c0d8b3eb5f",
       "action": "ADD",
       "name": "Уфа",
-      "icao": "UWUU",
-      "kind": "airport",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 50.0,
       "messageTimestamp": "2026-12-29T20:47:06+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6456",
-      "text": "🔴🛩️ Уфа, UWUU",
-      "inKta": true,
-      "lat": 54.5543582,
-      "lon": 55.8822099
+      "text": "🔴 Уфа (🛩️ Уфа, UWUU) / 50 км ",
+      "affectedAirports": [
+        {
+          "name": "Уфа",
+          "icao": "UWUU",
+          "kind": "airport",
+          "lat": 54.5543582,
+          "lon": 55.8822099
+        }
+      ],
+      "inKta": false,
+      "lat": 54.7261409,
+      "lon": 55.947499
     },
     {
-      "id": "344fbf63ca5f3713",
+      "id": "af5d9dd2205aeff8",
       "action": "ADD",
       "name": "Оренбург",
-      "icao": "UWOO",
-      "kind": "airport",
+      "icao": null,
+      "kind": "city",
       "type": "full",
-      "radiusKm": null,
+      "radiusKm": 100.0,
       "messageTimestamp": "2026-12-29T20:47:06+00:00",
       "sourceUrl": "https://t.me/PlanKoverTDay/6456",
-      "text": "🔴🛩️ Оренбург, UWOO",
-      "inKta": true,
-      "lat": 51.7957696,
-      "lon": 55.455575
+      "text": "🔴 Оренбург (🛩️ Оренбург, UWOO) / 100 км",
+      "affectedAirports": [
+        {
+          "name": "Оренбург",
+          "icao": "UWOO",
+          "kind": "airport",
+          "lat": 51.7957696,
+          "lon": 55.455575
+        }
+      ],
+      "inKta": false,
+      "lat": 51.7671248,
+      "lon": 55.0978517
+    },
+    {
+      "id": "c4c67b48634eef0d",
+      "action": "ADD",
+      "name": "Стерлитамак",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-29T20:47:06+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6456",
+      "text": "🔴 Стерлитамак / 70 км",
+      "inKta": false,
+      "lat": 53.6194416,
+      "lon": 55.9616172
     },
     {
       "id": "7d3c6747978c36cb",

@@ -63087,61 +63087,88 @@
     "chatId": -1003822338715,
     "messageId": 6456,
     "timestamp": "2026-12-29T20:47:06+00:00",
-    "text": "🔴🛩️ Ижевск, USII\n🔴🛩️ Киров - Победилово, USKK\n🔴🛩️ Уфа, UWUU\n🔴🛩️ Оренбург, UWOO",
+    "text": "🔴🛩️ Ижевск, USII / 100 км \n🔴🛩️ Киров - Победилово, USKK / 50 км \n🔴 Уфа (🛩️ Уфа, UWUU) / 50 км \n🔴 Оренбург (🛩️ Оренбург, UWOO) / 100 км\n\n🔴 Стерлитамак / 70 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6456",
     "events": [
       {
-        "id": "b1c55cfdd38b8d1d",
+        "id": "dec1c1c56b3526ad",
         "action": "ADD",
         "name": "Ижевск",
         "icao": "USII",
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 100.0,
         "messageTimestamp": "2026-12-29T20:47:06+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6456",
-        "text": "🔴🛩️ Ижевск, USII",
+        "text": "🔴🛩️ Ижевск, USII / 100 км ",
         "inKta": true
       },
       {
-        "id": "6b167074ebe40224",
+        "id": "275074eda60b040c",
         "action": "ADD",
         "name": "Победилово",
         "icao": "USKK",
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 50.0,
         "messageTimestamp": "2026-12-29T20:47:06+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6456",
-        "text": "🔴🛩️ Киров - Победилово, USKK",
+        "text": "🔴🛩️ Киров - Победилово, USKK / 50 км ",
         "inKta": true
       },
       {
-        "id": "36aff3af546ed86c",
+        "id": "7f6b71c0d8b3eb5f",
         "action": "ADD",
         "name": "Уфа",
-        "icao": "UWUU",
-        "kind": "airport",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 50.0,
         "messageTimestamp": "2026-12-29T20:47:06+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6456",
-        "text": "🔴🛩️ Уфа, UWUU",
-        "inKta": true
+        "text": "🔴 Уфа (🛩️ Уфа, UWUU) / 50 км ",
+        "affectedAirports": [
+          {
+            "name": "Уфа",
+            "icao": "UWUU",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
       },
       {
-        "id": "344fbf63ca5f3713",
+        "id": "af5d9dd2205aeff8",
         "action": "ADD",
         "name": "Оренбург",
-        "icao": "UWOO",
-        "kind": "airport",
+        "icao": null,
+        "kind": "city",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 100.0,
         "messageTimestamp": "2026-12-29T20:47:06+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6456",
-        "text": "🔴🛩️ Оренбург, UWOO",
-        "inKta": true
+        "text": "🔴 Оренбург (🛩️ Оренбург, UWOO) / 100 км",
+        "affectedAirports": [
+          {
+            "name": "Оренбург",
+            "icao": "UWOO",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "c4c67b48634eef0d",
+        "action": "ADD",
+        "name": "Стерлитамак",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 70.0,
+        "messageTimestamp": "2026-12-29T20:47:06+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6456",
+        "text": "🔴 Стерлитамак / 70 км",
+        "inKta": false
       }
     ]
   },
