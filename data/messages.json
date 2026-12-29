@@ -62987,5 +62987,100 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6455,
+    "timestamp": "2026-12-29T20:41:28+00:00",
+    "text": "🔴 Биринск (🛩️ Самара - Курумоч, UWWW; 🛩️ Ульяновск - Баратаевка, UWLL) / 150 км\n🔴 Канаш (🛩️ Казань, UWKD; 🛩️ Чебоксары, UWKS; 🛩️ Йошкар-Ола, UWKJ) / 150 км\n🔴 Новошешминск (🛩️ Казань, UWKD; 🛩️ Нижнекамск - Бегишево, UWKE; 🛩️ Бугульма, UWKB) / 150 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6455",
+    "events": [
+      {
+        "id": "11e9584636dcaff0",
+        "action": "ADD",
+        "name": "Биринск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-29T20:41:28+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6455",
+        "text": "🔴 Биринск (🛩️ Самара - Курумоч, UWWW; 🛩️ Ульяновск - Баратаевка, UWLL) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Курумоч",
+            "icao": "UWWW",
+            "kind": "airport"
+          },
+          {
+            "name": "Баратаевка",
+            "icao": "UWLL",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "a63e439881dd4633",
+        "action": "ADD",
+        "name": "Канаш",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-29T20:41:28+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6455",
+        "text": "🔴 Канаш (🛩️ Казань, UWKD; 🛩️ Чебоксары, UWKS; 🛩️ Йошкар-Ола, UWKJ) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Казань",
+            "icao": "UWKD",
+            "kind": "airport"
+          },
+          {
+            "name": "Чебоксары",
+            "icao": "UWKS",
+            "kind": "airport"
+          },
+          {
+            "name": "Йошкар-Ола",
+            "icao": "UWKJ",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "dc94930537f82cca",
+        "action": "ADD",
+        "name": "Новошешминск",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-29T20:41:28+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6455",
+        "text": "🔴 Новошешминск (🛩️ Казань, UWKD; 🛩️ Нижнекамск - Бегишево, UWKE; 🛩️ Бугульма, UWKB) / 150 км",
+        "affectedAirports": [
+          {
+            "name": "Казань",
+            "icao": "UWKD",
+            "kind": "airport"
+          },
+          {
+            "name": "Бегишево",
+            "icao": "UWKE",
+            "kind": "airport"
+          },
+          {
+            "name": "Бугульма",
+            "icao": "UWKB",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]
