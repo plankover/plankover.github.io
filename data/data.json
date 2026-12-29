@@ -1,37 +1,7 @@
 {
-  "updatedAt": "2026-12-29T02:50:57.996299+00:00",
+  "updatedAt": "2026-12-29T02:58:28.408260+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "7c0f3ca842eaeaca",
-      "action": "ADD",
-      "name": "Казань",
-      "icao": "UWKD",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-29T01:32:31+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6441",
-      "text": "🔴🛩️ Казань, UWKD",
-      "inKta": true,
-      "lat": 55.6074098,
-      "lon": 49.2855138
-    },
-    {
-      "id": "6afc21baa6f7f876",
-      "action": "ADD",
-      "name": "Чебоксары",
-      "icao": "UWKS",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": null,
-      "messageTimestamp": "2026-12-29T01:32:31+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6441",
-      "text": "🔴🛩️ Чебоксары, UWKS",
-      "inKta": true,
-      "lat": 56.0880752,
-      "lon": 47.3382761
-    },
     {
       "id": "a8d1aa16aeb5b95c",
       "action": "ADD",
