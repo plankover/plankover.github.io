@@ -341,6 +341,136 @@
     @media (max-width: 420px) {
       .basemap-button { padding: 8px 7px; font-size: 10px; }
     }
+
+    /* Liquid-glass inspired refresh: restrained, readable and map-first. */
+    :root {
+      --glass: rgba(15, 23, 34, .78);
+      --glass-strong: rgba(10, 16, 25, .9);
+      --glass-border: rgba(148, 174, 204, .18);
+    }
+    header {
+      position: relative;
+      z-index: 700;
+      background: linear-gradient(115deg, rgba(14, 23, 35, .96), rgba(7, 12, 19, .9));
+      border-bottom: 1px solid var(--glass-border);
+      box-shadow: 0 8px 28px rgba(0,0,0,.18);
+    }
+    .logo {
+      border: 1px solid rgba(158, 190, 225, .22);
+      box-shadow: 0 4px 18px rgba(0,0,0,.25);
+    }
+    aside {
+      background: linear-gradient(155deg, rgba(13, 21, 32, .98), rgba(7, 12, 19, .98));
+      border-right: 1px solid var(--glass-border);
+    }
+    .section-title {
+      background: linear-gradient(135deg, rgba(28, 43, 61, .88), rgba(13, 22, 33, .9));
+      border: 1px solid rgba(142, 171, 204, .2);
+      border-radius: 13px;
+      box-shadow: inset 0 1px rgba(255,255,255,.035), 0 8px 22px rgba(0,0,0,.14);
+    }
+    .count {
+      min-width: 34px;
+      padding: 3px 9px;
+      text-align: center;
+      border: 1px solid rgba(255, 91, 105, .2);
+      border-radius: 9px;
+      color: #ff7580;
+      background: rgba(255, 70, 85, .09);
+      text-shadow: 0 0 16px rgba(255, 70, 85, .22);
+    }
+    .stat {
+      background: linear-gradient(145deg, rgba(20, 31, 45, .9), rgba(9, 15, 23, .95));
+      border: 1px solid var(--glass-border);
+      border-radius: 11px;
+      box-shadow: inset 0 1px rgba(255,255,255,.025);
+    }
+    .search {
+      background: rgba(5, 10, 17, .72);
+      border: 1px solid rgba(137, 165, 197, .2);
+      border-radius: 11px;
+      transition: border-color .22s ease, background .22s ease, box-shadow .22s ease;
+    }
+    .search:focus {
+      background: rgba(13, 24, 37, .92);
+      box-shadow: 0 0 0 3px rgba(85, 167, 255, .1);
+    }
+    .filter {
+      border-radius: 8px;
+      transition: transform .2s cubic-bezier(.2,.8,.2,1), background .2s ease, border-color .2s ease;
+    }
+    .filter:active { transform: scale(.97); }
+    .filter.active {
+      background: linear-gradient(135deg, rgba(29, 66, 99, .95), rgba(17, 40, 62, .95));
+      border-color: rgba(85, 167, 255, .65);
+      box-shadow: inset 0 0 0 1px rgba(85,167,255,.12), 0 4px 14px rgba(20,90,150,.12);
+    }
+    .item {
+      background: linear-gradient(145deg, rgba(17, 27, 40, .94), rgba(9, 15, 23, .96));
+      border: 1px solid rgba(137, 165, 197, .13);
+      border-radius: 11px;
+      transition: transform .22s cubic-bezier(.2,.8,.2,1), border-color .22s ease, background .22s ease, box-shadow .22s ease;
+    }
+    .item:hover {
+      transform: translateX(2px);
+      background: linear-gradient(145deg, rgba(24, 39, 57, .96), rgba(12, 21, 32, .98));
+      border-color: rgba(116, 164, 213, .38);
+      box-shadow: 0 7px 20px rgba(0,0,0,.16);
+    }
+    .item.selected {
+      background: linear-gradient(110deg, rgba(24, 49, 74, .98), rgba(12, 23, 36, .98));
+      border-color: rgba(85, 167, 255, .7);
+      box-shadow: inset 3px 0 #55a7ff, 0 7px 20px rgba(0,0,0,.18);
+    }
+    .map-card, .map-status, .map-help, .map-info, .legend, .basemap-switch {
+      background: rgba(9, 16, 25, .76);
+      border: 1px solid rgba(166, 190, 218, .2);
+      border-radius: 13px;
+      box-shadow: 0 12px 34px rgba(0,0,0,.26), inset 0 1px rgba(255,255,255,.045);
+      -webkit-backdrop-filter: blur(18px) saturate(135%);
+      backdrop-filter: blur(18px) saturate(135%);
+    }
+    .map-card, .map-status { padding: 12px 14px; }
+    .action {
+      border: 1px solid rgba(157, 184, 214, .25);
+      border-radius: 10px;
+      background: rgba(10, 19, 30, .82);
+      box-shadow: 0 8px 22px rgba(0,0,0,.2), inset 0 1px rgba(255,255,255,.04);
+      transition: transform .2s cubic-bezier(.2,.8,.2,1), background .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+    .action:hover {
+      transform: translateY(-1px);
+      background: rgba(23, 43, 64, .94);
+      border-color: rgba(85, 167, 255, .58);
+      box-shadow: 0 10px 24px rgba(0,0,0,.24);
+    }
+    .action:active { transform: translateY(0) scale(.98); }
+    .basemap-switch { padding: 4px; gap: 4px; }
+    .basemap-button { border-radius: 7px; transition: background .2s ease, color .2s ease; }
+    .basemap-button.active {
+      background: linear-gradient(135deg, #24496b, #15314b);
+      box-shadow: inset 0 0 0 1px rgba(104, 176, 235, .45), 0 3px 10px rgba(0,0,0,.18);
+    }
+    .list-head {
+      background: rgba(10, 16, 24, .58);
+      border-color: rgba(137, 165, 197, .13);
+    }
+    .footnote { border-top-color: rgba(137, 165, 197, .13); }
+    footer {
+      background: #070b11;
+      border-top-color: rgba(137, 165, 197, .16);
+    }
+    @media (max-width: 850px) {
+      aside { border-right: 0; }
+      .map-card, .map-status, .map-help, .map-info, .legend, .basemap-switch {
+        -webkit-backdrop-filter: blur(14px) saturate(125%);
+        backdrop-filter: blur(14px) saturate(125%);
+      }
+      .item:hover { transform: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .item, .filter, .action, .search, .basemap-button { transition: none !important; }
+    }
   </style>
 </head>
 <body>
