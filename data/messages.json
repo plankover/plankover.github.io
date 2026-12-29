@@ -63207,5 +63207,112 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6458,
+    "timestamp": "2026-12-29T21:11:53+00:00",
+    "text": "🟢 Энгельс (🛩️ Саратов - Гагарин, UWSG)\n🟢 Пенза (🛩️ Пенза, UWPP)\n🟢 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP)\n🟢 Плёс (🛩️ Саратов - Гагарин, UWSG)\n\n🟢 Сердобск",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6458",
+    "events": [
+      {
+        "id": "1f8a3146739d9c57",
+        "action": "REMOVE",
+        "name": "Энгельс",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T21:11:53+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6458",
+        "text": "🟢 Энгельс (🛩️ Саратов - Гагарин, UWSG)",
+        "affectedAirports": [
+          {
+            "name": "Гагарин",
+            "icao": "UWSG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "64c94f1de1759fb0",
+        "action": "REMOVE",
+        "name": "Пенза",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T21:11:53+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6458",
+        "text": "🟢 Пенза (🛩️ Пенза, UWPP)",
+        "affectedAirports": [
+          {
+            "name": "Пенза",
+            "icao": "UWPP",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "4f64227570ccf167",
+        "action": "REMOVE",
+        "name": "Гагарин",
+        "icao": "UWSG",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T21:11:53+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6458",
+        "text": "🟢 🛩️ Саратов - Гагарин, UWSG"
+      },
+      {
+        "id": "52a28741906a7d85",
+        "action": "REMOVE",
+        "name": "Пенза",
+        "icao": "UWPP",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T21:11:53+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6458",
+        "text": "🟢 🛩️ Пенза, UWPP"
+      },
+      {
+        "id": "8e5cf77c49913872",
+        "action": "REMOVE",
+        "name": "Плёс",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T21:11:53+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6458",
+        "text": "🟢 Плёс (🛩️ Саратов - Гагарин, UWSG)",
+        "affectedAirports": [
+          {
+            "name": "Гагарин",
+            "icao": "UWSG",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "6e211b435d24412d",
+        "action": "REMOVE",
+        "name": "Сердобск",
+        "icao": null,
+        "kind": "city",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T21:11:53+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6458",
+        "text": "🟢 Сердобск",
+        "inKta": false
+      }
+    ]
   }
 ]
