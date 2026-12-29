@@ -63415,5 +63415,28 @@
         "inKta": true
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6460,
+    "timestamp": "2026-12-29T21:59:09+00:00",
+    "text": "🟢🛩️ Уфа, UWUU",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6460",
+    "events": [
+      {
+        "id": "e9a6b3ae5d23ecdf",
+        "action": "REMOVE",
+        "name": "Уфа",
+        "icao": "UWUU",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T21:59:09+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6460",
+        "text": "🟢🛩️ Уфа, UWUU",
+        "inKta": true
+      }
+    ]
   }
 ]
