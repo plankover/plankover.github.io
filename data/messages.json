@@ -62693,5 +62693,41 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6450"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6451,
+    "timestamp": "2026-12-29T19:58:07+00:00",
+    "text": "🔴🛩️ Саратов - Гагарин, UWSG\n🔴🛩️ Пенза, UWPP",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6451",
+    "events": [
+      {
+        "id": "c5df9198274a91fa",
+        "action": "ADD",
+        "name": "Гагарин",
+        "icao": "UWSG",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T19:58:07+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6451",
+        "text": "🔴🛩️ Саратов - Гагарин, UWSG",
+        "inKta": true
+      },
+      {
+        "id": "083685308ef4e58c",
+        "action": "ADD",
+        "name": "Пенза",
+        "icao": "UWPP",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T19:58:07+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6451",
+        "text": "🔴🛩️ Пенза, UWPP",
+        "inKta": true
+      }
+    ]
   }
 ]
