@@ -62874,5 +62874,67 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6454,
+    "timestamp": "2026-12-29T20:24:15+00:00",
+    "text": "🔴🛩️ Чебоксары, UWKS\n🔴🛩️ Казань, UWKD\n🔴🛩️ Нижнекамск - Бегишево, UWKE\n🔴🛩️ Бугульма, UWKB",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6454",
+    "events": [
+      {
+        "id": "51b4dd21f4e73ebe",
+        "action": "ADD",
+        "name": "Чебоксары",
+        "icao": "UWKS",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T20:24:15+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6454",
+        "text": "🔴🛩️ Чебоксары, UWKS",
+        "inKta": true
+      },
+      {
+        "id": "6e54ab6d15db9faf",
+        "action": "ADD",
+        "name": "Казань",
+        "icao": "UWKD",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T20:24:15+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6454",
+        "text": "🔴🛩️ Казань, UWKD",
+        "inKta": true
+      },
+      {
+        "id": "4ba1c2775f8a0a71",
+        "action": "ADD",
+        "name": "Бегишево",
+        "icao": "UWKE",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T20:24:15+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6454",
+        "text": "🔴🛩️ Нижнекамск - Бегишево, UWKE",
+        "inKta": true
+      },
+      {
+        "id": "007a9a7528be1217",
+        "action": "ADD",
+        "name": "Бугульма",
+        "icao": "UWKB",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-29T20:24:15+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6454",
+        "text": "🔴🛩️ Бугульма, UWKB",
+        "inKta": true
+      }
+    ]
   }
 ]
