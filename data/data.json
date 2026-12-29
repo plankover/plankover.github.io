@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:08:28.657680+00:00",
+  "updatedAt": "2026-12-29T20:20:47.745312+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -64,6 +64,124 @@
       "inKta": true,
       "lat": 53.5057511,
       "lon": 50.1569939
+    },
+    {
+      "id": "eea8f2ec5e3c1942",
+      "action": "ADD",
+      "name": "Леляевка",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-29T20:19:36+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6453",
+      "text": "🔴 Леляевка (🛩️ Саратов - Гагарин, UWSG; 🛩️ Пенза, UWPP) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        },
+        {
+          "name": "Пенза",
+          "icao": "UWPP",
+          "kind": "airport",
+          "lat": 53.110734,
+          "lon": 45.023455
+        }
+      ],
+      "inKta": false,
+      "lat": 52.392879,
+      "lon": 45.885208
+    },
+    {
+      "id": "0806fe6764dd69f4",
+      "action": "ADD",
+      "name": "Плёс",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-29T20:19:36+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6453",
+      "text": "🔴 Плёс (🛩️ Саратов - Гагарин, UWSG) / 150 км ",
+      "affectedAirports": [
+        {
+          "name": "Гагарин",
+          "icao": "UWSG",
+          "kind": "airport",
+          "lat": 51.7139093,
+          "lon": 46.1672319
+        }
+      ],
+      "inKta": false,
+      "lat": 51.292837,
+      "lon": 47.777662
+    },
+    {
+      "id": "390e46c4de5309f0",
+      "action": "ADD",
+      "name": "Александровка (Большеглушицкий район, Самарская область)",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 150.0,
+      "messageTimestamp": "2026-12-29T20:19:36+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6453",
+      "text": "🔴 Александровка (Большеглушицкий район, Самарская область) (🛩️ Курумоч, UWWW) / 150 км",
+      "affectedAirports": [
+        {
+          "name": "Курумоч",
+          "icao": "UWWW",
+          "kind": "airport",
+          "lat": 53.5057511,
+          "lon": 50.1569939
+        }
+      ],
+      "inKta": false,
+      "lat": 52.608246,
+      "lon": 50.6027415
+    },
+    {
+      "id": "a15f0cdf7dd1dac6",
+      "action": "ADD",
+      "name": "Ульяновск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-29T20:19:36+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6453",
+      "text": "🔴 Ульяновск (🛩️ Баратаевка, UWLW) / 50 км ",
+      "affectedAirports": [
+        {
+          "name": "Баратаевка",
+          "icao": "UWLW",
+          "kind": "airport",
+          "lat": 54.2690213,
+          "lon": 48.2248287
+        }
+      ],
+      "inKta": false,
+      "lat": 54.3150278,
+      "lon": 48.403373
+    },
+    {
+      "id": "5038de79098e5414",
+      "action": "ADD",
+      "name": "Сердобск",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-29T20:19:36+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6453",
+      "text": "🔴 Сердобск / 50 км",
+      "inKta": false,
+      "lat": 52.4559067,
+      "lon": 44.2029162
     }
   ],
   "forecasts": [
