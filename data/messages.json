@@ -64089,5 +64089,41 @@
         "text": "🟢 🛩️ Жуковский, UUBW"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6480,
+    "timestamp": "2026-12-30T15:54:49+00:00",
+    "text": "🟢🛩️ Калуга - Грабцево, UUBC \n🟢 а/д Клоково, Тула",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6480",
+    "events": [
+      {
+        "id": "267ecc50eb6c1cf6",
+        "action": "REMOVE",
+        "name": "Грабцево",
+        "icao": "UUBC",
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-30T15:54:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6480",
+        "text": "🟢🛩️ Калуга - Грабцево, UUBC ",
+        "inKta": true
+      },
+      {
+        "id": "6a33b69e53215ce5",
+        "action": "REMOVE",
+        "name": "Клоково, Тула",
+        "icao": null,
+        "kind": "airport",
+        "type": null,
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-30T15:54:49+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6480",
+        "text": "🟢 а/д Клоково, Тула",
+        "inKta": false
+      }
+    ]
   }
 ]
