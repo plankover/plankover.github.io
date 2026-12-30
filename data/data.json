@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T06:54:45.812586+00:00",
+  "updatedAt": "2026-12-30T06:56:29.032345+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "780727d464dc80f4",
+      "id": "cbac57db112d6752",
       "action": "ADD",
       "name": "Великий Новгород",
       "icao": null,
@@ -18,7 +18,7 @@
       "lon": 31.2757862
     },
     {
-      "id": "761190fc54be5c96",
+      "id": "d3a53edb1f0936fa",
       "action": "ADD",
       "name": "Лодейное Поле",
       "icao": null,
