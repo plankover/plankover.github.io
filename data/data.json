@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:06:32.177960+00:00",
+  "updatedAt": "2026-12-30T09:10:47.992564+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -106,7 +106,7 @@
       "lon": 37.6156
     },
     {
-      "id": "c014a66c8aa711ac",
+      "id": "2a1ca8873f37396e",
       "action": "ADD",
       "name": "Северный, Смоленск",
       "icao": null,
@@ -119,6 +119,21 @@
       "inKta": false,
       "lat": 54.823085,
       "lon": 32.0231288
+    },
+    {
+      "id": "fef6badbf4a3126f",
+      "action": "ADD",
+      "name": "Михайлов",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 70.0,
+      "messageTimestamp": "2026-12-30T09:06:06+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6471",
+      "text": "🔴 Михайлов / 70 км",
+      "inKta": false,
+      "lat": 54.2301856,
+      "lon": 39.0274629
     }
   ],
   "forecasts": [
