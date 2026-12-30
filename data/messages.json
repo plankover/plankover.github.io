@@ -64252,5 +64252,29 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6485,
+    "timestamp": "2026-12-30T21:01:12+00:00",
+    "text": "ℹ️ Вступило в силу новогоднее перемирие. Оно продлится до 00:01 мск 2 января 2027 года",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6305211547593482873"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6485",
+    "events": [
+      {
+        "id": "a40bc550366f5718",
+        "action": "UNKNOWN",
+        "messageTimestamp": "2026-12-30T21:01:12+00:00",
+        "text": "ℹ️ Вступило в силу новогоднее перемирие. Оно продлится до 00:01 мск 2 января 2027 года",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6485"
+      }
+    ]
   }
 ]
