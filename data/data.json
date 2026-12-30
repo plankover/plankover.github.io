@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-30T10:31:02.989438+00:00",
+  "updatedAt": "2026-12-30T11:06:31.161565+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [
-    {
-      "id": "2aa4d362fd5ddbcb",
-      "action": "ADD",
-      "name": "Великий Новгород",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-30T10:30:35+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6473",
-      "text": "🔴 Великий Новгород / 100 км",
-      "inKta": false,
-      "snapshot": true,
-      "lat": 58.5209862,
-      "lon": 31.2757862
-    },
-    {
-      "id": "b84e31a4b87dc358",
-      "action": "ADD",
-      "name": "Лодейное Поле",
-      "icao": null,
-      "kind": "city",
-      "type": "full",
-      "radiusKm": 100.0,
-      "messageTimestamp": "2026-12-30T10:30:35+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6473",
-      "text": "🔴 Лодейное Поле / 100 км",
-      "inKta": false,
-      "snapshot": true,
-      "lat": 60.7339323,
-      "lon": 33.5457731
-    }
-  ],
-  "forecasts": [
-    {
-      "label": "Оперативный",
-      "timestamp": "2026-12-30T08:49:11+00:00",
-      "text": "⚠️ В ближайшие минуты возможны ограничения в московских аэропортах\n\nВнуково и Шереметьево особое внимание",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6469"
-    }
-  ]
+  "restrictions": [],
+  "forecasts": []
 }
