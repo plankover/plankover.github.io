@@ -63667,5 +63667,50 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6469"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6470,
+    "timestamp": "2026-12-30T09:02:48+00:00",
+    "text": "🔴 Москва (🛩️ Домодедово, UUDD; 🛩️ Внуково, UUWW; 🛩️ Жуковский, UUBW) / 150 км (азимуты 090-270)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6470",
+    "events": [
+      {
+        "id": "a34cb1661d23524f",
+        "action": "ADD",
+        "name": "Москва",
+        "icao": null,
+        "kind": "city",
+        "type": "partial",
+        "radiusKm": 150.0,
+        "messageTimestamp": "2026-12-30T09:02:48+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6470",
+        "text": "🔴 Москва (🛩️ Домодедово, UUDD; 🛩️ Внуково, UUWW; 🛩️ Жуковский, UUBW) / 150 км (азимуты 090-270)",
+        "sector": {
+          "radiusKm": 150.0,
+          "startAzimuth": 90,
+          "endAzimuth": 270
+        },
+        "affectedAirports": [
+          {
+            "name": "Домодедово",
+            "icao": "UUDD",
+            "kind": "airport"
+          },
+          {
+            "name": "Внуково",
+            "icao": "UUWW",
+            "kind": "airport"
+          },
+          {
+            "name": "Жуковский",
+            "icao": "UUBW",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      }
+    ]
   }
 ]
