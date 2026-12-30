@@ -64043,5 +64043,51 @@
         "inKta": false
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6479,
+    "timestamp": "2026-12-30T15:51:37+00:00",
+    "text": "🟢 Москва (🛩️ Домодедово, UUDD; 🛩️ Внуково, UUWW; 🛩️ Жуковский, UUBW)",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6479",
+    "events": [
+      {
+        "id": "8e003ae0c2f5c30c",
+        "action": "REMOVE",
+        "name": "Домодедово",
+        "icao": "UUDD",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-30T15:51:37+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6479",
+        "text": "🟢 🛩️ Домодедово, UUDD"
+      },
+      {
+        "id": "db74d16df56e8be5",
+        "action": "REMOVE",
+        "name": "Внуково",
+        "icao": "UUWW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-30T15:51:37+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6479",
+        "text": "🟢 🛩️ Внуково, UUWW"
+      },
+      {
+        "id": "4f8fa6d7316d1c21",
+        "action": "REMOVE",
+        "name": "Жуковский",
+        "icao": "UUBW",
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": null,
+        "messageTimestamp": "2026-12-30T15:51:37+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6479",
+        "text": "🟢 🛩️ Жуковский, UUBW"
+      }
+    ]
   }
 ]
