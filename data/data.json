@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:01:28.409025+00:00",
+  "updatedAt": "2026-12-30T20:16:54.659333+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -72,6 +72,21 @@
       "inKta": false,
       "lat": 47.2223323,
       "lon": 39.7096214
+    },
+    {
+      "id": "12103e9d778cf892",
+      "action": "ADD",
+      "name": "Борисоглебск",
+      "icao": null,
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": 50.0,
+      "messageTimestamp": "2026-12-30T20:14:52+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6483",
+      "text": "🔴 а/д Борисоглебск / 50 км",
+      "inKta": false,
+      "lat": 51.3677214,
+      "lon": 42.1756878
     }
   ],
   "forecasts": []
