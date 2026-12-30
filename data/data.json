@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-12-30T06:48:29.457327+00:00",
+  "updatedAt": "2026-12-30T06:54:45.812586+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [],
+  "restrictions": [
+    {
+      "id": "780727d464dc80f4",
+      "action": "ADD",
+      "name": "Великий Новгород",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-30T06:54:28+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6467",
+      "text": "🔴 Великий Новгород / 100 км",
+      "inKta": false,
+      "lat": 58.5209862,
+      "lon": 31.2757862
+    },
+    {
+      "id": "761190fc54be5c96",
+      "action": "ADD",
+      "name": "Лодейное Поле",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-30T06:54:28+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6467",
+      "text": "🔴 Лодейное Поле / 100 км",
+      "inKta": false,
+      "lat": 60.7339323,
+      "lon": 33.5457731
+    }
+  ],
   "forecasts": []
 }

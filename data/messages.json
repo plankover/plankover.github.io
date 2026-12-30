@@ -63570,5 +63570,41 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6466"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6467,
+    "timestamp": "2026-12-30T06:54:28+00:00",
+    "text": "🔴 Великий Новгород / 100 км\n🔴 Лодейное Поле / 100 км",
+    "entities": [],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6467",
+    "events": [
+      {
+        "id": "780727d464dc80f4",
+        "action": "ADD",
+        "name": "Великий Новгород",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-30T06:54:28+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6467",
+        "text": "🔴 Великий Новгород / 100 км",
+        "inKta": false
+      },
+      {
+        "id": "761190fc54be5c96",
+        "action": "ADD",
+        "name": "Лодейное Поле",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-30T06:54:28+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6467",
+        "text": "🔴 Лодейное Поле / 100 км",
+        "inKta": false
+      }
+    ]
   }
 ]
