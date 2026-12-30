@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T19:34:31.790968+00:00",
+  "updatedAt": "2026-12-30T20:01:28.409025+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "85accd1cb841ab1a",
+      "id": "ace38879329bb57e",
       "action": "ADD",
       "name": "Пашковский",
       "icao": "URKK",
@@ -16,6 +16,38 @@
       "inKta": true,
       "lat": 45.033714,
       "lon": 39.1814429
+    },
+    {
+      "id": "570be5208c8f0d87",
+      "action": "ADD",
+      "name": "Ильский",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-30T18:54:07+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6481",
+      "text": "❔🔴 Ильский",
+      "inKta": false,
+      "uncertain": true,
+      "lat": 44.8458544,
+      "lon": 38.5608255
+    },
+    {
+      "id": "8c6f41f34b612db8",
+      "action": "ADD",
+      "name": "Афипский",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-30T18:54:07+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6481",
+      "text": "❔🔴 Афипский",
+      "inKta": false,
+      "uncertain": true,
+      "lat": 44.9040435,
+      "lon": 38.8426821
     },
     {
       "id": "6fab52423f51bfc5",
