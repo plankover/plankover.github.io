@@ -63717,12 +63717,12 @@
     "chatId": -1003822338715,
     "messageId": 6471,
     "timestamp": "2026-12-30T09:06:06+00:00",
-    "text": "🔴 а/д Северный, Смоленск / 70 км\n🔴 Михайлов / 70 км",
+    "text": "🔴 а/д Северный, Смоленск / 70 км\n🔴 Михайлов / 70 км\n\n🔴 Валдай / 100 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6471",
     "events": [
       {
-        "id": "2a1ca8873f37396e",
+        "id": "e0ad6a3225253bc5",
         "action": "ADD",
         "name": "Северный, Смоленск",
         "icao": null,
@@ -63735,7 +63735,7 @@
         "inKta": false
       },
       {
-        "id": "fef6badbf4a3126f",
+        "id": "35be1d6783b467b8",
         "action": "ADD",
         "name": "Михайлов",
         "icao": null,
@@ -63745,6 +63745,19 @@
         "messageTimestamp": "2026-12-30T09:06:06+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6471",
         "text": "🔴 Михайлов / 70 км",
+        "inKta": false
+      },
+      {
+        "id": "2eb157223113e4a5",
+        "action": "ADD",
+        "name": "Валдай",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 100.0,
+        "messageTimestamp": "2026-12-30T09:06:06+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6471",
+        "text": "🔴 Валдай / 100 км",
         "inKta": false
       }
     ]

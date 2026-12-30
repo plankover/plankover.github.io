@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:10:47.992564+00:00",
+  "updatedAt": "2026-12-30T09:32:33.468242+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -106,7 +106,7 @@
       "lon": 37.6156
     },
     {
-      "id": "2a1ca8873f37396e",
+      "id": "e0ad6a3225253bc5",
       "action": "ADD",
       "name": "Северный, Смоленск",
       "icao": null,
@@ -121,7 +121,7 @@
       "lon": 32.0231288
     },
     {
-      "id": "fef6badbf4a3126f",
+      "id": "35be1d6783b467b8",
       "action": "ADD",
       "name": "Михайлов",
       "icao": null,
@@ -134,6 +134,21 @@
       "inKta": false,
       "lat": 54.2301856,
       "lon": 39.0274629
+    },
+    {
+      "id": "2eb157223113e4a5",
+      "action": "ADD",
+      "name": "Валдай",
+      "icao": null,
+      "kind": "city",
+      "type": "full",
+      "radiusKm": 100.0,
+      "messageTimestamp": "2026-12-30T09:06:06+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6471",
+      "text": "🔴 Валдай / 100 км",
+      "inKta": false,
+      "lat": 57.9791414,
+      "lon": 33.2537994
     }
   ],
   "forecasts": [
