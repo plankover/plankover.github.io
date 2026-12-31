@@ -64393,5 +64393,29 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6488"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6489,
+    "timestamp": "2026-12-31T21:25:02+00:00",
+    "text": "Пользуясь случаем, хотим выразить огромную благодарность Виталию за поддержку!\n\nРаботаем для вас! 🫡",
+    "entities": [
+      {
+        "offset": 68,
+        "length": 9,
+        "type": "text_link",
+        "url": "https://pay.cloudtips.ru/p/0e2ee2ac"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6489",
+    "events": [
+      {
+        "id": "7832ccd4d8d89b2f",
+        "action": "UNKNOWN",
+        "messageTimestamp": "2026-12-31T21:25:02+00:00",
+        "text": "Пользуясь случаем, хотим выразить огромную благодарность Виталию за поддержку!\n\nРаботаем для вас! 🫡",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6489"
+      }
+    ]
   }
 ]
