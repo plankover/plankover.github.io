@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-30T21:20:57.399205+00:00",
+  "updatedAt": "2026-12-31T22:52:27.587004+00:00",
   "source": "@PlanKoverTDay",
-  "restrictions": [],
+  "restrictions": [
+    {
+      "id": "cd151060e98d4b99",
+      "action": "ADD",
+      "name": "Пашковский",
+      "icao": "URKK",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2026-12-31T22:52:18+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6490",
+      "text": "🔴🛩️ Краснодар - Пашковский, URKK",
+      "inKta": true,
+      "lat": 45.033714,
+      "lon": 39.1814429
+    }
+  ],
   "forecasts": []
 }
