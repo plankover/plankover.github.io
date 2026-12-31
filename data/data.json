@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T22:52:27.587004+00:00",
+  "updatedAt": "2026-12-31T22:58:23.234063+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
-      "id": "cd151060e98d4b99",
+      "id": "39f4ce927ba0510b",
       "action": "ADD",
       "name": "Пашковский",
       "icao": "URKK",

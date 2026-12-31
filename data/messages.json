@@ -64428,12 +64428,12 @@
     "chatId": -1003822338715,
     "messageId": 6490,
     "timestamp": "2026-12-31T22:52:18+00:00",
-    "text": "🔴🛩️ Краснодар - Пашковский, URKK",
+    "text": "🔴🛩️ Краснодар - Пашковский, URKK\n\nУточняем",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6490",
     "events": [
       {
-        "id": "cd151060e98d4b99",
+        "id": "39f4ce927ba0510b",
         "action": "ADD",
         "name": "Пашковский",
         "icao": "URKK",
