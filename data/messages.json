@@ -64405,6 +64405,12 @@
         "length": 9,
         "type": "text_link",
         "url": "https://pay.cloudtips.ru/p/0e2ee2ac"
+      },
+      {
+        "offset": 98,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5357210440281632511"
       }
     ],
     "sourceUrl": "https://t.me/PlanKoverTDay/6489",
