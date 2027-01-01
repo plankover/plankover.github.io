@@ -64486,5 +64486,40 @@
         "sourceUrl": "https://t.me/PlanKoverTDay/6492"
       }
     ]
+  },
+  {
+    "chatId": -1003822338715,
+    "messageId": 6493,
+    "timestamp": "2027-01-01T21:01:46+00:00",
+    "text": "Новогоднее перемирие подошло к концу.\n\n📌 Прогноз:\nВ течение ночи возможны ограничения в регионах ЦФО (в т. ч. московские аэропорты).",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 38,
+        "type": "italic"
+      },
+      {
+        "offset": 39,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "6276313895229466513"
+      },
+      {
+        "offset": 42,
+        "length": 8,
+        "type": "bold"
+      }
+    ],
+    "sourceUrl": "https://t.me/PlanKoverTDay/6493",
+    "events": [
+      {
+        "id": "09e83582a31e2ad7",
+        "action": "ADD",
+        "messageTimestamp": "2027-01-01T21:01:46+00:00",
+        "text": "Новогоднее перемирие подошло к концу.\n\n📌 Прогноз:\nВ течение ночи возможны ограничения в регионах ЦФО (в т. ч. московские аэропорты).",
+        "unresolved": true,
+        "sourceUrl": "https://t.me/PlanKoverTDay/6493"
+      }
+    ]
   }
 ]
