@@ -1,46 +1,7 @@
 {
-  "updatedAt": "2027-01-02T05:22:39.947783+00:00",
+  "updatedAt": "2027-01-02T05:28:23.996155+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
-    {
-      "id": "816cacc8de8209dd",
-      "action": "ADD",
-      "name": "Тамбов",
-      "icao": null,
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 50.0,
-      "messageTimestamp": "2027-01-02T00:42:01+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6496",
-      "text": "🔴 а/д Тамбов (🛩️ Донское, UUOT) / 50 км",
-      "affectedAirports": [
-        {
-          "name": "Донское",
-          "icao": "UUOT",
-          "kind": "airport",
-          "lat": 52.8060125,
-          "lon": 41.4845129
-        }
-      ],
-      "inKta": false,
-      "lat": 52.7040093,
-      "lon": 41.3773864
-    },
-    {
-      "id": "7047d1a6486b171c",
-      "action": "ADD",
-      "name": "Грабцево",
-      "icao": "UUBC",
-      "kind": "airport",
-      "type": "full",
-      "radiusKm": 70.0,
-      "messageTimestamp": "2027-01-02T01:14:50+00:00",
-      "sourceUrl": "https://t.me/PlanKoverTDay/6497",
-      "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
-      "inKta": true,
-      "lat": 54.5488708,
-      "lon": 36.3697725
-    },
     {
       "id": "003407444f3274d9",
       "action": "ADD",
