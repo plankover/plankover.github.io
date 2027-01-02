@@ -64788,12 +64788,12 @@
     "chatId": -1003822338715,
     "messageId": 6502,
     "timestamp": "2027-01-02T09:34:00+00:00",
-    "text": "🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 60 км",
+    "text": "🔴 а/д Центральный, Ростов на-Дону (🛩️ Платов, URRP) / 60 км\n🔴 а/д Центральный, Таганрог (🛩️ Южный, URRT) / 30 км\n🔴 Каменск-Шахтинский / 40 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6502",
     "events": [
       {
-        "id": "ff250517e2d97d52",
+        "id": "c7b410b00514121a",
         "action": "ADD",
         "name": "Центральный, Ростов на-Дону",
         "icao": null,
@@ -64810,6 +64810,39 @@
             "kind": "airport"
           }
         ],
+        "inKta": false
+      },
+      {
+        "id": "98cbb05065942141",
+        "action": "ADD",
+        "name": "Центральный, Таганрог",
+        "icao": null,
+        "kind": "airport",
+        "type": "full",
+        "radiusKm": 30.0,
+        "messageTimestamp": "2027-01-02T09:34:00+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6502",
+        "text": "🔴 а/д Центральный, Таганрог (🛩️ Южный, URRT) / 30 км",
+        "affectedAirports": [
+          {
+            "name": "Южный",
+            "icao": "URRT",
+            "kind": "airport"
+          }
+        ],
+        "inKta": false
+      },
+      {
+        "id": "8cb53e8090a03c15",
+        "action": "ADD",
+        "name": "Каменск-Шахтинский",
+        "icao": null,
+        "kind": "city",
+        "type": "full",
+        "radiusKm": 40.0,
+        "messageTimestamp": "2027-01-02T09:34:00+00:00",
+        "sourceUrl": "https://t.me/PlanKoverTDay/6502",
+        "text": "🔴 Каменск-Шахтинский / 40 км",
         "inKta": false
       }
     ]
