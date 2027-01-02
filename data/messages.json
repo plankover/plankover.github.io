@@ -64639,12 +64639,12 @@
     "chatId": -1003822338715,
     "messageId": 6497,
     "timestamp": "2027-01-02T01:14:50+00:00",
-    "text": "🔴🛩️ Москва - Внуково, UUWW\n🔴🛩️ Калуга - Грабцево, UUBC\n🔴🛩️ Тамбов - Донское, UUOT",
+    "text": "🔴🛩️ Москва - Внуково, UUWW\n🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
     "entities": [],
     "sourceUrl": "https://t.me/PlanKoverTDay/6497",
     "events": [
       {
-        "id": "54c4e7dc65d2682d",
+        "id": "7be2b4c9ba9fa0f0",
         "action": "ADD",
         "name": "Внуково",
         "icao": "UUWW",
@@ -64657,29 +64657,16 @@
         "inKta": true
       },
       {
-        "id": "5ec8e829ac9b0823",
+        "id": "9886c2c54a7025f1",
         "action": "ADD",
         "name": "Грабцево",
         "icao": "UUBC",
         "kind": "airport",
         "type": "full",
-        "radiusKm": null,
+        "radiusKm": 70.0,
         "messageTimestamp": "2027-01-02T01:14:50+00:00",
         "sourceUrl": "https://t.me/PlanKoverTDay/6497",
-        "text": "🔴🛩️ Калуга - Грабцево, UUBC",
-        "inKta": true
-      },
-      {
-        "id": "e3ec3cfa2a332675",
-        "action": "ADD",
-        "name": "Донское",
-        "icao": "UUOT",
-        "kind": "airport",
-        "type": "full",
-        "radiusKm": null,
-        "messageTimestamp": "2027-01-02T01:14:50+00:00",
-        "sourceUrl": "https://t.me/PlanKoverTDay/6497",
-        "text": "🔴🛩️ Тамбов - Донское, UUOT",
+        "text": "🔴🛩️ Калуга - Грабцево, UUBC / 70 км",
         "inKta": true
       }
     ]
