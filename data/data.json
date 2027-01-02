@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:42:23.815330+00:00",
+  "updatedAt": "2027-01-02T01:18:42.869702+00:00",
   "source": "@PlanKoverTDay",
   "restrictions": [
     {
@@ -25,6 +25,51 @@
       "inKta": false,
       "lat": 52.7040093,
       "lon": 41.3773864
+    },
+    {
+      "id": "54c4e7dc65d2682d",
+      "action": "ADD",
+      "name": "Внуково",
+      "icao": "UUWW",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2027-01-02T01:14:50+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6497",
+      "text": "🔴🛩️ Москва - Внуково, UUWW",
+      "inKta": true,
+      "lat": 55.5995278,
+      "lon": 37.2735752
+    },
+    {
+      "id": "5ec8e829ac9b0823",
+      "action": "ADD",
+      "name": "Грабцево",
+      "icao": "UUBC",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2027-01-02T01:14:50+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6497",
+      "text": "🔴🛩️ Калуга - Грабцево, UUBC",
+      "inKta": true,
+      "lat": 54.5488708,
+      "lon": 36.3697725
+    },
+    {
+      "id": "e3ec3cfa2a332675",
+      "action": "ADD",
+      "name": "Донское",
+      "icao": "UUOT",
+      "kind": "airport",
+      "type": "full",
+      "radiusKm": null,
+      "messageTimestamp": "2027-01-02T01:14:50+00:00",
+      "sourceUrl": "https://t.me/PlanKoverTDay/6497",
+      "text": "🔴🛩️ Тамбов - Донское, UUOT",
+      "inKta": true,
+      "lat": 52.8060125,
+      "lon": 41.4845129
     }
   ],
   "forecasts": []
